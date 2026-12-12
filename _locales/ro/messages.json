@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Sistemul intervine cu un paravan limitativ ce suspendă Reels după trecerea vremii indicate."
+   },
+   "break_enable_title": {
+      "message": "Permite Memento pentru Pauză"
+   },
+   "break_interval_label": {
+      "message": "Interval (Minute)"
+   },
+   "break_subtitle": {
+      "message": "Setează intervale pentru ochi și scurtează viteza la clipuri"
+   },
+   "break_title": {
+      "message": "Setări pentru Pauză"
+   },
+   "btn_cancel": {
+      "message": "Fără Actul De Renunța"
+   },
+   "btn_confirm": {
+      "message": "Clar Da Confirm."
+   },
+   "ext_description": {
+      "message": "Derulare automată (auto scroll) pentru YouTube Shorts, TikTok, Instagram și Facebook Reels. Urmărește în modul PiP, controlează viteza și setează pauze."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Referitor Afișe Commercial:</strong> Platforma Meta, TT si Tube cer imperativ reguli cu nu tăia ad clip uri la extensie așa că se supun! Altfel noi picaam la magazine App! <br /> <strong>Secretul a rezolva:</strong> Pur pune peste sau la set browser ului orice Adblock și bucură-te imens la combo ul liniștitor lipsit scârboșenii pe scroll curat."
+   },
+   "guide_how_works": {
+      "message": "<strong>Totuși de unde derivă automatizarea pluginurilor ăstuia?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Tratate Privacie așezăm inteligent:</strong> Extensor ferită codări recoltare secrete date! Stai ascuns local salvând istoric număr și preferă prin stocaje in Chrome de utilizator bază strict intern al tău PC."
+   },
+   "guide_step_1": {
+      "message": "1. Apăsați scurtatură sau direct link navigări video TikTok și pe urmă faceți buton roșu verde pentru start scroll automatul."
+   },
+   "guide_step_2": {
+      "message": "2. Vă sfătui să bate F5 o data măcar dacă deschiseră extins recent pe pagina aia să recunoască sitele fișiere noi din codări."
+   },
+   "guide_step_3": {
+      "message": "3. (Voință Propri) Multitasking superior - Bifați iconița și pe ea intra PiP mod dincolo de chenar site unde sunteți la ora dată ce citește alt articole."
+   },
+   "guide_subtitle": {
+      "message": "Intră direct la fix pe ce aveți trebuincios scurtând cu 1 Min"
+   },
+   "guide_title": {
+      "message": "Manual pe Viteză"
+   },
+   "guide_trouble_1": {
+      "message": "1. Funcția Autoscroll Nu Vrea? Ațintește adrese corecte scăzând URL vechi aiuristic tip Shorts pur, Reels dă cu restart Tab de chrome pe deasupra."
+   },
+   "guide_trouble_2": {
+      "message": "2. Ceva straniu se vede la Buton Iubiri pe youtube shorts cum lăsasem eu PiP ul și mî întorc normal tab?? Acesta vine cadou cu platforma uriașă încurcând afișaje. Dar F5 spală toata frica și revine perfect așezări!"
+   },
+   "guide_trouble_3": {
+      "message": "3. Ca PiPu să ruleze minunat via aplicații web de la Tiktok: Activezi. Iesi dând X pop-up meniu. Astept să refreș. Intri să alege comenzi la mini tv din meniul iar."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Reparații Tehnice Minore</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Pauze / Temporizator"
+   },
+   "nav_floating_vid": {
+      "message": "Videoclip Flotant"
+   },
+   "nav_platforms": {
+      "message": "Platforme"
+   },
+   "nav_quick_guide": {
+      "message": "Ghid Rapid"
+   },
+   "nav_shortcut_key": {
+      "message": "Comenzi Rapide"
+   },
+   "nav_statistics": {
+      "message": "Statistici"
+   },
+   "pip_customize_chrome": {
+      "message": "Navighează Către Opționalul Google Extensie Scuturi Opțiuni"
+   },
+   "pip_guide_1": {
+      "message": "1. Asigură-te că <strong>viteza de internet</strong> este suficientă pentru a folosi Imagine în Imagine fără lag."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Pentru a activa modul PiP pe YouTube Shorts sau Facecook Reels:</strong> <br /> Asigură-te că prima dată este PORNITĂ derularea automată. Apoi activează PiP și așteaptă ca pagina să se reîncarce singură. După reîncărcare, vei observa iconița de PiP în colțul din dreapta sus; o apeși pentru a lansa fereastra. Ulterior vei putea redimensiona și trage interfața PiP cum dorești. Gata, bucură-te de videoclipuri flotante!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Pentru a activa modul PiP pe TikTok:</strong> <br /> Pornește funcția, închide această fereastră a extensiei, așteaptă un refresh de la rețea și apoi redeschide notificările aplicației."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>În Curând: Imagine-în-imagine către rețelele Instagram.</strong> Sistemul încă se rafinează acolo."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Dacă la o revenire dintr-un fundal ascuns apar butoane defazate la YT Shorts, pur și simplu reîncarcă (F5) pagina ta Shorts-ul sursă.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Nu există o opțiune de \"eliminare a reclamelelor\" nativ construită alături:</strong> Orice fel interfață menită tăierii spoturilor ar dezrădăcina termeni Facebook TikTok și compania ne-ar interzice serviciul nostru prin Magazinul Web. Recomandare: Combină pur și simplu extensia dvs. iubită de Ad-Block preferat peste extensia noastră spre o satisfacție dublă!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Cum funcționează PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Legăturile create ca un tot unitar decurg superior ca procedeu nativ pe Chrome – De precizat se impun asupra <strong>fiecărui filă web deschis</strong> sau fereastra pip redus vizual la rândul secundar din ecran. Manipulabil 100% din sub secțiunea Opțiuni Taste Browser Chrome Extensii."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — În curând"
+   },
+   "pip_label_default": {
+      "message": "această platformă"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Funcția Imagine-în-Imagine (PiP) pentru Instagram nu este completă încă. Lucrăm din greu la ea."
+   },
+   "pip_maintenance_title": {
+      "message": "PiP pentru Instagram Reels va fi disponibil în curând."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Mai întâi, activează derularea pentru $PLATFORM$, apoi deschide fereastra PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Activează derularea automată pentru această platformă, apoi activează PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Pornește mai întâi Derularea Automată"
+   },
+   "pip_ready_text": {
+      "message": "PiP este pregătit pe această pagină, reîmprospătarea automată s-a activat!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Următorul Mai Jos"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Aporni / Îngheța"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Salt Mai Sus"
+   },
+   "pip_shortcuts_header": {
+      "message": "Comenzi alocate Pânzei PiP"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Tratative asigurate până și pe parcurs când imagine este la vedere redus pe desktop"
+   },
+   "pip_subtitle": {
+      "message": "Activează derularea automată în modul Imagine în Imagine!"
+   },
+   "pip_support_default": {
+      "message": "Deschide un scurt videoclip și pornește PiP aici"
+   },
+   "pip_support_facebook": {
+      "message": "Deschide o Reel și activează PiP de aici"
+   },
+   "pip_support_instagram": {
+      "message": "Deschide o Reel și activează PiP de aici"
+   },
+   "pip_support_youtube": {
+      "message": "Deschide un videoclip Shorts și activează PiP de aici"
+   },
+   "pip_title": {
+      "message": "Modul PiP (Imagine în Imagine)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Gestionează setările de derulare automată pe diferite platforme"
+   },
+   "platforms_title": {
+      "message": "Platforme"
+   },
+   "refresh_default": {
+      "message": "Aplic Tabul o curatare cu Start nou.Refresh."
+   },
+   "refresh_instagram": {
+      "message": "Acțiune spre refresh al feed ui la Paginile Reels Insta"
+   },
+   "refresh_tiktok": {
+      "message": "Se reîncearcă din mers Tik Tok video cu Refresh automat"
+   },
+   "refresh_youtube": {
+      "message": "Reîmprospătări active sigure Youtube Scurtmetraje. Clipuri."
+   },
+   "reset_body": {
+      "message": "Procese iradiind zero peste toate cifre numere zilnice pe scroll de durate permanente totalitar prin panouri rețelele."
+   },
+   "reset_title": {
+      "message": "La ce doriți aruncare statistici zbor de pe tablă?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Baton setare nou"
+   },
+   "shortcut_next_video": {
+      "message": "Către Următor Jos"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Te propulsează către filmarea scurtă numărul doi la rând"
+   },
+   "shortcut_play_pause": {
+      "message": "Deșteptare / Ațipire (Start/Stop)"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Acțiuni asupra Shorts curente"
+   },
+   "shortcut_press_key": {
+      "message": "Introduce Apăsare Gustului dumn-v."
+   },
+   "shortcut_prev_video": {
+      "message": "Clip Anterior Sus"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "O revenire bruscă un post scurt prin feed mai sus"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Conectează redarea clipul și platforma integral controlând pe taste flexibil"
+   },
+   "shortcuts_enable_title": {
+      "message": "Bazează-te pe scurtături Tastatură"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Compatibile indiferent mediilor de acțiune. Relații complete cu TikTok la Insta (sau Facebook & Youtube Shorts)."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Comenzile <strong>primare ale ferestrei active</strong> de mai jos necesită o privire curent la nivel local filei."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. Când vizionați altundeva comenzile <strong>Specifice PiP-uri (Imagine)</strong> au supremația lor absolut neacordare importanță contextului taburilor din rest."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Pur si simplu tastați de control: apăsați caseta corespunzătoare apoi <strong>urmați indicația scriind presând simultan butoanele</strong> potrivite dvs."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Am considerat că înlăturăm probleme prin sistări automate: Opțiune suspendată oricând tastatura detectează scriere la bară comentarii, titlu clip căutare internă."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Cum funcționează concret butoanele rapide?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Comenzile intervin dacă folosești tabulator principal – adica atunci când pagina socializare de bază e cuplat în derulare automatizată prealabil."
+   },
+   "shortcuts_page_header": {
+      "message": "Comenzile ferestrelor primare"
+   },
+   "shortcuts_reset_all": {
+      "message": "Lasă valorile neschimbate standard"
+   },
+   "shortcuts_subtitle": {
+      "message": "Comandă și gestionează reluarea din degete direct utilizând tastatura PC"
+   },
+   "shortcuts_title": {
+      "message": "Comenzi Rapide"
+   },
+   "speed_control_subtitle": {
+      "message": "Adaugă mai mult ritm la videoclipurile prea plictisitoare (Derulare control)"
+   },
+   "speed_control_title": {
+      "message": "Vitezometrul de Bază"
+   },
+   "speed_label": {
+      "message": "Viteza Clip"
+   },
+   "speed_normal": {
+      "message": "1× (Stas)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Adăugați intrări pentru a roti!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Clar"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook Reels"
+   },
+   "spinwheel_default_4": {
+      "message": "Shorts YouTube"
+   },
+   "spinwheel_default_5": {
+      "message": "Citiți Ghidul rapid"
+   },
+   "spinwheel_default_6": {
+      "message": "Pauza"
+   },
+   "spinwheel_duration": {
+      "message": "Durata"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epopee"
+   },
+   "spinwheel_duration_long": {
+      "message": "Lung"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normal"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Repede"
+   },
+   "spinwheel_entries_title": {
+      "message": "Intrări"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Adăugați o intrare nouă…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Adăugați sau eliminați intrări din listă — roata se actualizează în timp real."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Apăsați pe <strong>ROTIRE</strong> și așteptați ca roata să se oprească la o intrare aleatorie."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Câștigătorul este afișat cu o animație de sărbătoare!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Reglați durata de rotire și comutați efectele sonore folosind comenzile de sub roată."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Intrările, setările și istoricul câștigătorilor sunt salvate automat."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Cum funcționează Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Nicio rotiri încă"
+   },
+   "spinwheel_history_title": {
+      "message": "Istoricul câștigătorilor"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Eliminați intrarea"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Resetare la valorile implicite"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Efecte sonore"
+   },
+   "spinwheel_spin_btn": {
+      "message": "ROTIRE"
+   },
+   "spinwheel_subtitle": {
+      "message": "Nu poți decide ce să urmărești? Lasă roata să decidă pentru tine!"
+   },
+   "spinwheel_title": {
+      "message": "Învârte roata"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Minunat!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Câştigător!"
+   },
+   "stats_export_btn": {
+      "message": "Extrasele din fișier (CSV)"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Pulsul Inversiunilor de fișiere (Import)"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Resetează toate Contoarele"
+   },
+   "stats_subtitle": {
+      "message": "Măsurare precisă și manevrare CSV de date zilnice"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistici de Folosință"
+   },
+   "stats_total_scrolls": {
+      "message": "Suma derulărilor"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Derulare automată: OPRIT"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Derulare automată: PORNIT"
+   },
+   "status_not_supported": {
+      "message": "Nu este suportat pe această pagină"
+   },
+   "status_pip_disabled": {
+      "message": "PiP este OPRIT"
+   },
+   "status_pip_enabled": {
+      "message": "PiP este PORNIT"
+   },
+   "status_supported_autoscroll": {
+      "message": "Acceptat aici • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Acceptat aici • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

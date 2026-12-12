@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Lukitse Reels-näyttö taukoa varten asetetun ajan jälkeen."
+   },
+   "break_enable_title": {
+      "message": "Ota Taukomuistutukset Käyttöön"
+   },
+   "break_interval_label": {
+      "message": "Muistutusväli (minuuttia)"
+   },
+   "break_subtitle": {
+      "message": "Määritä taukomuistutukset ja videon nopeuden hallinta"
+   },
+   "break_title": {
+      "message": "Taukoasetukset"
+   },
+   "btn_cancel": {
+      "message": "Peruuta"
+   },
+   "btn_confirm": {
+      "message": "Vahvista"
+   },
+   "ext_description": {
+      "message": "YouTube Shortsin, TikTokin, Instagramin ja Facebookin Reelsin automaattinen vieritys. Katso PiP-tilassa, videon nopeus ja taukotajmer"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Huomio:</strong> Missään alustalla ei ole mainokseton-ominaisuutta Reelsille ja Shortsille, koska alkuperäisten mainosten poistaminen rikkoisi YouTuben, TikTokin ja Instagramin käytäntöjä, mikä voisi johtaa työkalumme poistamiseen. <br /> <strong>Vinkki:</strong> Parhaan kokemuksen saamiseksi käytä mainosten estäjää laajennuksemme rinnalla. Näin voit nauttia saumattomasta automaattisesta vierityksestä ilman keskeytyksiä!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Miten tämä laajennus toimii?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Yksityisyys:</strong> Kaikki tietosi pysyvät paikallisina ja synkronoituvat vain Chrome-tilisi kanssa. Ei ulkoisia palvelimia, ei tiedonkeruuta."
+   },
+   "guide_step_1": {
+      "message": "1. Avaa tuettu sivu/URL ja ota automaattinen vieritys käyttöön alustoille."
+   },
+   "guide_step_2": {
+      "message": "2. Päivitä sivu kerran aktivoinnin jälkeen alustukseen."
+   },
+   "guide_step_3": {
+      "message": "3. Paranna Videoiden Katselua (Valinnainen): Ota Kuva kuvassa (PiP) käyttöön Kelluva Video -välilehdessä ja nauti automaattisesta vierityksestä PiP-ikkunassa. Vedä tai muuta PiP-ikkunan kokoa haluamaksesi."
+   },
+   "guide_subtitle": {
+      "message": "Aloita alle minuutissa"
+   },
+   "guide_title": {
+      "message": "Pikaopas"
+   },
+   "guide_trouble_1": {
+      "message": "1. Jos automaattinen vieritys ei toimi, varmista, että olet oikealla Shorts/Reels URL:lla/sivulla ja päivitä."
+   },
+   "guide_trouble_2": {
+      "message": "2. Jos huomaat vilkkuvia kuvakkeita PiP-ikkunasta palaamisen jälkeen YT Shortsissa, päivitä sivu korjataksesi. Tämä on YouTuben puoleinen hallinta ja on skriptimme hallinnan ulkopuolella."
+   },
+   "guide_trouble_3": {
+      "message": "3. PiP-tilan aktivoiminen TikTokissa: ota ominaisuus käyttöön, sulje ponnahdusikkuna, odota sivun automaattista päivittymistä ja avaa sitten käyttöliittymä uudelleen viimeistelläksesi asetukset."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Vianmääritys</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Taukoajastin"
+   },
+   "nav_floating_vid": {
+      "message": "Kelluva Video"
+   },
+   "nav_platforms": {
+      "message": "Alustat"
+   },
+   "nav_quick_guide": {
+      "message": "Pikaopas"
+   },
+   "nav_shortcut_key": {
+      "message": "Pikanäppäimet"
+   },
+   "nav_statistics": {
+      "message": "Omat Tilastot"
+   },
+   "pip_customize_chrome": {
+      "message": "Mukauta Chrome-asetuksissa"
+   },
+   "pip_guide_1": {
+      "message": "1. Varmista, että <strong>internetyhteytesi</strong> on riittävän nopea Kuva kuvassa -ominaisuuden käyttämiseen ilman viivettä."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>PiP-tilan aktivointi YouTube Shortsissa tai Facebook Reelsissä:</strong> <br /> Varmista ensin, että automaattinen vieritys on käytössä alustalla. Ota sitten ominaisuus käyttöön ja odota sivun automaattista päivittymistä. Päivityksen jälkeen näet PiP-kuvakkeen oikeassa yläkulmassa; napsauta sitä avataksesi ikkunan. Voit sitten vetää tai muuttaa PiP-ikkunan kokoa tarpeidesi mukaan. Nauti nyt automaattisesta vierityksestä PiP-tilassa!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>PiP-tilan aktivointi TikTokissa:</strong> <br /> Ota ominaisuus käyttöön, sulje ponnahdusikkuna, päivitä sivu ja avaa sitten käyttöliittymä uudelleen viimeistelläksesi asetukset."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Tulossa pian: Kuva kuvassa -ominaisuus Instagramiin.</strong> Ei ole tällä hetkellä käytettävissä Instagram Reelsille."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Jos huomaat vilkkuvia kuvakkeita PiP-ikkunasta palaamisen jälkeen, erityisesti YT Shortsissa, päivitä YouTube Shorts -sivu.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Missään alustalla ei ole mainokseton-ominaisuutta Reelsille ja Shortsille:</strong> Alkuperäisten mainosten poistaminen rikkoisi YouTuben, TikTokin ja Instagramin käytäntöjä, mikä voisi johtaa työkalumme poistamiseen. Vinkki: Parhaan kokemuksen saamiseksi käytä mainosten estäjää laajennuksemme rinnalla. Näin voit nauttia saumattomasta automaattisesta vierityksestä ilman keskeytyksiä!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Miten PiP toimii?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Nämä ovat selaimen tason pikanäppäimiä Chromen kautta — ne toimivat <strong>mistä tahansa välilehdestä</strong>, myös kun PiP-ikkuna on aktiivinen. Voit mukauttaa niitä Chromen laajennusten pikanäppäinasetuksissa."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Tulossa Pian"
+   },
+   "pip_label_default": {
+      "message": "tämä alusta"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP Instagram Reelsille on tilapäisesti poissa käytöstä. Työskentelemme sen parissa."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reelsin PiP tulossa pian."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Ota $PLATFORM$ automaattinen vieritys käyttöön ja aktivoi sitten PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Ota automaattinen vieritys käyttöön tälle alustalle ja aktivoi sitten PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Ota ensin automaattinen vieritys käyttöön"
+   },
+   "pip_ready_text": {
+      "message": "PiP on valmis tällä sivulla, automaattinen päivitys aktivoitu!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Seuraava Video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Toista / Tauko"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Edellinen Video"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP-tilan Pikanäppäimet"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Toimivat myös kun PiP-ikkuna on aktiivinen"
+   },
+   "pip_subtitle": {
+      "message": "Aktivoi automaattinen vieritys Kuva kuvassa -tilassa, Nauti!"
+   },
+   "pip_support_default": {
+      "message": "Avaa video ja ota sitten PiP käyttöön täällä"
+   },
+   "pip_support_facebook": {
+      "message": "Avaa Reels-video ja ota sitten PiP käyttöön täällä"
+   },
+   "pip_support_instagram": {
+      "message": "Avaa Reels-video ja ota sitten PiP käyttöön täällä"
+   },
+   "pip_support_youtube": {
+      "message": "Avaa Shorts-video ja ota sitten PiP käyttöön täällä"
+   },
+   "pip_title": {
+      "message": "PiP-tila"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Hallitse automaattisen vierityksen asetuksia eri alustoille"
+   },
+   "platforms_title": {
+      "message": "Alustat"
+   },
+   "refresh_default": {
+      "message": "Sivun automaattinen päivitys"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels -sivun automaattinen päivitys"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok-sivun automaattinen päivitys"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shorts -sivun automaattinen päivitys"
+   },
+   "reset_body": {
+      "message": "Tämä poistaa kokonais- ja päivittäiset laskurit kaikilta alustoilta."
+   },
+   "reset_title": {
+      "message": "Nollaa Tilastot?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Mukauta"
+   },
+   "shortcut_next_video": {
+      "message": "Seuraava Video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Hyppää seuraavaan reeliin tai shorttiin syötteessä"
+   },
+   "shortcut_play_pause": {
+      "message": "Toista / Tauko"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Vaihda nykyisen reelin tai shortin toistoa"
+   },
+   "shortcut_press_key": {
+      "message": "Paina näppäintä…"
+   },
+   "shortcut_prev_video": {
+      "message": "Edellinen Video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Siirry edelliseen reeliin tai shorttiin syötteessä"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Hallitse videoita näppäimistölläsi kaikilla alustoilla"
+   },
+   "shortcuts_enable_title": {
+      "message": "Ota Pikanäppäimet Käyttöön"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Pikanäppäimet toimivat kaikilla tuetuilla alustoilla — YouTube Shorts, TikTok, Instagram Reels & Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Sivun pikanäppäimet</strong> (yllä) toimivat, kun välilehti on aktiivinen."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP-pikanäppäimet</strong> toimivat myös kun PiP-ikkuna on aktiivinen tai olet toisella välilehdellä."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Napsauta mitä tahansa näppäinkenttää yllä <strong>tallentaaksesi uuden pikanäppäimen</strong>, ja paina sitten haluamaasi näppäinyhdistelmää."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Pikanäppäimet ovat poissa käytöstä, kun kirjoitat hakupalkkiin, kommentteihin tai syöttökenttiin."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Miten Pikanäppäimet toimivat?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Nämä toimivat, kun alustan välilehti on aktiivinen, mikä tarkoittaa, että sinun on ensin otettava automaattinen vieritys käyttöön alustalle."
+   },
+   "shortcuts_page_header": {
+      "message": "Sivun Pikanäppäimet"
+   },
+   "shortcuts_reset_all": {
+      "message": "Palauta Kaikki Oletuksiin"
+   },
+   "shortcuts_subtitle": {
+      "message": "Hallitse videon toistoa pikanäppäimillä"
+   },
+   "shortcuts_title": {
+      "message": "Pikanäppäimet"
+   },
+   "speed_control_subtitle": {
+      "message": "Säädä automaattisesti vieritettyjen videoiden oletusnopeus"
+   },
+   "speed_control_title": {
+      "message": "Videon Nopeuden Hallinta"
+   },
+   "speed_label": {
+      "message": "Nopeus"
+   },
+   "speed_normal": {
+      "message": "1× (Normaali)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Lisää merkintöjä pyörittääksesi!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Tyhjennä"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook-rullat"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shortsit"
+   },
+   "spinwheel_default_5": {
+      "message": "Lue pikaopas"
+   },
+   "spinwheel_default_6": {
+      "message": "Tauko"
+   },
+   "spinwheel_duration": {
+      "message": "Kesto"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Eeppinen"
+   },
+   "spinwheel_duration_long": {
+      "message": "Pitkä"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normaali"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Nopea"
+   },
+   "spinwheel_entries_title": {
+      "message": "Ilmoitukset"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Lisää uusi merkintä…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Lisää tai poista merkintöjä luettelosta — pyörä päivittyy reaaliajassa."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Paina <strong>SPIN</strong> ja odota, että pyörä pysähtyy satunnaisen merkinnän kohdalla."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Voittaja näytetään juhlaanimaatiolla!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Säädä linkousaikaa ja vaihda äänitehosteita pyörän alla olevilla säätimillä."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Osallistumisesi, asetuksesi ja voittajahistoria tallennetaan automaattisesti."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Miten Spin the Wheel toimii?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Ei vielä pyöräytyksiä"
+   },
+   "spinwheel_history_title": {
+      "message": "Voittajan historia"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Poista merkintä"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Palauta oletusasetukset"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Äänitehosteet"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPIN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Etkö osaa päättää mitä katsoa? Anna pyörän päättää puolestasi!"
+   },
+   "spinwheel_title": {
+      "message": "Pyöritä pyörää"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Mahtava!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Voittaja!"
+   },
+   "stats_export_btn": {
+      "message": "Vie CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Tuo Tiedot"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Nollaa Tilastot"
+   },
+   "stats_subtitle": {
+      "message": "Vierityslaskurit ja tiedonhallinta"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Tilastot"
+   },
+   "stats_total_scrolls": {
+      "message": "Vierityksiä Yhteensä"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Automaattinen vieritys pois päältä"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Automaattinen vieritys päällä"
+   },
+   "status_not_supported": {
+      "message": "Ei tuettu tällä sivulla"
+   },
+   "status_pip_disabled": {
+      "message": "PiP pois päältä"
+   },
+   "status_pip_enabled": {
+      "message": "PiP päällä"
+   },
+   "status_supported_autoscroll": {
+      "message": "Tuettu täällä • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Tuettu täällä • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

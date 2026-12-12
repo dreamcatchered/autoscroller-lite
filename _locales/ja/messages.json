@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "設定した間隔後に休憩のためReels画面をブロックします。"
+   },
+   "break_enable_title": {
+      "message": "休憩リマインダーを有効にする"
+   },
+   "break_interval_label": {
+      "message": "リマインダー間隔（分）"
+   },
+   "break_subtitle": {
+      "message": "休憩リマインダーと動画速度コントロールを設定"
+   },
+   "break_title": {
+      "message": "休憩設定"
+   },
+   "btn_cancel": {
+      "message": "キャンセル"
+   },
+   "btn_confirm": {
+      "message": "確認"
+   },
+   "ext_description": {
+      "message": "YouTube Shorts、TikTok、Instagram & Facebook Reels自動スクロール。PiPで視聴、動画速度 & 休憩タイマー"
+   },
+   "guide_ads_note": {
+      "message": "<strong>注意：</strong> どのプラットフォームでもReelsとShortsの広告非表示機能はありません。ネイティブ広告を削除するとYouTube、TikTok、Instagramのポリシーに違反し、本ツールが削除される可能性があります。<br /> <strong>ヒント：</strong> 最高の体験のために、当拡張機能と一緒にAdBlockerをお使いください。これにより、中断なくスムーズな自動スクロールを楽しめます！"
+   },
+   "guide_how_works": {
+      "message": "<strong>この拡張機能の使い方</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>プライバシー：</strong> すべてのデータはローカルに保存され、Chromeアカウントとのみ同期されます。外部サーバーなし、データ収集なし。"
+   },
+   "guide_step_1": {
+      "message": "1. 対応ページ/URLを開き、プラットフォームの自動スクロールをオンにしてください。"
+   },
+   "guide_step_2": {
+      "message": "2. 有効化後、ページを1回更新して初期化してください。"
+   },
+   "guide_step_3": {
+      "message": "3. 動画視聴を強化（オプション）：フローティング動画タブでピクチャーインピクチャー（PiP）をオンにし、PiPウィンドウ内で自動スクロールをお楽しみください。 PiPウィンドウをドラッグまたはリサイズできます。"
+   },
+   "guide_subtitle": {
+      "message": "1分以内に始められます"
+   },
+   "guide_title": {
+      "message": "クイックガイド"
+   },
+   "guide_trouble_1": {
+      "message": "1. 自動スクロールが動作しない場合、正しいShorts/ReelsのURL/ページにいることを確認し、更新してください。"
+   },
+   "guide_trouble_2": {
+      "message": "2. YT ShortsでPiPウィンドウから戻った後にアイコンが点滅する場合、ページを更新してください。これはYouTube側の制御であり、当スクリプトの管轄外です。"
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTokでPiPモードを有効にするには：機能をオンにし、ポップアップインターフェースを閉じ、ページの自動更新を待ち、その後インターフェースを再度開いてセットアップを完了してください。"
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>トラブルシューティング</strong>"
+   },
+   "nav_break_timer": {
+      "message": "休憩タイマー"
+   },
+   "nav_floating_vid": {
+      "message": "フローティング動画"
+   },
+   "nav_platforms": {
+      "message": "プラットフォーム"
+   },
+   "nav_quick_guide": {
+      "message": "クイックガイド"
+   },
+   "nav_shortcut_key": {
+      "message": "ショートカットキー"
+   },
+   "nav_statistics": {
+      "message": "統計情報"
+   },
+   "pip_customize_chrome": {
+      "message": "Chrome設定でカスタマイズ"
+   },
+   "pip_guide_1": {
+      "message": "1. <strong>インターネット速度</strong>がピクチャーインピクチャー機能をラグなく使用できる十分な速さであることを確認してください。"
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>YouTube ShortsまたはFacebook ReelsでPiPモードを有効にするには：</strong> <br /> まず、プラットフォームで自動スクロールがオンになっていることを確認してください。次に機能をオンにし、ページが自動更新されるのを待ちます。更新後、右上にPiPアイコンが表示されます。クリックしてウィンドウを開きます。PiPウィンドウをドラッグまたはリサイズできます。PiPモードで自動スクロールをお楽しみください！"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>TikTokでPiPモードを有効にするには：</strong> <br /> 機能をオンにし、ポップアップインターフェースを閉じ、ページを更新してから、インターフェースを再度開いてセットアップを完了します。"
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>近日公開：Instagramのピクチャーインピクチャー機能。</strong> 現在Instagram Reelsではご利用いただけません。"
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>PiPウィンドウから戻った後にアイコンが点滅する場合、特にYT Shortsで、YouTube Shortsページを更新してください。</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>どのプラットフォームでもReelsとShortsの広告非表示機能はありません：</strong> ネイティブ広告を削除するとYouTube、TikTok、Instagramのポリシーに違反し、本ツールが削除される可能性があります。ヒント：最高の体験のために、当拡張機能と一緒にAdBlockerをお使いください。これにより、中断なくスムーズな自動スクロールを楽しめます！"
+   },
+   "pip_guide_title": {
+      "message": "<strong>PiPの仕組み</strong>"
+   },
+   "pip_info_note": {
+      "message": "これらはChrome経由のブラウザレベルのショートカットです — PiPウィンドウがフォーカスされている時でも、<strong>任意のタブ</strong>から機能します。Chromeの拡張機能ショートカット設定でカスタマイズできます。"
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — 近日公開"
+   },
+   "pip_label_default": {
+      "message": "このプラットフォーム"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reels向けPiPは一時的にご利用いただけません。現在対応中です。"
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiPは近日公開予定です。"
+   },
+   "pip_notice_desc_platform": {
+      "message": "$PLATFORM$の自動スクロールをオンにしてから、PiPを有効にしてください。",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "このプラットフォームの自動スクロールをオンにしてから、PiPを有効にしてください。"
+   },
+   "pip_notice_enable_first": {
+      "message": "先に自動スクロールをオンにしてください"
+   },
+   "pip_ready_text": {
+      "message": "このページでPiPの準備ができました、自動更新が有効です！"
+   },
+   "pip_shortcut_next_video": {
+      "message": "次の動画"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "再生 / 一時停止"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "前の動画"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiPモードショートカット"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "PiPウィンドウがフォーカスされている時も機能します"
+   },
+   "pip_subtitle": {
+      "message": "ピクチャーインピクチャーモードで自動スクロールを有効にして、お楽しみください！"
+   },
+   "pip_support_default": {
+      "message": "動画を開いてから、ここでPiPをオンにしてください"
+   },
+   "pip_support_facebook": {
+      "message": "Reels動画を開いてから、ここでPiPをオンにしてください"
+   },
+   "pip_support_instagram": {
+      "message": "Reels動画を開いてから、ここでPiPをオンにしてください"
+   },
+   "pip_support_youtube": {
+      "message": "Shorts動画を開いてから、ここでPiPをオンにしてください"
+   },
+   "pip_title": {
+      "message": "PiPモード"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "各プラットフォームの自動スクロール設定を管理"
+   },
+   "platforms_title": {
+      "message": "プラットフォーム"
+   },
+   "refresh_default": {
+      "message": "ページを自動更新"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reelsページを自動更新"
+   },
+   "refresh_tiktok": {
+      "message": "TikTokページを自動更新"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shortsページを自動更新"
+   },
+   "reset_body": {
+      "message": "すべてのプラットフォームの合計および日別カウントが削除されます。"
+   },
+   "reset_title": {
+      "message": "統計をリセットしますか？"
+   },
+   "shortcut_customize_btn": {
+      "message": "カスタマイズ"
+   },
+   "shortcut_next_video": {
+      "message": "次の動画"
+   },
+   "shortcut_next_video_desc": {
+      "message": "フィードの次のリールまたはショートにスキップ"
+   },
+   "shortcut_play_pause": {
+      "message": "再生 / 一時停止"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "現在のリールまたはショートの再生を切り替え"
+   },
+   "shortcut_press_key": {
+      "message": "キーを押してください…"
+   },
+   "shortcut_prev_video": {
+      "message": "前の動画"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "フィードの前のリールまたはショートに移動"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "すべてのプラットフォームでキーボードで動画をコントロール"
+   },
+   "shortcuts_enable_title": {
+      "message": "ショートカットキーを有効にする"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. ショートカットはすべての対応プラットフォームで機能します — YouTube Shorts、TikTok、Instagram Reels、Facebook Reels。"
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>ページショートカット</strong>（上記）はタブがフォーカスされている時に機能します。"
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiPショートカット</strong>はPiPウィンドウがフォーカスされている時や、他のタブにいる時でも機能します。"
+   },
+   "shortcuts_guide_4": {
+      "message": "4. 上のキーボックスをクリックして<strong>新しいショートカットを記録</strong>し、お好みのキーの組み合わせを押してください。"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. 検索バー、コメント、入力フィールドに入力中はショートカットが無効になります。"
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>ショートカットキーの使い方</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "これらはプラットフォームのタブがフォーカスされている時に機能します。まずプラットフォームの自動スクロールをオンにする必要があります。"
+   },
+   "shortcuts_page_header": {
+      "message": "ページショートカット"
+   },
+   "shortcuts_reset_all": {
+      "message": "すべてデフォルトにリセット"
+   },
+   "shortcuts_subtitle": {
+      "message": "キーボードショートカットで動画再生をコントロール"
+   },
+   "shortcuts_title": {
+      "message": "ショートカットキー"
+   },
+   "speed_control_subtitle": {
+      "message": "自動スクロール動画のデフォルト速度を調整"
+   },
+   "speed_control_title": {
+      "message": "動画速度コントロール"
+   },
+   "speed_label": {
+      "message": "速度"
+   },
+   "speed_normal": {
+      "message": "1×（標準）"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "エントリを追加してスピンしてください!"
+   },
+   "spinwheel_clear_history": {
+      "message": "クリア"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "インスタグラムリール"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook リール"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube ショート"
+   },
+   "spinwheel_default_5": {
+      "message": "クイックガイドを読む"
+   },
+   "spinwheel_default_6": {
+      "message": "休憩"
+   },
+   "spinwheel_duration": {
+      "message": "期間"
+   },
+   "spinwheel_duration_epic": {
+      "message": "エピック"
+   },
+   "spinwheel_duration_long": {
+      "message": "長い"
+   },
+   "spinwheel_duration_normal": {
+      "message": "通常"
+   },
+   "spinwheel_duration_quick": {
+      "message": "早い"
+   },
+   "spinwheel_entries_title": {
+      "message": "エントリ"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "新しいエントリを追加…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. リストにエントリを追加または削除します。ホイールはリアルタイムで更新されます。"
+   },
+   "spinwheel_guide_2": {
+      "message": "2.<strong>スピン</strong>を押し、ランダムな入力でホイールが停止するまで待ちます。"
+   },
+   "spinwheel_guide_3": {
+      "message": "3. 優勝者はお祝いアニメーションとともに表示されます！"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. ホイールの下にあるコントロールを使用して、スピン時間を調整し、サウンド効果を切り替えます。"
+   },
+   "spinwheel_guide_5": {
+      "message": "5. エントリー、設定、受賞履歴は自動的に保存されます。"
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Spin the Wheel はどのように機能しますか?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "まだスピンはありません"
+   },
+   "spinwheel_history_title": {
+      "message": "優勝者履歴"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "エントリを削除"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "デフォルトにリセット"
+   },
+   "spinwheel_sound_effects": {
+      "message": "効果音"
+   },
+   "spinwheel_spin_btn": {
+      "message": "スピン"
+   },
+   "spinwheel_subtitle": {
+      "message": "何を見るべきか決められないですか？ホイールに決めてもらいましょう！"
+   },
+   "spinwheel_title": {
+      "message": "ホイールを回転させます"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "素晴らしい！"
+   },
+   "spinwheel_winner_label": {
+      "message": "勝者！"
+   },
+   "stats_export_btn": {
+      "message": "CSVエクスポート"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "データインポート"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "統計をリセット"
+   },
+   "stats_subtitle": {
+      "message": "スクロール回数とデータ管理"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "統計"
+   },
+   "stats_total_scrolls": {
+      "message": "合計スクロール"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "自動スクロール オフ"
+   },
+   "status_autoscroll_enabled": {
+      "message": "自動スクロール オン"
+   },
+   "status_not_supported": {
+      "message": "このページには対応していません"
+   },
+   "status_pip_disabled": {
+      "message": "PiP オフ"
+   },
+   "status_pip_enabled": {
+      "message": "PiP オン"
+   },
+   "status_supported_autoscroll": {
+      "message": "ここで対応 • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "ここで対応 • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

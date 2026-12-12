@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Reels képernyő zárolása szünethez a beállított időköz után."
+   },
+   "break_enable_title": {
+      "message": "Szünetemlékeztetők Bekapcsolása"
+   },
+   "break_interval_label": {
+      "message": "Emlékeztető Időköz (perc)"
+   },
+   "break_subtitle": {
+      "message": "Szünetemlékeztetők és videósebesség-vezérlés beállítása"
+   },
+   "break_title": {
+      "message": "Szünet Beállítások"
+   },
+   "btn_cancel": {
+      "message": "Mégse"
+   },
+   "btn_confirm": {
+      "message": "Megerősítés"
+   },
+   "ext_description": {
+      "message": "YouTube Shorts, TikTok, Instagram & Facebook Reels automatikus görgetés. Nézés PiP-ben, videósebesség & szünettimer"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Megjegyzés:</strong> Egyetlen platformon sincs reklámmentes funkció a Reelshez és Shortshoz, mivel a natív hirdetések eltávolítása megsértené a YouTube, a TikTok és az Instagram irányelveit, ami az eszközünk eltávolításához vezethetne. <br /> <strong>Tipp:</strong> A legjobb élményért használj reklámblokkolót a bővítményünk mellett. Így élvezheted a zökkenőmentes automatikus görgetést megszakítások nélkül!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Hogyan működik ez a bővítmény?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Adatvédelem:</strong> Minden adatod helyben marad, és csak a Chrome fiókoddal szinkronizálódik. Nincsenek külső szerverek, nincs adatgyűjtés."
+   },
+   "guide_step_1": {
+      "message": "1. Nyiss meg egy támogatott oldalt/URL-t, és kapcsold be az automatikus görgetést a platformokhoz."
+   },
+   "guide_step_2": {
+      "message": "2. Frissítsd az oldalt egyszer az aktiválás után az inicializáláshoz."
+   },
+   "guide_step_3": {
+      "message": "3. Videónézés Javítása (Opcionális): Kapcsold be a Kép a képben (PiP) módot a Lebegő Videó lapon, és élvezd az automatikus görgetést a PiP ablakban. Húzd vagy méretezd át a PiP ablakot tetszésed szerint."
+   },
+   "guide_subtitle": {
+      "message": "Kezdd el kevesebb mint egy perc alatt"
+   },
+   "guide_title": {
+      "message": "Gyors Útmutató"
+   },
+   "guide_trouble_1": {
+      "message": "1. Ha az automatikus görgetés nem működik, győződj meg róla, hogy a megfelelő Shorts/Reels URL-en/oldalon vagy, és frissítsd."
+   },
+   "guide_trouble_2": {
+      "message": "2. Ha villogó ikonokat észlelsz a PiP ablakból való visszatérés után YT Shortson, frissítsd az oldalt. Ez a YouTube oldali vezérlés, és kívül esik a szkriptünk hatókörén."
+   },
+   "guide_trouble_3": {
+      "message": "3. PiP mód aktiválása TikTokon: kapcsold be a funkciót, zárd be a felugró felületet, várd meg az oldal automatikus frissülését, majd nyisd meg újra a felületet a beállítás befejezéséhez."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Hibaelhárítás</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Szünettimer"
+   },
+   "nav_floating_vid": {
+      "message": "Lebegő Videó"
+   },
+   "nav_platforms": {
+      "message": "Platformok"
+   },
+   "nav_quick_guide": {
+      "message": "Gyors Útmutató"
+   },
+   "nav_shortcut_key": {
+      "message": "Billentyűparancsok"
+   },
+   "nav_statistics": {
+      "message": "Statisztikáim"
+   },
+   "pip_customize_chrome": {
+      "message": "Testreszabás a Chrome Beállításokban"
+   },
+   "pip_guide_1": {
+      "message": "1. Győződj meg róla, hogy az <strong>internet sebességed</strong> elég jó a Kép a képben funkció késleltetés nélküli használatához."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>A PiP mód aktiválásához YouTube Shortson vagy Facebook Reelsen:</strong> <br /> Először győződj meg róla, hogy az automatikus görgetés be van kapcsolva a platformon. Ezután kapcsold be a funkciót, és várd meg, amíg az oldal automatikusan frissül. Frissítés után egy PiP ikont látsz a jobb felső sarokban; kattints rá az ablak megnyitásához. Ezután húzhatod vagy átméretezheted a PiP ablakot kedved szerint. Most élvezd az automatikus görgetést PiP módban!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>A PiP mód aktiválásához TikTokon:</strong> <br /> Kapcsold be a funkciót, zárd be a felugró felületet, frissítsd az oldalt, majd nyisd meg újra a felületet a beállítás befejezéséhez."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Hamarosan: Kép a képben funkció az Instagramon.</strong> Jelenleg nem elérhető az Instagram Reelshez."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Ha villogó ikonokat észlelsz a PiP ablakból való visszatérés után, különösen YT Shortson, kérjük, frissítsd a YouTube Shorts oldalt.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Egyetlen platformon sincs reklámmentes funkció a Reelshez és Shortshoz:</strong> A natív hirdetések eltávolítása megsértené a YouTube, a TikTok és az Instagram irányelveit, ami eszközünk eltávolításához vezethetne. Tipp: A legjobb élményért használj reklámblokkolót a bővítményünk mellett. Így élvezheted a zökkenőmentes automatikus görgetést megszakítások nélkül!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Hogyan működik a PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Ezek böngészőszintű billentyűparancsok a Chrome-on keresztül — <strong>bármelyik lapról</strong> működnek, még akkor is, ha a PiP ablak aktív. Testreszabhatod őket a Chrome bővítmény-billentyűparancs beállításaiban."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Hamarosan"
+   },
+   "pip_label_default": {
+      "message": "ezt a platformot"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "A PiP az Instagram Reelshez ideiglenesen nem elérhető. Dolgozunk rajta."
+   },
+   "pip_maintenance_title": {
+      "message": "Az Instagram Reels PiP hamarosan érkezik."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Kapcsold be a(z) $PLATFORM$ automatikus görgetést, majd aktiváld a PiP-et.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Kapcsold be az automatikus görgetést ehhez a platformhoz, majd aktiváld a PiP-et."
+   },
+   "pip_notice_enable_first": {
+      "message": "Először kapcsold be az automatikus görgetést"
+   },
+   "pip_ready_text": {
+      "message": "A PiP készen áll ezen az oldalon, automatikus frissítés aktiválva!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Következő Videó"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Lejátszás / Szünet"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Előző Videó"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP Mód Billentyűparancsok"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Akkor is működnek, amikor a PiP ablak aktív"
+   },
+   "pip_subtitle": {
+      "message": "Aktiváld az automatikus görgetést Kép a képben módban, Élvezd!"
+   },
+   "pip_support_default": {
+      "message": "Nyiss meg egy videót, majd kapcsold be a PiP-et itt"
+   },
+   "pip_support_facebook": {
+      "message": "Nyiss meg egy Reels videót, majd kapcsold be a PiP-et itt"
+   },
+   "pip_support_instagram": {
+      "message": "Nyiss meg egy Reels videót, majd kapcsold be a PiP-et itt"
+   },
+   "pip_support_youtube": {
+      "message": "Nyiss meg egy Shorts videót, majd kapcsold be a PiP-et itt"
+   },
+   "pip_title": {
+      "message": "PiP Mód"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Automatikus görgetés beállításainak kezelése különböző platformokhoz"
+   },
+   "platforms_title": {
+      "message": "Platformok"
+   },
+   "refresh_default": {
+      "message": "Oldal automatikus frissítése"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels oldal automatikus frissítése"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok oldal automatikus frissítése"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shorts oldal automatikus frissítése"
+   },
+   "reset_body": {
+      "message": "Ez törli az összes és napi számlálókat minden platformnál."
+   },
+   "reset_title": {
+      "message": "Statisztikák Visszaállítása?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Testreszabás"
+   },
+   "shortcut_next_video": {
+      "message": "Következő Videó"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Ugrás a következő reelre vagy shortra a feedben"
+   },
+   "shortcut_play_pause": {
+      "message": "Lejátszás / Szünet"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Az aktuális reel vagy short lejátszásának váltása"
+   },
+   "shortcut_press_key": {
+      "message": "Nyomj meg egy billentyűt…"
+   },
+   "shortcut_prev_video": {
+      "message": "Előző Videó"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Navigálás az előző reelre vagy shortra a feedben"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Videók vezérlése a billentyűzeteddel minden platformon"
+   },
+   "shortcuts_enable_title": {
+      "message": "Billentyűparancsok Bekapcsolása"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. A billentyűparancsok minden támogatott platformon működnek — YouTube Shorts, TikTok, Instagram Reels & Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Az <strong>oldal billentyűparancsok</strong> (fent) a lap aktív állapotában működnek."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. A <strong>PiP billentyűparancsok</strong> akkor is működnek, ha a PiP ablak aktív, vagy másik lapon vagy."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Kattints bármelyik billentyűdobozra fent <strong>új billentyűparancs rögzítéséhez</strong>, majd nyomd meg a kívánt billentyűkombinációt."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. A billentyűparancsok le vannak tiltva, amikor keresősávokba, hozzászólásokba vagy beviteli mezőkbe írsz."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Hogyan működnek a Billentyűparancsok?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Ezek akkor működnek, amikor a platform lapja aktív, ami azt jelenti, hogy először be kell kapcsolnod az automatikus görgetést a platformhoz."
+   },
+   "shortcuts_page_header": {
+      "message": "Oldal Billentyűparancsok"
+   },
+   "shortcuts_reset_all": {
+      "message": "Összes Visszaállítása Alapértelmezettre"
+   },
+   "shortcuts_subtitle": {
+      "message": "Videólejátszás vezérlése billentyűparancsokkal"
+   },
+   "shortcuts_title": {
+      "message": "Billentyűparancsok"
+   },
+   "speed_control_subtitle": {
+      "message": "Automatikusan görgetett videók alapértelmezett sebességének beállítása"
+   },
+   "speed_control_title": {
+      "message": "Videósebesség Vezérlés"
+   },
+   "speed_label": {
+      "message": "Sebesség"
+   },
+   "speed_normal": {
+      "message": "1× (Normál)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Adjon hozzá bejegyzéseket a pörgetéshez!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Clear"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram tekercs"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook tekercsek"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Olvassa el a Gyors útmutatót"
+   },
+   "spinwheel_default_6": {
+      "message": "Szünet"
+   },
+   "spinwheel_duration": {
+      "message": "Időtartam"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epikus"
+   },
+   "spinwheel_duration_long": {
+      "message": "Hosszú"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normál"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Gyors"
+   },
+   "spinwheel_entries_title": {
+      "message": "Bejegyzések"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Új bejegyzés hozzáadása…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Adjon hozzá vagy távolítson el bejegyzéseket a listáról – a kerék valós időben frissül."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Nyomja meg a <strong>SPIN</strong> gombot, és várja meg, amíg a kerék megáll egy véletlenszerű bejegyzésnél."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. A nyertest egy ünnepi animációval mutatjuk be!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Állítsa be a centrifugálás időtartamát és váltson hangeffektusokat a kerék alatti kezelőszervekkel."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. A bejegyzések, a beállítások és a nyertesek előzményei automatikusan mentésre kerülnek."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Hogyan működik a Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Még nincs pörgetés"
+   },
+   "spinwheel_history_title": {
+      "message": "Nyertes története"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Bejegyzés eltávolítása"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Visszaállítás az alapértelmezett értékekre"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Hangeffektusok"
+   },
+   "spinwheel_spin_btn": {
+      "message": "PÖRGÉS"
+   },
+   "spinwheel_subtitle": {
+      "message": "Nem tudja eldönteni, mit nézzen? Hagyd, hogy a kerék döntsön helyetted!"
+   },
+   "spinwheel_title": {
+      "message": "Forgasd meg a kereket"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Döbbenetes!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Győztes!"
+   },
+   "stats_export_btn": {
+      "message": "CSV Exportálás"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Adatok Importálása"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Statisztikák Visszaállítása"
+   },
+   "stats_subtitle": {
+      "message": "Görgetésszámlálók és adatkezelés"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statisztikák"
+   },
+   "stats_total_scrolls": {
+      "message": "Összes Görgetés"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Automatikus görgetés kikapcsolva"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Automatikus görgetés bekapcsolva"
+   },
+   "status_not_supported": {
+      "message": "Nem támogatott ezen az oldalon"
+   },
+   "status_pip_disabled": {
+      "message": "PiP kikapcsolva"
+   },
+   "status_pip_enabled": {
+      "message": "PiP bekapcsolva"
+   },
+   "status_supported_autoscroll": {
+      "message": "Támogatott itt • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Támogatott itt • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

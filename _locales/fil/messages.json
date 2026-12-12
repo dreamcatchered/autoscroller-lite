@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "I-block ang Reels screen para sa pahinga pagkatapos ng itinakdang intervalo."
+   },
+   "break_enable_title": {
+      "message": "I-on ang Mga Break Reminder"
+   },
+   "break_interval_label": {
+      "message": "Intervalo ng Paalala (minuto)"
+   },
+   "break_subtitle": {
+      "message": "I-configure ang mga break reminder at video speed control"
+   },
+   "break_title": {
+      "message": "Mga Setting ng Break"
+   },
+   "btn_cancel": {
+      "message": "Kanselahin"
+   },
+   "btn_confirm": {
+      "message": "Kumpirmahin"
+   },
+   "ext_description": {
+      "message": "Auto scroll sa YouTube Shorts, TikTok, Instagram at Facebook Reels. Panoorin sa PiP, bilis ng video at break timer"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Paunawa:</strong> Walang ad-free feature para sa Reels at Shorts sa kahit anong platform dahil ang pag-alis ng native ads ay lalabag sa mga polisiya ng YouTube, TikTok at Instagram, na maaaring magresulta sa pag-alis ng aming tool. <br /> <strong>Tip:</strong> Para sa pinakamagandang karanasan, gumamit ng AdBlocker kasama ng aming extension. Sa ganitong paraan, masisiyahan ka sa tuluy-tuloy na auto-scrolling nang walang abala!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Paano gumagana ang extension na ito?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privacy:</strong> Lahat ng iyong datos ay nananatiling lokal at sine-sync lang sa iyong Chrome account. Walang external server, walang koleksyon ng datos."
+   },
+   "guide_step_1": {
+      "message": "1. Buksan ang isang sinusuportahang pahina/URL at i-on ang auto-scroll para sa mga platform."
+   },
+   "guide_step_2": {
+      "message": "2. I-refresh ang pahina nang isang beses pagkatapos i-on para mag-initialize."
+   },
+   "guide_step_3": {
+      "message": "3. Pagandahin ang Panonood ng Video (Opsyonal): I-on ang Picture-in-Picture (PiP) sa tab na Lumulutang na Video, at mag-enjoy ng auto-scroll sa loob ng PiP window. I-drag o baguhin ang sukat ng PiP window ayon sa gusto mo."
+   },
+   "guide_subtitle": {
+      "message": "Magsimula sa loob ng isang minuto"
+   },
+   "guide_title": {
+      "message": "Mabilis na Gabay"
+   },
+   "guide_trouble_1": {
+      "message": "1. Kung hindi gumagana ang auto-scroll, siguraduhing nasa tamang Shorts/Reels URL/pahina ka at mag-refresh."
+   },
+   "guide_trouble_2": {
+      "message": "2. Kung may napansing mga kumukurap na icon pagkatapos bumalik mula sa PiP window sa YT Shorts, i-refresh ang pahina para ayusin. Ito ay YouTube-side na kontrol at wala sa kontrol ng aming script."
+   },
+   "guide_trouble_3": {
+      "message": "3. Para i-activate ang PiP mode sa TikTok: i-on ang feature, isara ang popup interface, hintayin ang auto-refresh ng pahina at pagkatapos ay buksan ulit ang interface para tapusin ang setup."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Troubleshooting</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Break Timer"
+   },
+   "nav_floating_vid": {
+      "message": "Lumulutang na Video"
+   },
+   "nav_platforms": {
+      "message": "Mga Platform"
+   },
+   "nav_quick_guide": {
+      "message": "Mabilis na Gabay"
+   },
+   "nav_shortcut_key": {
+      "message": "Mga Shortcut Key"
+   },
+   "nav_statistics": {
+      "message": "Aking Estadistika"
+   },
+   "pip_customize_chrome": {
+      "message": "I-customize sa Chrome Settings"
+   },
+   "pip_guide_1": {
+      "message": "1. Siguraduhing sapat ang bilis ng iyong <strong>internet</strong> para gamitin ang Picture-in-Picture feature nang walang lag."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Para i-activate ang PiP mode sa YouTube Shorts o Facebook Reels:</strong> <br /> Una, siguraduhing naka-on ang auto-scroll sa platform. Pagkatapos, i-on ang feature at hintayin mag-auto-refresh ang pahina. Pagkatapos mag-refresh, makikita mo ang PiP icon sa kanang itaas na sulok; i-click lang ito para buksan ang window. Pwede mo nang i-drag o baguhin ang sukat ng PiP window ayon sa gusto mo. Mag-enjoy na ng auto-scroll sa PiP mode!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Para i-activate ang PiP mode sa TikTok:</strong> <br /> I-on ang feature, isara ang popup interface, i-refresh ang pahina at pagkatapos ay buksan ulit ang interface para tapusin ang setup."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Malapit na, Picture-in-Picture feature sa Instagram.</strong> Hindi pa available sa Instagram Reels sa ngayon."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Kung may napansing mga kumukurap na icon pagkatapos bumalik mula sa PiP window, lalo na sa YT Shorts, i-refresh ang YouTube Shorts page.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Walang ad-free feature para sa Reels at Shorts sa kahit anong platform:</strong> Ang pag-alis ng native ads ay lalabag sa mga polisiya ng YouTube, TikTok at Instagram, na maaaring magresulta sa pag-alis ng aming tool. Tip: Para sa pinakamagandang karanasan, gumamit ng AdBlocker kasama ng aming extension. Sa ganitong paraan, masisiyahan ka sa tuluy-tuloy na auto-scrolling nang walang abala!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Paano gumagana ang PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Mga browser-level na shortcut ito sa pamamagitan ng Chrome — gumagana mula sa <strong>kahit anong tab</strong>, kahit nasa focus ang PiP window. Pwede mo itong i-customize sa extension shortcut settings ng Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Malapit Na"
+   },
+   "pip_label_default": {
+      "message": "platform na ito"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Ang PiP para sa Instagram Reels ay pansamantalang hindi available. Ginagawa namin ito."
+   },
+   "pip_maintenance_title": {
+      "message": "Ang Instagram Reels PiP ay malapit nang dumating."
+   },
+   "pip_notice_desc_platform": {
+      "message": "I-on ang $PLATFORM$ auto-scroll at pagkatapos ay i-activate ang PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "I-on ang auto-scroll para sa platform na ito at pagkatapos ay i-activate ang PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "I-on muna ang auto-scroll"
+   },
+   "pip_ready_text": {
+      "message": "Handa na ang PiP sa pahinang ito, naka-activate ang auto-refresh!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Susunod na Video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "I-play / I-pause"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Nakaraang Video"
+   },
+   "pip_shortcuts_header": {
+      "message": "Mga Shortcut ng PiP Mode"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Gumagana kahit nasa focus ang PiP window"
+   },
+   "pip_subtitle": {
+      "message": "I-activate ang auto-scroll sa Picture-in-Picture mode, Mag-enjoy!"
+   },
+   "pip_support_default": {
+      "message": "Magbukas ng video at pagkatapos ay i-on ang PiP dito"
+   },
+   "pip_support_facebook": {
+      "message": "Magbukas ng Reels video at pagkatapos ay i-on ang PiP dito"
+   },
+   "pip_support_instagram": {
+      "message": "Magbukas ng Reels video at pagkatapos ay i-on ang PiP dito"
+   },
+   "pip_support_youtube": {
+      "message": "Magbukas ng Shorts video at pagkatapos ay i-on ang PiP dito"
+   },
+   "pip_title": {
+      "message": "PiP Mode"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Pamahalaan ang mga setting ng auto-scroll para sa iba't ibang platform"
+   },
+   "platforms_title": {
+      "message": "Mga Platform"
+   },
+   "refresh_default": {
+      "message": "Auto-refresh ng pahina"
+   },
+   "refresh_instagram": {
+      "message": "Auto-refresh ng Instagram Reels page"
+   },
+   "refresh_tiktok": {
+      "message": "Auto-refresh ng TikTok page"
+   },
+   "refresh_youtube": {
+      "message": "Auto-refresh ng YouTube Shorts page"
+   },
+   "reset_body": {
+      "message": "Ito ay magbubura ng kabuuan at araw-araw na bilang para sa lahat ng platform."
+   },
+   "reset_title": {
+      "message": "I-reset ang Estadistika?"
+   },
+   "shortcut_customize_btn": {
+      "message": "I-customize"
+   },
+   "shortcut_next_video": {
+      "message": "Susunod na Video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Lumipat sa susunod na reel o short sa feed"
+   },
+   "shortcut_play_pause": {
+      "message": "I-play / I-pause"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "I-toggle ang pag-play ng kasalukuyang reel o short"
+   },
+   "shortcut_press_key": {
+      "message": "Pindutin ang key…"
+   },
+   "shortcut_prev_video": {
+      "message": "Nakaraang Video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Pumunta sa nakaraang reel o short sa feed"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Kontrolin ang mga video gamit ang iyong keyboard sa lahat ng platform"
+   },
+   "shortcuts_enable_title": {
+      "message": "I-on ang Mga Shortcut Key"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Gumagana ang mga shortcut sa lahat ng sinusuportahang platform — YouTube Shorts, TikTok, Instagram Reels at Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Ang <strong>mga shortcut ng pahina</strong> (sa itaas) ay gumagana kapag ang tab ay nasa focus."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. Ang <strong>mga PiP shortcut</strong> ay gumagana kahit nasa focus ang PiP window o nasa ibang tab ka."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. I-click ang kahit anong key box sa itaas para <strong>mag-record ng bagong shortcut</strong>, pagkatapos ay pindutin ang gustong key combination."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Naka-disable ang mga shortcut kapag nagta-type sa mga search bar, komento o input field."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Paano gumagana ang mga Shortcut Key?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Gumagana ang mga ito kapag ang tab ng platform ay nasa focus, ibig sabihin kailangan mo munang i-on ang auto-scroll para sa platform."
+   },
+   "shortcuts_page_header": {
+      "message": "Mga Shortcut ng Pahina"
+   },
+   "shortcuts_reset_all": {
+      "message": "I-reset Lahat sa Default"
+   },
+   "shortcuts_subtitle": {
+      "message": "Kontrolin ang pag-play ng video gamit ang mga keyboard shortcut"
+   },
+   "shortcuts_title": {
+      "message": "Mga Shortcut Key"
+   },
+   "speed_control_subtitle": {
+      "message": "I-adjust ang default na bilis para sa mga auto-scrolled na video"
+   },
+   "speed_control_title": {
+      "message": "Video Speed Control"
+   },
+   "speed_label": {
+      "message": "Bilis"
+   },
+   "speed_normal": {
+      "message": "1× (Normal)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Magdagdag ng mga entry upang paikutin!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Maaliwalas"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook Reels"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Basahin ang Mabilis na Gabay"
+   },
+   "spinwheel_default_6": {
+      "message": "Break"
+   },
+   "spinwheel_duration": {
+      "message": "Tagal"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epic"
+   },
+   "spinwheel_duration_long": {
+      "message": "Mahaba"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normal"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Mabilis"
+   },
+   "spinwheel_entries_title": {
+      "message": "Mga entry"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Magdagdag ng bagong entry."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Magdagdag o mag-alis ng mga entry mula sa listahan — real time ang pag-update ng gulong."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Pindutin ang <strong>SPIN</strong> at hintaying huminto ang gulong sa isang random na entry."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Ang nagwagi ay ipinapakita na may isang animation ng pagdiriwang!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Ayusin ang tagal ng pag-ikot at i-toggle ang mga sound effect gamit ang mga kontrol sa ibaba ng gulong."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Awtomatikong nai-save ang iyong mga entry, setting, at history ng panalo."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Paano gumagana ang Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Wala pang umiikot"
+   },
+   "spinwheel_history_title": {
+      "message": "Kasaysayan ng Nagwagi"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Alisin ang entry"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "I-reset sa Mga Default"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Mga Sound Effect"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPIN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Hindi makapagpasya kung ano ang panonoorin? Hayaang magdesisyon ang gulong para sa iyo!"
+   },
+   "spinwheel_title": {
+      "message": "Paikutin ang Gulong"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Galing!"
+   },
+   "spinwheel_winner_label": {
+      "message": "panalo!"
+   },
+   "stats_export_btn": {
+      "message": "I-export ang CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Mag-import ng Datos"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "I-reset ang Estadistika"
+   },
+   "stats_subtitle": {
+      "message": "Mga bilang ng scroll at pamamahala ng datos"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Estadistika"
+   },
+   "stats_total_scrolls": {
+      "message": "Kabuuang Mga Scroll"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Naka-off ang auto-scroll"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Naka-on ang auto-scroll"
+   },
+   "status_not_supported": {
+      "message": "Hindi sinusuportahan sa pahinang ito"
+   },
+   "status_pip_disabled": {
+      "message": "Naka-off ang PiP"
+   },
+   "status_pip_enabled": {
+      "message": "Naka-on ang PiP"
+   },
+   "status_supported_autoscroll": {
+      "message": "Sinusuportahan dito • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Sinusuportahan dito • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

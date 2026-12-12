@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "सेट केलेल्या वेळेनंतर विश्रांती घेण्यासाठी रील्स स्क्रीन ब्लॉक करा."
+   },
+   "break_enable_title": {
+      "message": "ब्रेक रिमाइंडर चालू करा"
+   },
+   "break_interval_label": {
+      "message": "रिमाइंडर इंटरव्हल (मिनिटे)"
+   },
+   "break_subtitle": {
+      "message": "ब्रेक रिमाइंडर आणि व्हिडिओ स्पीड कंट्रोल सेट करा"
+   },
+   "break_title": {
+      "message": "ब्रेक सेटिंग्ज"
+   },
+   "btn_cancel": {
+      "message": "रद्द करा"
+   },
+   "btn_confirm": {
+      "message": "कन्फर्म करा"
+   },
+   "ext_description": {
+      "message": "YouTube शॉर्ट्स, TikTok, Instagram आणि Facebook रील्स ऑटो-स्क्रोल करा. PiP, व्हिडिओ स्पीड आणि ब्रेक टायमरसह पहा."
+   },
+   "guide_ads_note": {
+      "message": "<strong>टीप:</strong> कोणत्याही प्लॅटफॉर्मवर रील्स आणि शॉर्ट्ससाठी अॅड-फ्री फीचर उपलब्ध नाही, कारण जाहिराती हटवणे हे प्लॅटफॉर्मच्या नियमांविरुद्ध आहे.<br /> <strong>सल्ला:</strong> उत्तम अनुभवासाठी AdBlocker वापरा. यामुळे विना-व्यत्यय ऑटो-स्क्रोलिंग मिळेल!"
+   },
+   "guide_how_works": {
+      "message": "<strong>हे एक्स्टेंशन कसे काम करते?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>गोपनीयता:</strong> तुमचा सगळा डेटा तुमच्या डिव्हाईसवरच राहतो आणि फक्त तुमच्या Chrome अकाउंटशी सिंक होतो. कोणतेही बाह्य सर्व्हर्स नाहीत, डेटा गोळा केला जात नाही."
+   },
+   "guide_step_1": {
+      "message": "१. सपोर्टेड पेज/URL उघडा आणि प्लॅटफॉर्मसाठी ऑटो-स्क्रोल चालू करा."
+   },
+   "guide_step_2": {
+      "message": "२. चालू केल्यानंतर, एक्स्टेंशन काम करण्यासाठी पेज एकदा रिफ्रेश करा."
+   },
+   "guide_step_3": {
+      "message": "३. चांगल्या व्हिडिओ अनुभवासाठी (ऑप्शनल): फ्लोटिंग व्हिडिओ टॅबमध्ये PiP चालू करा आणि PiP विंडोमध्ये ऑटो-स्क्रोलचा आनंद घ्या. तुम्ही याला हवे तसे ड्रॅग करू शकता."
+   },
+   "guide_subtitle": {
+      "message": "एका मिनिटाच्या आत सुरू करा"
+   },
+   "guide_title": {
+      "message": "क्विक गाईड"
+   },
+   "guide_trouble_1": {
+      "message": "१. ऑटो-स्क्रोल काम करत नसल्यास, योग्य URL वर आहात हे तपासा आणि पेज रिफ्रेश करा."
+   },
+   "guide_trouble_2": {
+      "message": "२. YT Shorts मध्ये PiP विंडोमधून परतल्यावर ग्लिच आयकॉन दिसल्यास पेज रिफ्रेश करा."
+   },
+   "guide_trouble_3": {
+      "message": "३. TikTok मध्ये PiP मोड चालू करण्यासाठी: फीचर चालू करा, पॉपअप इंटरफेस बंद करा, पेज ऑटो-रिफ्रेश होण्याची प्रतीक्षा करा आणि पुन्हा उघडा."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>समस्या निवारण</strong>"
+   },
+   "nav_break_timer": {
+      "message": "ब्रेक टायमर"
+   },
+   "nav_floating_vid": {
+      "message": "फ्लोटिंग व्हिडिओ"
+   },
+   "nav_platforms": {
+      "message": "प्लॅटफॉर्म्स"
+   },
+   "nav_quick_guide": {
+      "message": "क्विक गाईड"
+   },
+   "nav_shortcut_key": {
+      "message": "शॉर्टकट कळा"
+   },
+   "nav_statistics": {
+      "message": "माझी आकडेवारी"
+   },
+   "pip_customize_chrome": {
+      "message": "Chrome सेटिंग्जमध्ये सानुकूलित करा"
+   },
+   "pip_guide_1": {
+      "message": "१. लॅगशिवाय 'पिक्चर-इन-पिक्चर' फीचर वापरण्यासाठी तुमचा <strong>इंटरनेट स्पीड</strong> उत्तम असल्याची खात्री करा."
+   },
+   "pip_guide_2": {
+      "message": "२. <strong>YouTube Shorts किंवा Facebook Reels मध्ये PiP मोड चालू करण्यासाठी:</strong><br/> प्रथम प्लॅटफॉर्मवर ऑटो-स्क्रोल चालू असल्याची खात्री करा. त्यानंतर फीचर चालू करा आणि पेज आपोआप रिफ्रेश होण्याची प्रतीक्षा करा. रिफ्रेश झाल्यानंतर, वरील उजव्या कोपर्यात तुम्हाला PiP आयकॉन दिसेल; विंडो उघडण्यासाठी त्यावर क्लिक करा. तुम्ही PiP विंडो हवी तशी ड्रॅग आणि रिसाईज करू शकता. आता PiP मोडमध्ये ऑटो-स्क्रोलचा आनंद घ्या!"
+   },
+   "pip_guide_3": {
+      "message": "३. <strong>TikTok मध्ये PiP मोड चालू करण्यासाठी:</strong><br/> फीचर चालू करा, पॉपअप इंटरफेस बंद करा, पेज ऑटो-रिफ्रेश होण्याची प्रतीक्षा करा आणि सेटअप पूर्ण करण्यासाठी इंटरफेस पुन्हा उघडा."
+   },
+   "pip_guide_4": {
+      "message": "४. <strong>लवकरच: Instagram वर पिक्चर-इन-पिक्चर फीचर.</strong> सध्या Instagram Reels वर सपोर्टेड नाही."
+   },
+   "pip_guide_5": {
+      "message": "५. <strong>YT Shorts मध्ये PiP विंडोमधून परतल्यावर ग्लिच आयकॉन दिसल्यास, कृपया पेज रिफ्रेश करून समस्येचे निराकरण करा. हे YouTube च्या नियंत्रणाखाली आहे.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "६. <strong>कोणत्याही प्लॅटफॉर्मवर रील्स आणि शॉर्ट्ससाठी अॅड-फ्री फीचर उपलब्ध नाही:</strong> मूळ जाहिराती हटवणे हे YouTube, TikTok आणि Instagram च्या नियमांचे उल्लंघन आहे, ज्यामुळे आमचे टूल ब्लॉक होऊ शकते. टिप: उत्तम अनुभवासाठी आमच्या एक्स्टेंशनसोबत AdBlocker वापरा. यामुळे तुम्हाला विना-व्यत्यय ऑटो-स्क्रोलिंग अनुभव मिळेल!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>PiP कसे काम करते?</strong>"
+   },
+   "pip_info_note": {
+      "message": "हे Chrome चे ब्राउझर-स्तरीय शॉर्टकट आहेत — ते <strong>कोणत्याही टॅबमधून</strong> काम करतात, PiP विंडोमध्ये असतानाही. तुम्ही Chrome च्या एक्स्टेंशन शॉर्टकट सेटिंग्जमध्ये हे कस्टमाईझ करू शकता."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram रील्स — लवकरच येत आहे"
+   },
+   "pip_label_default": {
+      "message": "हे प्लॅटफॉर्म"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reels साठी PiP तात्पुरते अनुपलब्ध आहे. आम्ही यावर काम करत आहोत."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP लवकरच येत आहे."
+   },
+   "pip_notice_desc_platform": {
+      "message": "$PLATFORM$ ऑटो-स्क्रोल चालू करा, नंतर PiP चालू करा.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "या प्लॅटफॉर्मसाठी ऑटो-स्क्रोल चालू करा, त्यानंतर PiP सुरू करा."
+   },
+   "pip_notice_enable_first": {
+      "message": "प्रथम ऑटो-स्क्रोल चालू करा"
+   },
+   "pip_ready_text": {
+      "message": "PiP या पेजवर तयार आहे, ऑटो-रिफ्रेश सुरू केले!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "पुढील व्हिडिओ"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "प्ले / पॉज"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "मागील व्हिडिओ"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP मोड शॉर्टकट्स"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "PiP विंडो सक्रिय असतानाही हे কাজ (काम) करतात."
+   },
+   "pip_subtitle": {
+      "message": "पिक्चर-इन-पिक्चर मोडमध्ये ऑटो-स्क्रोल चालू करा आणि आनंद घ्या!"
+   },
+   "pip_support_default": {
+      "message": "व्हिडिओ उघडा आणि येथे PiP चालू करा"
+   },
+   "pip_support_facebook": {
+      "message": "Reels व्हिडिओ उघडा आणि येथे PiP चालू करा"
+   },
+   "pip_support_instagram": {
+      "message": "Reels व्हिडिओ उघडा आणि येथे PiP चालू करा"
+   },
+   "pip_support_youtube": {
+      "message": "Shorts व्हिडिओ उघडा आणि येथे PiP चालू करा"
+   },
+   "pip_title": {
+      "message": "PiP मोड"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "विविध प्लॅटफॉर्मसाठी ऑटो-स्क्रोल सेटिंग्ज मॅनेज करा"
+   },
+   "platforms_title": {
+      "message": "प्लॅटफॉर्म्स"
+   },
+   "refresh_default": {
+      "message": "पेज ऑटो-रिफ्रेश करत आहे"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels पेज ऑटो-रिफ्रेश करत आहे"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok पेज ऑटो-रिफ्रेश करत आहे"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shorts पेज ऑटो-रिफ्रेश करत आहे"
+   },
+   "reset_body": {
+      "message": "यामुळे सर्व प्लॅटफॉर्मसाठी एकूण स्क्रोल काउंट नष्ट होईल."
+   },
+   "reset_title": {
+      "message": "आकडेवारी रीसेट करायची?"
+   },
+   "shortcut_customize_btn": {
+      "message": "सानुकूलित करा"
+   },
+   "shortcut_next_video": {
+      "message": "पुढील व्हिडिओ"
+   },
+   "shortcut_next_video_desc": {
+      "message": "पुढील व्हिडिओवर जा"
+   },
+   "shortcut_play_pause": {
+      "message": "प्ले / पॉज"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "सध्याचा रील किंवा शॉर्ट प्ले/पॉज करा"
+   },
+   "shortcut_press_key": {
+      "message": "एक बटण दाबा…"
+   },
+   "shortcut_prev_video": {
+      "message": "मागील व्हिडिओ"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "मागील व्हिडिओवर जा"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "सर्व प्लॅटफॉर्मवर कीबोर्डने व्हिडिओ कंट्रोल करा"
+   },
+   "shortcuts_enable_title": {
+      "message": "शॉर्टकट कळा चालू करा"
+   },
+   "shortcuts_guide_1": {
+      "message": "१. सर्व समर्थित प्लॅटफॉर्मवर शॉर्टकट काम करतात — YouTube Shorts, TikTok, Instagram Reels आणि Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "२. <strong>पेज शॉर्टकट्स</strong> (वरील) टॅब सक्रिय असतो तेव्हा काम करतात."
+   },
+   "shortcuts_guide_3": {
+      "message": "३. <strong>PiP शॉर्टकट्स</strong> PiP विंडोवर असताना किंवा तुम्ही दुसऱ्या टॅबवर असता तेव्हाही काम करतात."
+   },
+   "shortcuts_guide_4": {
+      "message": "४. नवा <strong>शॉर्टकट रेकॉर्ड करण्यासाठी</strong> वरील कोणत्याही की बॉक्सवर क्लिक करा, त्यानंतर तुमचे की-कॉम्बिनेशन दाबा."
+   },
+   "shortcuts_guide_5": {
+      "message": "५. सर्च बार, कमेंट्स किंवा इनपुट फिल्ड्समध्ये टाईप करताना शॉर्टकट्स काम करणार नाहीत."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>शॉर्टकट कळा कसे काम करतात?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "हे जेव्हा प्लॅटफॉर्म टॅब सक्रिय असतो तेव्हाच काम करतात, म्हणजेच तुम्हाला आधी प्लॅटफॉर्मसाठी ऑटो-स्क्रोल ऑन करावा लागेल."
+   },
+   "shortcuts_page_header": {
+      "message": "पेज शॉर्टकट्स"
+   },
+   "shortcuts_reset_all": {
+      "message": "सर्व डीफॉल्टवर रीसेट करा"
+   },
+   "shortcuts_subtitle": {
+      "message": "कीबोर्ड शॉर्टकट्सद्वारे व्हिडिओ प्लेबॅक कंट्रोल करा"
+   },
+   "shortcuts_title": {
+      "message": "शॉर्टकट कळा"
+   },
+   "speed_control_subtitle": {
+      "message": "ऑटो-स्क्रोल व्हिडिओंचा डीफॉल्ट स्पीड समायोजित करा"
+   },
+   "speed_control_title": {
+      "message": "व्हिडिओ स्पीड कंट्रोल"
+   },
+   "speed_label": {
+      "message": "स्पीड"
+   },
+   "speed_normal": {
+      "message": "1× (सामान्य)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "फिरकीसाठी नोंदी जोडा!"
+   },
+   "spinwheel_clear_history": {
+      "message": "स्पष्ट"
+   },
+   "spinwheel_default_1": {
+      "message": "टिकटोक"
+   },
+   "spinwheel_default_2": {
+      "message": "इंस्टाग्राम रील"
+   },
+   "spinwheel_default_3": {
+      "message": "फेसबुक रील्स"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube शॉर्ट्स"
+   },
+   "spinwheel_default_5": {
+      "message": "द्रुत मार्गदर्शक वाचा"
+   },
+   "spinwheel_default_6": {
+      "message": "ब्रेक"
+   },
+   "spinwheel_duration": {
+      "message": "कालावधी"
+   },
+   "spinwheel_duration_epic": {
+      "message": "महाकाव्य"
+   },
+   "spinwheel_duration_long": {
+      "message": "लांब"
+   },
+   "spinwheel_duration_normal": {
+      "message": "सामान्य"
+   },
+   "spinwheel_duration_quick": {
+      "message": "जलद"
+   },
+   "spinwheel_entries_title": {
+      "message": "नोंदी"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "नवीन एंट्री जोडा."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. सूचीमधून एंट्री जोडा किंवा काढून टाका — व्हील रिअल टाइममध्ये अपडेट होतात."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. <strong>स्पिन</strong> दाबा आणि य��दृच्छिक एंट्रीवर चाक थांबण्याची प्रतीक्षा करा."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. विजेता उत्सव ॲनिमेशनसह प्रदर्शित केला जातो!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. फिरकीचा कालावधी समायोजित करा आणि चाकाखालील नियंत्रणे वापरून ध्वनी प्रभाव टॉगल करा."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. तुमच्��ा नोंदी, सेटिंग्ज आणि विजेता इतिहास आपोआप सेव्ह केला जातो."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>स्पिन द व्हील कसे कार्य करते?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "अजून फिरकत नाही"
+   },
+   "spinwheel_history_title": {
+      "message": "विजेत्याचा इतिहास"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "एंट्री काढा"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "डीफॉल्टवर रीसेट करा"
+   },
+   "spinwheel_sound_effects": {
+      "message": "ध्वनी प्रभाव"
+   },
+   "spinwheel_spin_btn": {
+      "message": "स्पिन"
+   },
+   "spinwheel_subtitle": {
+      "message": "काय पहायचे ते ठरवू शकत नाही? चाक आपल्यासाठी ठरवू द्या!"
+   },
+   "spinwheel_title": {
+      "message": "स्पिन द व्हील"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "अप्रतिम!"
+   },
+   "spinwheel_winner_label": {
+      "message": "विजेता!"
+   },
+   "stats_export_btn": {
+      "message": "CSV एक्सपोर्ट करा"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "डेटा इम्पोर्ट करा"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "आकडेवारी रीसेट करा"
+   },
+   "stats_subtitle": {
+      "message": "स्क्रोल काउंट आणि डेटा व्यवस्थापन"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "आकडेवारी"
+   },
+   "stats_total_scrolls": {
+      "message": "एकूण स्क्रोल"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "ऑटो-स्क्रोल बंद आहे"
+   },
+   "status_autoscroll_enabled": {
+      "message": "ऑटो-स्क्रोल चालू आहे"
+   },
+   "status_not_supported": {
+      "message": "या पेजवर समर्थित नाही"
+   },
+   "status_pip_disabled": {
+      "message": "PiP बंद आहे"
+   },
+   "status_pip_enabled": {
+      "message": "PiP चालू आहे"
+   },
+   "status_supported_autoscroll": {
+      "message": "येथे समर्थित आहे • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "येथे समर्थित आहे • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

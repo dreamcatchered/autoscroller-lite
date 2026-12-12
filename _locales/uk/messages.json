@@ -1,0 +1,353 @@
+{
+   "brand_name": {
+      "message": "Автопрокрутка"
+   },
+   "break_enable_subtitle": {
+      "message": "По досягненні встановленого ліміту часу плеєр буде заблоковано чорним фоном задля відпочинку ваших очей."
+   },
+   "break_enable_title": {
+      "message": "Таймер перерви"
+   },
+   "break_interval_label": {
+      "message": "Період таймера (у хвилинах)"
+   },
+   "break_subtitle": {
+      "message": "Обмежуйте час залипання у відео"
+   },
+   "break_title": {
+      "message": "Ліміти та здоров'я"
+   },
+   "btn_cancel": {
+      "message": "Скасування"
+   },
+   "btn_confirm": {
+      "message": "Обнулити Дані"
+   },
+   "ext_description": {
+      "message": "Автопрокрутка для YouTube Shorts, TikTok, Instagram і Facebook Reels. Переглядайте їх у віконці (PiP) та керуйте швидкістю."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Чому ви не прибираєте всі рекламні вставки?</strong> Очистка від реклами є караним злочином з боку мегакорпорацій типу Google. Ми б втратили наш застосунок вже завтра. <br /> <strong>Супер порада для вас:</strong> Вихід існує! Встановіть потужний незалежний застосунок формату \"Ad-blocker\" собі в Chrome. Вони прекрасно доповнять один одного, а ваш улюблений Reels гратиме без найменшої рекламної павзи!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Як працює система?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Конфіденційність компанії:</strong> Ми гарантуємо 100% захист вашого цифрового сліду. Жодного підключення до сторонніх серверів задля збору ваших кліків і статистики. Весь файл з історією лежить безпечно ізольований всередині вашої локальної директорії Google Chrome!"
+   },
+   "guide_step_1": {
+      "message": "1. Перейдіть до будь-якої вашої цільової відео платформи (TikTok або Shorts). Увійдіть у наше розширення, розташоване в верхньому правому куті, і увімкніть тумблер \"Автопрокрутка\" на УВІМК!"
+   },
+   "guide_step_2": {
+      "message": "2. ВПЛИВОВЕ ПОПЕРЕДЖЕННЯ: Якщо ви тільки що встановили цей застосунок і відео не скролиться, ви ПОВИННІ натиснути кнопку \"Оновити вкладку\" (F5) всередині браузера! Без цього код не підтягнеться на сторінку!"
+   },
+   "guide_subtitle": {
+      "message": "Опануйте усі найважливіші секрети"
+   },
+   "guide_title": {
+      "message": "Потужний Старт (60 сек.)"
+   },
+   "guide_trouble_1": {
+      "message": "1. Стрічка не прокручується автоматично і стоїть на місці? Впевніться, що ви запустили правильне посилання (шлях має містити /shorts). Після цього для страховки здійсніть процедуру \"Оновити вкладку\" (кнопка F5)."
+   },
+   "guide_trouble_2": {
+      "message": "2. Баг дизайну від YouTube: Якщо ви повернулись з мінівіджета (PiP) назад до велетенського вкладеного режиму, кнопки Лав/Дизлайк можуть бути зсунуті і кривовиставлені. Не бійтеся, це не наша прогалина. Достатньо лише клікнути на клавіатурі (Оновити - F5) і візуальний код YouTube владнається."
+   },
+   "guide_trouble_3": {
+      "message": "3. Непоступливий TikTok у PiP: Якщо ви активували PiP за допомогою нашого тумблеру, просто мишкою або тачпадом клікніть куди-небудь в іншу зону екрана, щоб закрити меню нашого застосунку. Тоді алгоритм TikTok сам перезавантажиться і відпустить відео в повітря."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Короткі рішення розповсюджених проблем</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Таймер перерви"
+   },
+   "nav_floating_vid": {
+      "message": "Плаваюче відео"
+   },
+   "nav_platforms": {
+      "message": "Платформи"
+   },
+   "nav_quick_guide": {
+      "message": "Короткий гайд"
+   },
+   "nav_shortcut_key": {
+      "message": "Гарячі клавіші"
+   },
+   "nav_statistics": {
+      "message": "Моя статистика"
+   },
+   "pip_customize_chrome": {
+      "message": "Налаштувати через офіційний Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Будь ласка, забезпечте себе <strong>стабільним підключенням до Інтернету</strong> для плавного скролінгу."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Для YouTube Shorts та Facebook Reels:</strong> <br /> Спочатку увімкніть сам \"Автоскрол\". Клацніть на кнопку PiP на нашій панелі керування і почекайте, поки сторінка оновиться самостійно. Як тільки вона повністю завантажиться, в правому верхньому куті з'явиться маленька іконка — натисніть на неї і відео перетвориться на зручне спливаюче вікно! Ви можете масштабувати та рухати його куди завгодно."
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Повноекранний TikTok PiP:</strong> <br /> Просто після увімкнення кнопки PiP закрийте меню-вкладку нашого розширення. TikTok без вашого втручання перемикнеться та відокремить спливаюче відео."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Зверніть увагу щодо Instagram (Reels):</strong> Для користувачів Instagram режим картинки в картинці наразі перебуває на етапі імплементації."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Якщо ви повертаєтеся у YouTube з мінівіджета, а там раптом з'їхали вбік кнопки \"Подобається\" — не лякайтеся. Це офіційний баг самого YouTube плеєра. Просто натисніть F5, і вони стануть на місце!</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Ми не блокуємо рекламу (Ads):</strong> Ми категорично не вмішуємось в рекламу, бо це суперечить правилам Google Web Store. <br /> Крутий лайфхак: встановіть собі окремий офіційний застосунок 'Ad-blocker'. Наша система автопрокрутки буде прекрасно і стабільно співпрацювати з ним в тандемі, пропускаючи всю рекламу!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Як працювати з плаваючим екраном (PiP)?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Це спеціальні гарячі клавіші, створені розробниками Chrome. Завдяки цьому ви <strong>можете перебувати у вкладці Telegram чи пошті</strong>, але в цей же момент керувати з клавіатури спливаючим відео. Ви можете змінити комбінації безпосередньо в налаштуваннях вашого браузера."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Незабаром"
+   },
+   "pip_label_default": {
+      "message": "на цій платформі"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Це тут поки не підтримується. Ми активно працюємо над розв’язанням проблеми!"
+   },
+   "pip_maintenance_title": {
+      "message": "PiP для Instagram у стадії розробки."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Будь ласка, спочатку запустіть автопрокрутку на $PLATFORM$, а тоді вмикайте PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Увімкніть автопрокрутку для цієї сторінки, а потім вмикайте PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Спершу увімкніть автопрокрутку"
+   },
+   "pip_ready_text": {
+      "message": "Режим PiP готовий. Сторінку оновлено успішно!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Наступне відео (Глобально)"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Грати/Пауза (Глобально)"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Минуле відео (Глобально)"
+   },
+   "pip_shortcuts_header": {
+      "message": "Глобальні гарячі клавіші PiP-режиму"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Гарячі клавіші, які працюють навіть із віконцем у фоновому режимі."
+   },
+   "pip_subtitle": {
+      "message": "Дивіться автопрокрутку у плаваючому вікні!"
+   },
+   "pip_support_default": {
+      "message": "Запустіть відео та увімкніть PiP на екрані"
+   },
+   "pip_support_facebook": {
+      "message": "Запустіть Reels та ввімкніть PiP!"
+   },
+   "pip_support_instagram": {
+      "message": "Увімкніть Reels і запустіть PiP!"
+   },
+   "pip_support_youtube": {
+      "message": "Запустіть Shorts і вмикайте PiP"
+   },
+   "pip_title": {
+      "message": "Режим \"Картинка в картинці\" (PiP)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Виберіть, де вмикати автопрокрутку"
+   },
+   "platforms_title": {
+      "message": "Соціальні платформи"
+   },
+   "refresh_default": {
+      "message": "Відновлення з'єднання сторінки браузером."
+   },
+   "refresh_instagram": {
+      "message": "Поновлення даних стрічки Instagram."
+   },
+   "refresh_tiktok": {
+      "message": "Ініціюємо перезапуск TikTok сесії."
+   },
+   "refresh_youtube": {
+      "message": "Оновлюємо процесор YouTube зараз."
+   },
+   "reset_body": {
+      "message": "Ви впевнені, що хочете розпочати все з чистого аркуша? Підтвердження обнулить всі зібрані статистичні криві кількості прочитаних відео на нуль (0) без шансу повернення інформації!"
+   },
+   "reset_title": {
+      "message": "Очищення бази журналу."
+   },
+   "shortcut_customize_btn": {
+      "message": "Персоналізувати"
+   },
+   "shortcut_next_video": {
+      "message": "До наступного кліпу"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Використовується, коли ви хочете особисто перемкнути відео, не чекаючи логіки автопрокрутки."
+   },
+   "shortcut_play_pause": {
+      "message": "Грати / Ставити на паузу"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Миттєво зупиняє або продовжує програвання."
+   },
+   "shortcut_press_key": {
+      "message": "Бракує натиску: стукніть по клавіатурній клавіші зараз."
+   },
+   "shortcut_prev_video": {
+      "message": "Повернутись до попереднього"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Прокрутити на один кліп назад."
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Кнопки працюватимуть лише під час активної вкладки"
+   },
+   "shortcuts_enable_title": {
+      "message": "Активувати гарячі клавіші"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Всі ці комбінації надійно функціонують в TikTok, Instagram та YouTube."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Локальні гарячі клавіші</strong> ловитимуть ваші натискання, тільки якщо відео-плеєр знаходяться у центрі вашої уваги та ви перебуваєте на самій цій сторінці."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Потужність глобальних PiP-кнопок:</strong> Якщо відео висить збоку у вигляді мінівіджета, ці функції без проблем ловитимуть ваші команди, яку вкладку ви б зараз не відвідували."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Для того щоб призначити власну комбінацію замініть кнопку прямо у вказаному полі вище, <strong>затиснувши обрану літеру на вашій клавіатурі.</strong> Вона збережеться миттєво."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Інтелектуальний захист вводу тексту: Якщо ви пишете пошуковий запит або коментар до відео, система розпізнає це і не прокручуватиме відео самостійно як відповідь на натискання клавіш, захищаючи ваш текст!"
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Як налаштувати гарячі клавіші?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Натискання цих кнопок на клавіатурі матимуть ефект лише тоді, коли ви безпосередньо перебуваєте на сторінці з увімкненим відео."
+   },
+   "shortcuts_page_header": {
+      "message": "Локальні гарячі клавіші"
+   },
+   "shortcuts_reset_all": {
+      "message": "Скинути до заводських установок"
+   },
+   "shortcuts_subtitle": {
+      "message": "Керуйте стрічкою прямо з вашої клавіатури"
+   },
+   "shortcuts_title": {
+      "message": "Гарячі клавіші"
+   },
+   "speed_control_subtitle": {
+      "message": "Виберіть комфортну швидкість відтворення"
+   },
+   "speed_control_title": {
+      "message": "Панель швидкості"
+   },
+   "speed_label": {
+      "message": "Швидкість плеєра"
+   },
+   "speed_normal": {
+      "message": "Нормальна (1×)"
+   },
+   "stats_export_btn": {
+      "message": "Експортувати дані (CSV)"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Імпортувати дані (CSV)"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Обнулити всю історію"
+   },
+   "stats_subtitle": {
+      "message": "Відстежуйте ваші перегляди та витрачений час"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Центр статистики"
+   },
+   "stats_total_scrolls": {
+      "message": "Загальна кількість"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Прокрутка: ВИМКНЕНО"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Прокрутка: УВІМКНЕНО"
+   },
+   "status_not_supported": {
+      "message": "Сторінка не підтримується"
+   },
+   "status_pip_disabled": {
+      "message": "PiP ВИМКНУТО"
+   },
+   "status_pip_enabled": {
+      "message": "PiP УВІМКНЕНО"
+   },
+   "status_supported_autoscroll": {
+      "message": "Тут працює • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Працює • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

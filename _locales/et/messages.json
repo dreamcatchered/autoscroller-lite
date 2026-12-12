@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Blokeeri Reelsi ekraan pausiks pärast määratud intervalli."
+   },
+   "break_enable_title": {
+      "message": "Lülita Pausimeeldetuletused Sisse"
+   },
+   "break_interval_label": {
+      "message": "Meeldetuletuse Intervall (minutid)"
+   },
+   "break_subtitle": {
+      "message": "Seadista pausimeeldetuletused ja video kiiruse juhtimine"
+   },
+   "break_title": {
+      "message": "Pausi Seaded"
+   },
+   "btn_cancel": {
+      "message": "Tühista"
+   },
+   "btn_confirm": {
+      "message": "Kinnita"
+   },
+   "ext_description": {
+      "message": "YouTube Shortsi, TikToki, Instagrami ja Facebooki Reelsi automaatne kerimine. Vaata PiP-režiimis, video kiirus ja pausitaimer"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Märkus:</strong> Reelsi ja Shortsi jaoks pole ühelgi platvormil reklaamivaba funktsiooni, kuna natiivsete reklaamide eemaldamine rikuks YouTube'i, TikToki ja Instagrami poliitikaid, mis võib kaasa tuua meie tööriista eemaldamise. <br /> <strong>Nõuanne:</strong> Parima kogemuse saamiseks kasuta meie laiendusega koos reklaamiblokeerijat. Nii saad nautida sujuvat automaatset kerimist ilma katkestusteta!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Kuidas see laiendus töötab?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privaatsus:</strong> Kõik sinu andmed jäävad kohalikuks ja sünkroniseeritakse ainult sinu Chrome'i kontoga. Ühtegi välist serverit, ühtegi andmete kogumist."
+   },
+   "guide_step_1": {
+      "message": "1. Ava toetatud leht/URL ja lülita automaatne kerimine platvormi jaoks sisse."
+   },
+   "guide_step_2": {
+      "message": "2. Värskenda lehte üks kord pärast aktiveerimist initsialiseerimiseks."
+   },
+   "guide_step_3": {
+      "message": "3. Paranda Videote Vaatamist (Valikuline): Lülita Pilt-pildis (PiP) sisse vahekaardil Hõljuv Video ja naudi automaatset kerimist PiP aknas. Lohista või muuda PiP akna suurust oma eelistuse järgi."
+   },
+   "guide_subtitle": {
+      "message": "Alusta vähem kui minutiga"
+   },
+   "guide_title": {
+      "message": "Kiirjuhend"
+   },
+   "guide_trouble_1": {
+      "message": "1. Kui automaatne kerimine ei tööta, veendu, et oled õigel Shortsi/Reelsi URL-il/lehel ja värskenda."
+   },
+   "guide_trouble_2": {
+      "message": "2. Kui märkad vilkuvaid ikoone pärast PiP aknast naasmist YT Shortsis, palun värskenda lehte. See on YouTube'i poolne kontroll ja on meie skripti kontrolli alt väljas."
+   },
+   "guide_trouble_3": {
+      "message": "3. PiP-režiimi aktiveerimiseks TikTokis: lülita funktsioon sisse, sulge hüpikaken, oota lehe automaatset värskendamist ja ava seejärel liides uuesti seadistuse lõpetamiseks."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Veaotsing</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Pausitaimer"
+   },
+   "nav_floating_vid": {
+      "message": "Hõljuv Video"
+   },
+   "nav_platforms": {
+      "message": "Platvormid"
+   },
+   "nav_quick_guide": {
+      "message": "Kiirjuhend"
+   },
+   "nav_shortcut_key": {
+      "message": "Kiirklahvid"
+   },
+   "nav_statistics": {
+      "message": "Minu Statistika"
+   },
+   "pip_customize_chrome": {
+      "message": "Kohanda Chrome'i Seadetes"
+   },
+   "pip_guide_1": {
+      "message": "1. Veendu, et sinu <strong>internetikiirus</strong> on piisavalt hea Pilt-pildis funktsiooni kasutamiseks ilma viivituseta."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>PiP-režiimi aktiveerimiseks YouTube Shortsis või Facebook Reelsis:</strong> <br /> Esmalt veendu, et automaatne kerimine on platvormil sisse lülitatud. Seejärel lülita funktsioon sisse ja oota, kuni leht automaatselt värskendub. Pärast värskendamist näed PiP ikooni paremas ülanurgas; klõpsa sellel akna avamiseks. Seejärel saad PiP akent lohistada või selle suurust muuta. Naudi nüüd automaatset kerimist PiP-režiimis!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>PiP-režiimi aktiveerimiseks TikTokis:</strong> <br /> Lülita funktsioon sisse, sulge hüpikaken, värskenda lehte ja ava seejärel liides uuesti seadistuse lõpetamiseks."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Tulekul: Pilt-pildis funktsioon Instagramis.</strong> Praegu pole Instagram Reelsi jaoks saadaval."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Kui märkad vilkuvaid ikoone pärast PiP aknast naasmist, eriti YT Shortsis, palun värskenda YouTube Shortsi lehte.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Reelsi ja Shortsi jaoks pole ühelgi platvormil reklaamivaba funktsiooni:</strong> Natiivsete reklaamide eemaldamine rikuks YouTube'i, TikToki ja Instagrami poliitikaid, mis võib kaasa tuua meie tööriista eemaldamise. Nõuanne: Parima kogemuse saamiseks kasuta meie laiendusega koos reklaamiblokeerijat. Nii saad nautida sujuvat automaatset kerimist ilma katkestusteta!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Kuidas PiP töötab?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Need on brauseritaseme kiirklahvid Chrome'i kaudu — need töötavad <strong>igalt vahekaardilt</strong>, isegi kui PiP aken on fookuses. Saad neid kohandada Chrome'i laienduste kiirklahvide seadetes."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Tulekul"
+   },
+   "pip_label_default": {
+      "message": "see platvorm"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reelsi PiP on ajutiselt kättesaamatu. Töötame selle kallal."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reelsi PiP tuleb peagi."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Lülita $PLATFORM$ automaatne kerimine sisse ja seejärel aktiveeri PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Lülita automaatne kerimine selle platvormi jaoks sisse ja seejärel aktiveeri PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Lülita esmalt automaatne kerimine sisse"
+   },
+   "pip_ready_text": {
+      "message": "PiP on sellel lehel valmis, automaatne värskendamine aktiveeritud!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Järgmine Video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Esita / Peata"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Eelmine Video"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP-režiimi Kiirklahvid"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Töötavad isegi kui PiP aken on fookuses"
+   },
+   "pip_subtitle": {
+      "message": "Aktiveeri automaatne kerimine Pilt-pildis režiimis, Naudi!"
+   },
+   "pip_support_default": {
+      "message": "Ava video ja lülita siin PiP sisse"
+   },
+   "pip_support_facebook": {
+      "message": "Ava Reelsi video ja lülita siin PiP sisse"
+   },
+   "pip_support_instagram": {
+      "message": "Ava Reelsi video ja lülita siin PiP sisse"
+   },
+   "pip_support_youtube": {
+      "message": "Ava Shortsi video ja lülita siin PiP sisse"
+   },
+   "pip_title": {
+      "message": "PiP-režiim"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Halda automaatse kerimise seadeid erinevate platvormide jaoks"
+   },
+   "platforms_title": {
+      "message": "Platvormid"
+   },
+   "refresh_default": {
+      "message": "Lehe automaatne värskendamine"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reelsi lehe automaatne värskendamine"
+   },
+   "refresh_tiktok": {
+      "message": "TikToki lehe automaatne värskendamine"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shortsi lehe automaatne värskendamine"
+   },
+   "reset_body": {
+      "message": "See kustutab kogu- ja päevaloendused kõigi platvormide jaoks."
+   },
+   "reset_title": {
+      "message": "Lähtesta Statistika?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Kohanda"
+   },
+   "shortcut_next_video": {
+      "message": "Järgmine Video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Hüppa voos järgmise reeli või shordi juurde"
+   },
+   "shortcut_play_pause": {
+      "message": "Esita / Peata"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Lülita praeguse reeli või shordi taasesitust"
+   },
+   "shortcut_press_key": {
+      "message": "Vajuta klahvi…"
+   },
+   "shortcut_prev_video": {
+      "message": "Eelmine Video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Navigeeri voos eelmise reeli või shordi juurde"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Juhi videoid oma klaviatuuriga kõigil platvormidel"
+   },
+   "shortcuts_enable_title": {
+      "message": "Lülita Kiirklahvid Sisse"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Kiirklahvid töötavad kõigil toetatud platvormidel — YouTube Shorts, TikTok, Instagram Reels & Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Lehe kiirklahvid</strong> (ülal) töötavad, kui vahekaart on fookuses."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP kiirklahvid</strong> töötavad isegi siis, kui PiP aken on fookuses või sa oled teisel vahekaardil."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Klõpsa ülal mis tahes klahvikastil, et <strong>salvestada uus kiirklahv</strong>, ja vajuta seejärel soovitud klahvikombinatsiooni."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Kiirklahvid on keelatud, kui sa tipid otsinguribadesse, kommentaaridesse või sisestusväljadesse."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Kuidas Kiirklahvid töötavad?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Need töötavad, kui platvormi vahekaart on fookuses, mis tähendab, et pead esmalt lülitama automaatse kerimise platvormi jaoks sisse."
+   },
+   "shortcuts_page_header": {
+      "message": "Lehe Kiirklahvid"
+   },
+   "shortcuts_reset_all": {
+      "message": "Lähtesta Kõik Vaikeväärtustele"
+   },
+   "shortcuts_subtitle": {
+      "message": "Juhi video taasesitust kiirklahvidega"
+   },
+   "shortcuts_title": {
+      "message": "Kiirklahvid"
+   },
+   "speed_control_subtitle": {
+      "message": "Kohanda automaatselt keritud videote vaikekiirust"
+   },
+   "speed_control_title": {
+      "message": "Video Kiiruse Juhtimine"
+   },
+   "speed_label": {
+      "message": "Kiirus"
+   },
+   "speed_normal": {
+      "message": "1× (Tavaline)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Keerutamiseks lisa kirjeid!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Selge"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebooki rullid"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube'i lühivideod"
+   },
+   "spinwheel_default_5": {
+      "message": "Lugege lühijuhendit"
+   },
+   "spinwheel_default_6": {
+      "message": "Katkesta"
+   },
+   "spinwheel_duration": {
+      "message": "Kestus"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Eepiline"
+   },
+   "spinwheel_duration_long": {
+      "message": "Pikk"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Tavaline"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Kiire"
+   },
+   "spinwheel_entries_title": {
+      "message": "Sissekanded"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Lisa uus kirje…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Lisage või eemaldage loendist kirjeid – ratast värskendatakse reaalajas."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Vajutage nuppu <strong>SPIN</strong> ja oodake, kuni ratas juhusliku sisestamise korral peatub."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Võitja kuvatakse pidustusanimatsiooniga!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Reguleerige tsentrifuugimise kestust ja lülitage heliefekte, kasutades ratta all olevaid juhtnuppe."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Teie kanded, seaded ja võitjate ajalugu salvestatakse automaatselt."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Kuidas Spin the Wheel töötab?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Pole veel keerutusi"
+   },
+   "spinwheel_history_title": {
+      "message": "Võitja ajalugu"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Eemalda kirje"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Lähtesta vaikeseadetele"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Heliefektid"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPIN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Kas te ei suuda otsustada, mida vaadata? Las ratas otsustab sinu eest!"
+   },
+   "spinwheel_title": {
+      "message": "Keerake ratast"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Äge!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Võitja!"
+   },
+   "stats_export_btn": {
+      "message": "Ekspordi CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Impordi Andmed"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Lähtesta Statistika"
+   },
+   "stats_subtitle": {
+      "message": "Kerimiste arv ja andmete haldamine"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistika"
+   },
+   "stats_total_scrolls": {
+      "message": "Kerimisi Kokku"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Automaatne kerimine väljas"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Automaatne kerimine sees"
+   },
+   "status_not_supported": {
+      "message": "Sellel lehel ei toetata"
+   },
+   "status_pip_disabled": {
+      "message": "PiP väljas"
+   },
+   "status_pip_enabled": {
+      "message": "PiP sees"
+   },
+   "status_supported_autoscroll": {
+      "message": "Toetatud siin • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Toetatud siin • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

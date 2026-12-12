@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "સેટ કરેલા ઇન્ટરવલ પછી બ્રેક માટે Reels સ્ક્રીન બ્લોક કરો."
+   },
+   "break_enable_title": {
+      "message": "બ્રેક રિમાઇન્ડર્સ ચાલુ કરો"
+   },
+   "break_interval_label": {
+      "message": "રિમાઇન્ડર ઇન્ટરવલ (મિનિટ)"
+   },
+   "break_subtitle": {
+      "message": "બ્રેક રિમાઇન્ડર્સ અને વીડિયો સ્પીડ કંટ્રોલ સેટ કરો"
+   },
+   "break_title": {
+      "message": "બ્રેક સેટિંગ્સ"
+   },
+   "btn_cancel": {
+      "message": "રદ કરો"
+   },
+   "btn_confirm": {
+      "message": "પુષ્ટિ કરો"
+   },
+   "ext_description": {
+      "message": "YouTube Shorts, TikTok, Instagram & Facebook Reels ઓટો સ્ક્રોલ. PiP માં જુઓ, વીડિયો સ્પીડ & બ્રેક ટાઈમર"
+   },
+   "guide_ads_note": {
+      "message": "<strong>નોંધ:</strong> કોઈ પ્લેટફોર્મ પર Reels અને Shorts માટે એડ-ફ્રી ફીચર નથી, કારણ કે નેટિવ એડ્સ દૂર કરવાથી YouTube, TikTok અને Instagram ની પોલિસીઓનું ઉલ્લંઘન થશે, જે અમારા ટૂલને દૂર કરવામાં પરિણમી શકે. <br /> <strong>ટિપ:</strong> શ્રેષ્ઠ અનુભવ માટે, અમારા એક્સટેન્શન સાથે AdBlocker વાપરો. આ રીતે તમે વિક્ષેપ વિના સરળ ઓટો-સ્ક્રોલિંગ માણી શકો!"
+   },
+   "guide_how_works": {
+      "message": "<strong>આ એક્સટેન્શન કેવી રીતે કામ કરે છે?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>ગોપનીયતા:</strong> તમારો બધો ડેટા લોકલ રહે છે અને ફક્ત તમારા Chrome એકાઉન્ટ સાથે સિંક થાય છે. કોઈ બાહ્ય સર્વર નહીં, કોઈ ડેટા કલેક્શન નહીં."
+   },
+   "guide_step_1": {
+      "message": "1. సపోર્ટેడ પેજ/URL ખોલો અને પ્લેટફોર્મ્સ માટે ઓટો-સ્ક્રોલ ચાલુ કરો."
+   },
+   "guide_step_2": {
+      "message": "2. ઇનિશિયલાઇઝ કરવા માટે એક્ટિવેટ કર્યા પછી પેજ એક વાર રિફ્રેશ કરો."
+   },
+   "guide_step_3": {
+      "message": "3. વીડિયો જોવાનો અનુભવ સુધારો (ઐચ્છિક): ફ્લોટિંગ વીડિયો ટૅબમાં પિક્ચર-ઇન-પિક્ચર (PiP) ચાલુ કરો, અને PiP વિન્ડોમાં ઓટો-સ્ક્રોલ માણો. PiP વિન્ડોને ડ્રેગ અથવા રિસાઇઝ કરો."
+   },
+   "guide_subtitle": {
+      "message": "એક મિનિટ કરતાં ઓછામાં શરૂ કરો"
+   },
+   "guide_title": {
+      "message": "ઝડપી માર્ગદર્શિકા"
+   },
+   "guide_trouble_1": {
+      "message": "1. જો ઓટો-સ્ક્રોલ કામ ન કરે, તો ખાતરી કરો કે તમે યોગ્ય Shorts/Reels URL/પેજ પર છો અને રિફ્રેશ કરો."
+   },
+   "guide_trouble_2": {
+      "message": "2. જો YT Shorts પર PiP વિન્ડોથી પાછા ફર્યા પછી ઝબકતા આઇકોન્સ દેખાય, તો પેજ રિફ્રેશ કરો. આ YouTube ની બાજુનું કંટ્રોલ છે અને અમારા સ્ક્રિપ્ટના નિયંત્રણ બહાર છે."
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTok પર PiP મોડ એક્ટિવેટ કરવા માટે: ફીચર ચાલુ કરો, પોપઅપ ઇન્ટરફેસ બંધ કરો, પેજ ઓટો-રિફ્રેશ થાય ત્યાં સુધી રાહ જુઓ, પછી સેટઅપ પૂરું કરવા ઇન્ટરફેસ ફરીથી ખોલો."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>સમસ્યા નિવારણ</strong>"
+   },
+   "nav_break_timer": {
+      "message": "બ્રેક ટાઈમર"
+   },
+   "nav_floating_vid": {
+      "message": "ફ્લોટિંગ વીડિયો"
+   },
+   "nav_platforms": {
+      "message": "પ્લેટફોર્મ્સ"
+   },
+   "nav_quick_guide": {
+      "message": "ઝડપી માર્ગદર્શિકા"
+   },
+   "nav_shortcut_key": {
+      "message": "શોર્ટકટ કી"
+   },
+   "nav_statistics": {
+      "message": "મારા આંકડા"
+   },
+   "pip_customize_chrome": {
+      "message": "Chrome સેટિંગ્સમાં કસ્ટમાઇઝ કરો"
+   },
+   "pip_guide_1": {
+      "message": "1. ખાતરી કરો કે તમારી <strong>ઇન્ટરનેટ સ્પીડ</strong> પિક્ચર-ઇન-પિક્ચર ફીચર લેગ વિના વાપરવા માટે પૂરતી સારી છે."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>YouTube Shorts અથવા Facebook Reels પર PiP મોડ એક્ટિવેટ કરવા માટે:</strong> <br /> પહેલાં ખાતરી કરો કે ઓટો-સ્ક્રોલ પ્લેટફોર્મ પર ચાલુ છે. પછી ફીચર ચાલુ કરો અને પેજ ઓટોમેટિકલી રિફ્રેશ થાય ત્યાં સુધી રાહ જુઓ. રિફ્રેશ થયા પછી, તમને ઉપર જમણા ખૂણામાં PiP આઇકોન દેખાશે; વિન્ડો ખોલવા માટે તેના પર ક્લિક કરો. તમે PiP વિન્ડોને ડ્રેગ અથવા રિસાઇઝ કરી શકો છો. હવે PiP મોડમાં ઓટો-સ્ક્રોલ માણો!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>TikTok પર PiP મોડ એક્ટિવેટ કરવા માટે:</strong> <br /> ફીચર ચાલુ કરો, પોપઅપ ઇન્ટરફેસ બંધ કરો, પેજ રિફ્રેશ કરો અને પછી સેટઅપ પૂરું કરવા માટે ઇન્ટરફેસ ફરીથી ખોલો."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>જલ્દી આવશે, Instagram પર પિક્ચર-ઇન-પિક્ચર ફીચર.</strong> હાલમાં Instagram Reels માટે ઉપલબ્ધ નથી."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>જો PiP વિન્ડોથી પાછા ફર્યા પછી ઝબકતા આઇકોન્સ દેખાય, ખાસ કરીને YT Shorts પર, તો કૃપા કરીને YouTube Shorts પેજ રિફ્રેશ કરો.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>કોઈ પ્લેટફોર્મ પર Reels અને Shorts માટે એડ-ફ્રી ફીચર નથી:</strong> નેટિવ એડ્સ દૂર કરવાથી YouTube, TikTok અને Instagram ની પોલિસીઓનું ઉલ્લંઘન થશે, જે અમારા ટૂલને દૂર કરવામાં પરિણમી શકે. ટિપ: શ્રેષ્ઠ અનુભવ માટે, અમારા એક્સટેન્શન સાથે AdBlocker વાપરો. આ રીતે તમે વિક્ષેપ વિના સરળ ઓટો-સ્ક્રોલિંગ માણી શકો!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>PiP કેવી રીતે કામ કરે છે?</strong>"
+   },
+   "pip_info_note": {
+      "message": "આ Chrome દ્વારા બ્રાઉઝર-લેવલ શોર્ટકટ્સ છે — આ <strong>કોઈપણ ટૅબ</strong> થી કામ કરે છે, PiP વિન્ડો ફોકસમાં હોય ત્યારે પણ. તમે Chrome ના એક્સટેન્શન શોર્ટકટ સેટિંગ્સમાં કસ્ટમાઇઝ કરી શકો છો."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — જલ્દી આવશે"
+   },
+   "pip_label_default": {
+      "message": "આ પ્લેટફોર્મ"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reels માટે PiP હાલમાં ઉપલબ્ધ નથી. અમે તેના પર કામ કરી રહ્યા છીએ."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP જલ્દી આવશે."
+   },
+   "pip_notice_desc_platform": {
+      "message": "$PLATFORM$ ઓટો-સ્ક્રોલ ચાલુ કરો અને પછી PiP એક્ટિવેટ કરો.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "આ પ્લેટફોર્મ માટે ઓટો-સ્ક્રોલ ચાલુ કરો અને પછી PiP એક્ટિવેટ કરો."
+   },
+   "pip_notice_enable_first": {
+      "message": "પહેલાં ઓટો-સ્ક્રોલ ચાલુ કરો"
+   },
+   "pip_ready_text": {
+      "message": "PiP આ પેજ પર તૈયાર છે, ઓટો-રિફ્રેશ એક્ટિવેટ થયું!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "આગલો વીડિયો"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "પ્લે / પોઝ"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "પાછલો વીડિયો"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP મોડ શોર્ટકટ્સ"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "PiP વિન્ડો ફોકસમાં હોય ત્યારે પણ કામ કરે છે"
+   },
+   "pip_subtitle": {
+      "message": "પિક્ચર-ઇન-પિક્ચર મોડમાં ઓટો-સ્ક્રોલ ચાલુ કરો, માણો!"
+   },
+   "pip_support_default": {
+      "message": "એક વીડિયો ખોલો અને પછી અહીં PiP ચાલુ કરો"
+   },
+   "pip_support_facebook": {
+      "message": "એક Reels વીડિયો ખોલો અને પછી અહીં PiP ચાલુ કરો"
+   },
+   "pip_support_instagram": {
+      "message": "એક Reels વીડિયો ખોલો અને પછી અહીં PiP ચાલુ કરો"
+   },
+   "pip_support_youtube": {
+      "message": "એક Shorts વીડિયો ખોલો અને પછી અહીં PiP ચાલુ કરો"
+   },
+   "pip_title": {
+      "message": "PiP મોડ"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "વિવિધ પ્લેટફોર્મ્સ માટે ઓટો-સ્ક્રોલ સેટિંગ્સ મેનેજ કરો"
+   },
+   "platforms_title": {
+      "message": "પ્લેટફોર્મ્સ"
+   },
+   "refresh_default": {
+      "message": "પેજ ઓટો-રિફ્રેશ"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels પેજ ઓટો-રિફ્રેશ"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok પેજ ઓટો-રિફ્રેશ"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shorts પેજ ઓટો-રિફ્રેશ"
+   },
+   "reset_body": {
+      "message": "આ બધા પ્લેટફોર્મ્સ માટે કુલ અને દૈનિક ગણતરી ડિલીટ કરશે."
+   },
+   "reset_title": {
+      "message": "આંકડા રીસેટ કરવા?"
+   },
+   "shortcut_customize_btn": {
+      "message": "કસ્ટમાઇઝ"
+   },
+   "shortcut_next_video": {
+      "message": "આગલો વીડિયો"
+   },
+   "shortcut_next_video_desc": {
+      "message": "ફીડમાં આગલા રીલ અથવા શોર્ટ પર જાઓ"
+   },
+   "shortcut_play_pause": {
+      "message": "પ્લે / પોઝ"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "વર્તમાન રીલ અથવા શોર્ટનું પ્લેબેક ટૉગલ કરો"
+   },
+   "shortcut_press_key": {
+      "message": "કી દબાવો…"
+   },
+   "shortcut_prev_video": {
+      "message": "પાછલો વીડિયો"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "ફીડમાં પાછલા રીલ અથવા શોર્ટ પર જાઓ"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "બધા પ્લેટફોર્મ્સ પર તમારા કીબોર્ડ વડે વીડિયોઝ કંટ્રોલ કરો"
+   },
+   "shortcuts_enable_title": {
+      "message": "શોર્ટકટ કી ચાલુ કરો"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. શોર્ટકટ્સ બધા સપોર્ટેડ પ્લેટફોર્મ્સ પર કામ કરે છે — YouTube Shorts, TikTok, Instagram Reels & Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>પેજ શોર્ટકટ્સ</strong> (ઉપર) ટૅબ ફોકસમાં હોય ત્યારે કામ કરે છે."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP શોર્ટકટ્સ</strong> PiP વિન્ડો ફોકસમાં હોય અથવા તમે બીજા ટૅબ પર હોવ ત્યારે પણ કામ કરે છે."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. <strong>નવો શોર્ટકટ રેકોર્ડ</strong> કરવા માટે ઉપરના કોઈપણ કી બોક્સ પર ક્લિક કરો, પછી ઇચ્છિત કી કોમ્બિનેશન દબાવો."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. સર્ચ બાર્સ, કોમેન્ટ્સ અથવા ઇનપુટ ફીલ્ડ્સમાં ટાઇપ કરતી વખતે શોર્ટકટ્સ ડિસેબલ થાય છે."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>શોર્ટકટ કી કેવી રીતે કામ કરે છે?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "આ ત્યારે કામ કરે છે જ્યારે પ્લેટફોર્મ ટૅબ ફોકસમાં હોય, એટલે કે તમારે પહેલાં પ્લેટફોર્મ માટે ઓટો-સ્ક્રોલ ચાલુ કરવું જોઈએ."
+   },
+   "shortcuts_page_header": {
+      "message": "પેજ શોર્ટકટ્સ"
+   },
+   "shortcuts_reset_all": {
+      "message": "બધા ડિફોલ્ટ પર રીસેટ કરો"
+   },
+   "shortcuts_subtitle": {
+      "message": "કીબોર્ડ શોર્ટકટ્સ વડે વીડિયો પ્લેબેક કંટ્રોલ કરો"
+   },
+   "shortcuts_title": {
+      "message": "શોર્ટકટ કી"
+   },
+   "speed_control_subtitle": {
+      "message": "ઓટો-સ્ક્રોલ થયેલા વીડિયોઝ માટે ડિફોલ્ટ સ્પીડ એડજસ્ટ કરો"
+   },
+   "speed_control_title": {
+      "message": "વીડિયો સ્પીડ કંટ્રોલ"
+   },
+   "speed_label": {
+      "message": "સ્પીડ"
+   },
+   "speed_normal": {
+      "message": "1× (સામાન્ય)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "સ્પિન કરવા માટે પ્રવેશો ઉમેરો!"
+   },
+   "spinwheel_clear_history": {
+      "message": "સ્પષ્ટ"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "ઇન્સ્ટાગ્રામ રીલ"
+   },
+   "spinwheel_default_3": {
+      "message": "ફેસબુક રીલ્સ"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube શોર્ટ્સ"
+   },
+   "spinwheel_default_5": {
+      "message": "વાંચો ઝડપી માર્ગદર્શિકા"
+   },
+   "spinwheel_default_6": {
+      "message": "બ્રેક"
+   },
+   "spinwheel_duration": {
+      "message": "અવધિ"
+   },
+   "spinwheel_duration_epic": {
+      "message": "મહાકાવ્ય"
+   },
+   "spinwheel_duration_long": {
+      "message": "લાંબી"
+   },
+   "spinwheel_duration_normal": {
+      "message": "સામાન્ય"
+   },
+   "spinwheel_duration_quick": {
+      "message": "ઝડપી"
+   },
+   "spinwheel_entries_title": {
+      "message": "એન્ટ્રીઓ"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "નવી એન્ટ્રી ઉમેરો."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. સૂચિમાંથી એન્ટ્રીઓ ઉમેરો અથવા દૂર કરો — વ્હીલ રીઅલ ટાઇમમાં અપડેટ થાય છે."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. <strong>સ્પિન</strong> ને હિટ કરો અને રેન્ડમ એન્ટ્રી પર વ્હીલ બંધ થાય તેની રાહ જુઓ."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. વિજેતા ઉજવણી એનિમેશન સાથે પ્રદર્શિત થાય છે!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. ચક્રની નીચેના નિયંત્રણોનો ઉપયોગ કરીને સ્પિન અવધિને સમાયોજિત કરો અને ધ્વનિ અસરોને ટૉગલ કરો."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. તમારી એન્ટ્રીઓ, સેટિંગ્સ અને વિજેતા ઇતિહાસ આપમેળે સાચવવામાં આવે છે."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>સ્પિન ધ વ્હીલ કેવી રીતે કામ કરે છે?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "હજુ સુધી કોઈ ફરતું નથી"
+   },
+   "spinwheel_history_title": {
+      "message": "વિજેતા ઇતિહાસ"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "એન્ટ્રી દૂર કરો"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "ડિફોલ્ટ પર રીસેટ કરો"
+   },
+   "spinwheel_sound_effects": {
+      "message": "સાઉન્ડ ઇફેક્ટ્સ"
+   },
+   "spinwheel_spin_btn": {
+      "message": "સ્પિન"
+   },
+   "spinwheel_subtitle": {
+      "message": "શું જોવું તે નક્કી કરી શકતા નથી? વ્હીલને તમારા માટે નક્કી કરવા દો!"
+   },
+   "spinwheel_title": {
+      "message": "સ્પિન ધ વ્હીલ"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "અદ્ભુત!"
+   },
+   "spinwheel_winner_label": {
+      "message": "વિજેતા!"
+   },
+   "stats_export_btn": {
+      "message": "CSV એક્સપોર્ટ કરો"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "ડેટા ઇમ્પોર્ટ કરો"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "આંકડા રીસેટ કરો"
+   },
+   "stats_subtitle": {
+      "message": "સ્ક્રોલ ગણતરી અને ડેટા મેનેજમેન્ટ"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "આંકડા"
+   },
+   "stats_total_scrolls": {
+      "message": "કુલ સ્ક્રોલ્સ"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "ઓટો-સ્ક્રોલ બંધ"
+   },
+   "status_autoscroll_enabled": {
+      "message": "ઓટો-સ્ક્રોલ ચાલુ"
+   },
+   "status_not_supported": {
+      "message": "આ પેજ પર સપોર્ટેડ નથી"
+   },
+   "status_pip_disabled": {
+      "message": "PiP બંધ"
+   },
+   "status_pip_enabled": {
+      "message": "PiP ચાલુ"
+   },
+   "status_supported_autoscroll": {
+      "message": "અહીં સપોર્ટેડ • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "અહીં સપોર્ટેડ • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

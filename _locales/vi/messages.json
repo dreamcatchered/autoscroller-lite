@@ -1,0 +1,353 @@
+{
+   "brand_name": {
+      "message": "Tự động cuộn"
+   },
+   "break_enable_subtitle": {
+      "message": "Khi đã đạt đến thanh máu thời gian, bộ khóa sẽ sập màn hình đen báo bạn đã đến lúc nên chớp đôi mắt nghỉ."
+   },
+   "break_enable_title": {
+      "message": "Bật Nhắc Nhở Nghỉ"
+   },
+   "break_interval_label": {
+      "message": "Khoảng thời gian (phút)"
+   },
+   "break_subtitle": {
+      "message": "Kiểm soát việc đắm chìm vào lướt mạng vô tận"
+   },
+   "break_title": {
+      "message": "Thiết lập nghỉ ngơi"
+   },
+   "btn_cancel": {
+      "message": "Hoảng.Thôi Tha Cho Tụi Nó!"
+   },
+   "btn_confirm": {
+      "message": "Tiêu Hủy Không Thể Cãn Bóng"
+   },
+   "ext_description": {
+      "message": "Tự động cuộn cho YouTube Shorts, TikTok, Instagram và Facebook Reels. Xem video dưới dạng Hình trong Hình (PiP), quản lý tốc độ."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Cớ sao không làm gỏi bọn Quảng Cáo tào lao?</strong> Thưa Ngài. Luật tối cao YouTube bóp gáy chuyện xé chui quảng cáo, App non yếu bị xử tử thiêu sống lột trên Store lập tức. <br /> <strong>Mưu Hèn Kế Bẩn Dành Cho Sếp:</strong> Đặt ngầm 1 tảng đá Ad-Blockers mướn chùa ngoài kia của thiên hạ. Trình giả lập của họ cản lại. Và bộ điều hành Autoscroll của chúng ta rảnh chọc cho sếp trôi xuyên quảng cáo như 1 vị thần trơn tru mà ko hề chém nhau kẹt lệnh!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Đường dẫn nào tạo ra sự màu nhiệm này?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Kỷ cương bảo mật:</strong> Chúng ta sòng phẳng nhé, chả có đoạn code ma xó nào thu chuồn đi nhặt nhạnh History của chư vị mang trả chúa sơn lâm Sever đâu. Máy của chư vị, hồ sơ của chư vị! Yên phận nằm gọn kẽ an toàn!"
+   },
+   "guide_step_1": {
+      "message": "1. Khởi đánh mục tiêu Video trên sóng (vd tiktok hay shorts). Táp mạnh vô khung Extension nằm khép bên phải góc cao kia, Kéo Sập Cổng tắt ON Autoscroll (chế độ Cuộn)."
+   },
+   "guide_step_2": {
+      "message": "2. CẢNH GIÁC THÉP: Nếu vừa cài tiện ích xong mà chưa nẹt nạp gì cả. Gõ chưởng làm mới trang (phím thần thánh Refresh F5) 1 đường cơ bản cho em nó hòa huyết sắc."
+   },
+   "guide_subtitle": {
+      "message": "Nội Trình Cơ Chế Vận Hành Đỉnh Cao"
+   },
+   "guide_title": {
+      "message": "Biên Niên Sử Setup (1 Phút)"
+   },
+   "guide_trouble_1": {
+      "message": "1. Thằng auto chây ỳ dậm chân tại chỗ? Coi chừng lạc lối đi sai liên kết mạng (kiểm lại mác đuôi trang coi có chữ /shorts hay tiktok chuẩn ko). Quất ngay phím Reset Hồi Sinh - Làm Mới Page F5."
+   },
+   "guide_trouble_2": {
+      "message": "2. Giao mạo bị lệch lạc YouTube Bugged: Trồi từ Mini Tivi gộp hắt về màn tổng khung hình lớn bị lag xiên mẹ cái like nút tym méo qua lại. Do tụi Youtube cùi đấy! Đập bàn đập F5(Refresh) trang kéo về zin phẳng lỳ!!"
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTok dở hơi kẹt lẫy nòng của PiP : Kéo ga mở PiP tiktok lên sếp cứ kệ gạt tay ĐÓNG sập màn Pop-UP Setting (bảng công cụ tụi này xuống) TIKTOK nhận áp suất ép tự ép lùi reload đâm ra cửa sổ bé luôn."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Trạm Cứu Hộ Lỗi BUG & Giải Độc Cơ Học</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Nhắc nhở nghỉ"
+   },
+   "nav_floating_vid": {
+      "message": "Video nổi"
+   },
+   "nav_platforms": {
+      "message": "Nền tảng"
+   },
+   "nav_quick_guide": {
+      "message": "Hướng dẫn nhanh"
+   },
+   "nav_shortcut_key": {
+      "message": "Phím tắt"
+   },
+   "nav_statistics": {
+      "message": "Thống kê của tôi"
+   },
+   "pip_customize_chrome": {
+      "message": "Làm thủ tục đổi trong trang bảo mật của Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Vui lòng đảm bảo bạn có một <strong>Nguồn kết nối mạng Ổn Định</strong> cho trải nghiệm xem tự động cuộn không bị giật lag."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Thiết lập dành cho YouTube Shorts / Facebook Reels:</strong> <br /> Phải đảm bảo rằng công tắc Tự động cuộn đang ở chế độ BẬT. Sau đó, nhấp vào nút PiP và để trang web tự động tải lại (load). Sau khi tải xong, sẽ xuất hiện một biểu tượng nhỏ xíu ở góc trên cùng bên phải. Chỉ việc nhấp, cửa sổ sẽ ngay lập tức tách ra như một chiếc TV di động nổi trên các ứng dụng khác!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Sử dụng cho nền tảng TikTok PiP:</strong> <br /> Mọi chuyện sẽ dễ thở hơn: nhấp nút kích hoạt, ĐÓNG thanh menu tiện ích của chúng tôi lại. TikTok sẽ tự nhận diện tín hiệu để tự động khởi động cửa sổ theo ý bạn."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Lưu ý cho khu vực Instagram (PiP):</strong> Vì thuật toán bảo vệ của Instagram Reels, hiện tại tính năng PiP đã tạm đóng băng để bảo trì hệ thống cho phiên bản này."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Chuyến về chế độ thường: Nếu chuyển từ PiP YouTube về chế độ hiển thị toàn màn hình, các nút Layout (Like/Dislike) có thể bị biến dạng. Đừng giận dữ báo cáo lỗi vì hệ thống của YOUTUBE bị như vậy! Hãy (Nhấn nút F5) để tải lại là mọi thứ sẽ như cũ ngay lập tức!</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Đây không phải bộ diệt Quảng Cáo (Ad-Block):</strong> Nếu tiện ích của chúng tôi chặn quảng cáo, đội quản lý từ trang Store của Google sẽ trừng phạt và khóa kênh cung cấp. <br /> Bí Kíp Thay Thế Vàng: Hãy tải một phần mềm thứ 3 tên là 'Ad-blocker' để loại bỏ các đoạn quảng cáo phiền toái. Extension tự động cuộn của chúng tôi sẽ song kiếm hợp bích hoàn hảo và không bị xung đột chút nào với chúng cả!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Sử dụng tính năng Video Nổi (PiP) theo cách bùng nổ nhất như nào?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Đây là quyền sinh sát phím Global cao nhất đến từ trình duyệt Browser. Dù bạn <strong>có đang làm việc hăng say mở Word, lướt đọc báo mạng Vnexpress, v.v.</strong> chỉ cần gõ phát là đoạn video nổi nằm ngoài vùng rìa vẫn bị cưỡng chế tự đứt hay auto chuyển nội dung ảo cực kì."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Sắp ra mắt"
+   },
+   "pip_label_default": {
+      "message": "Trên hệ thống nội bộ"
+   },
+   "pip_label_facebook": {
+      "message": "Khu vực nền tảng FB"
+   },
+   "pip_label_instagram": {
+      "message": "Trang mạng Instagram"
+   },
+   "pip_label_tiktok": {
+      "message": "Khu vực nền tảng TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "Trang YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Hệ thống đang tạm ngừng tính năng này. Chúng tôi đang giải quyết ngay!"
+   },
+   "pip_maintenance_title": {
+      "message": "PiP của Instagram đang nâng cấp bảo trì."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Yêu cầu bật tự động cuộn cho trang $PLATFORM$ trước khi tiến hành khởi chạy cửa sổ nổi.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Hãy kích hoạt tính năng tự động cuộn cho trang này trước khi bạn bật PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Vui lòng bật Tự động cuộn trước"
+   },
+   "pip_ready_text": {
+      "message": "Động cơ cửa sổ nổi đã nạp, Trang web tải lại thành công!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Kéo clip kế viễn thông (PiP)"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Tạm ngừng Cửa Sổ Nổi (PiP)"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Lùi lướt từ xa (PiP)"
+   },
+   "pip_shortcuts_header": {
+      "message": "Phím Tắt Global Cho Chế Độ Yểm (PiP)"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Hoạt động vượt không gian ngay trên mọi khung hình background."
+   },
+   "pip_subtitle": {
+      "message": "Xem chế độ tự động cuộn qua cửa sổ nổi!"
+   },
+   "pip_support_default": {
+      "message": "Kích hoạt bằng cách xem video và bấm"
+   },
+   "pip_support_facebook": {
+      "message": "Đang xem Reels bấm vào sẽ tự chuyển"
+   },
+   "pip_support_instagram": {
+      "message": "Mở video Reels để sử dụng"
+   },
+   "pip_support_youtube": {
+      "message": "Mở tab Shorts và bấm bật PiP"
+   },
+   "pip_title": {
+      "message": "Chế độ Hình trong Hình (PiP)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Chọn nơi bạn muốn hệ thống tự động cuộn"
+   },
+   "platforms_title": {
+      "message": "Nền tảng hỗ trợ"
+   },
+   "refresh_default": {
+      "message": "Bo mạch gặt tín hiệu quét Browser."
+   },
+   "refresh_instagram": {
+      "message": "Kéo giật Instagram Reels đánh đuôi lùi trạm."
+   },
+   "refresh_tiktok": {
+      "message": "Ép Tường nạp lệnh tái cấu trúc bản lề TikTok."
+   },
+   "refresh_youtube": {
+      "message": "Youtube chạy số máy tái khởi động."
+   },
+   "reset_body": {
+      "message": "Sếp đang châm ngòi nổ xóa nát sổ sinh tử! Số view lịch sử cày cuốc video róc sạch trả trắng Về SỐ 0 đấy ! Ra đi là mãi mãi! Đừng sau khóc gọi thợ code phục kích về nhé!"
+   },
+   "reset_title": {
+      "message": "Kích Hoạt Diệt Chủng Dữ Liệu!"
+   },
+   "shortcut_customize_btn": {
+      "message": "Trang bị tự dọn"
+   },
+   "shortcut_next_video": {
+      "message": "Gặt Video Kế"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Tự kích lướt tay bằng nhẫn tâm thay vì nằm chờ hệ thống chém đứt."
+   },
+   "shortcut_play_pause": {
+      "message": "Phát Ngay / Dừng Tại Chỗ"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Khóa lại phân cảnh hoặc xả để coi tiếp nối."
+   },
+   "shortcut_press_key": {
+      "message": "Nhấn nhả một cục phím trên bảng phím kia đê sếp."
+   },
+   "shortcut_prev_video": {
+      "message": "Quay lui Video Cũ"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Lật lại đằng sau nếu muốn dò xem các chi tiết video trôi cũ."
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Rất tiện nhưng yêu cầu ở trong tab trang gốc"
+   },
+   "shortcuts_enable_title": {
+      "message": "Khởi động bàn phím thông minh"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Khả năng vô biên của nó bao gồm dẹp sập tất của ông lớn YouTube, Instagram. kể cả Facebook."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Bàn phím cơ hữu thông thường</strong> giới hạn bán kính sử dụng của người cầm nắm. bạn phải đang nhấp xem ở tab Video thì lệnh mới ăn đạn."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Sức mạnh độc bá của phím tắt Global PiP:</strong> Cửa sổ lọt xuống khung phụ làm cho anh em có thể dùng kĩ năng bấm bất kể mọi tab nào khác chả cần ở yên trong site youtube. Phím cứ nhấn là video vâng lệnh."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Nhấp thẳng trỏ MOUSE chuột vào hình chữ nhật đổi phím và gõ mạnh tay <strong>ký tự tổ hợp mà trái tim bạn muốn kết nghĩa!</strong>"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Bộ lọc chat đỉnh cao: Nếu lúc cày bình luận dính vào cuộc cãi nhau trên mạng. Phần mềm sẽ khóa tê liệt bộ phím chuyển Clip. Để ngón tay không gõ nhầm chuyển bài mất dấu khi đang phản pháo gõ chat gay go!"
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Ma thuật của Bàn phím tắt diễn ra ra sao?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Chúng chỉ kích nổ khi các ngón tay bạn lách qua trang web truyền thống."
+   },
+   "shortcuts_page_header": {
+      "message": "Bộ Phím Cố Định Theo Nền Tảng"
+   },
+   "shortcuts_reset_all": {
+      "message": "Trở Lại Thiết Lập Nguyên Thủy"
+   },
+   "shortcuts_subtitle": {
+      "message": "Chi phối các hoạt động duyệt qua kĩ năng bấm"
+   },
+   "shortcuts_title": {
+      "message": "Phím Tắt Siêu Tốc"
+   },
+   "speed_control_subtitle": {
+      "message": "Biến tấu tốc độ nội dung theo nhịp độ bạn"
+   },
+   "speed_control_title": {
+      "message": "Trung Tâm Điều Khiển Chớp"
+   },
+   "speed_label": {
+      "message": "Tốc độ Phát Hiện tại"
+   },
+   "speed_normal": {
+      "message": "Bình Thường (1×)"
+   },
+   "stats_export_btn": {
+      "message": "Đưa bảng số File (CSV) Xuất Ra"
+   },
+   "stats_facebook_label": {
+      "message": "Vòng quay FB Reels"
+   },
+   "stats_import_btn": {
+      "message": "Khôi phục báo cáo (CSV) Nhập Về"
+   },
+   "stats_instagram_label": {
+      "message": "Nhiệt độ Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Làm sạch toàn bộ Kho Dữ Liệu!"
+   },
+   "stats_subtitle": {
+      "message": "Đọc lại hành vi tiêu thụ trang của bạn"
+   },
+   "stats_tiktok_label": {
+      "message": "Công Tơ TikTok"
+   },
+   "stats_title": {
+      "message": "Thống Kê Cá Nhân"
+   },
+   "stats_total_scrolls": {
+      "message": "Lượt Cuộn Tích Lũy"
+   },
+   "stats_youtube_label": {
+      "message": "Thống kê YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Tự động cuộn: TẮT"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Tự động cuộn: BẬT"
+   },
+   "status_not_supported": {
+      "message": "Trang này không khả dụng"
+   },
+   "status_pip_disabled": {
+      "message": "PiP đang TẮT"
+   },
+   "status_pip_enabled": {
+      "message": "PiP đang BẬT"
+   },
+   "status_supported_autoscroll": {
+      "message": "Được hỗ trợ • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Được hỗ trợ • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

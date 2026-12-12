@@ -1,0 +1,356 @@
+{
+   "brand_name": {
+      "message": "ఆటో స్క్రోల్"
+   },
+   "break_enable_subtitle": {
+      "message": "టైమ్ అయిపోయాక స్క్రీన్ లాక్ అవుతుంది. ఇది మీకు కంటి అలసట నుండి ఉపశమనం ఇస్తుంది."
+   },
+   "break_enable_title": {
+      "message": "రిమైండర్‌ను ఆన్ చేయండి"
+   },
+   "break_interval_label": {
+      "message": "టైమర్ వ్యవధి (నిమిషాల్లో)"
+   },
+   "break_subtitle": {
+      "message": "ఎక్కువ సేపు ఫోన్ చూడకుండా లిమిట్ చేసుకోండి"
+   },
+   "break_title": {
+      "message": "విరామం సెట్టింగ్‌లు"
+   },
+   "btn_cancel": {
+      "message": "క్యాన్సిల్"
+   },
+   "btn_confirm": {
+      "message": "కన్ఫర్మ్"
+   },
+   "ext_description": {
+      "message": "YouTube Shorts, TikTok, Instagram మరియు Facebook Reels కోసం ఆటో స్క్రోలింగ్. వీడియోలను పిక్చర్-ఇన్-పిక్చర్ (PiP) లో చూడండి, వేగాన్ని నియంత్రించండి."
+   },
+   "guide_ads_note": {
+      "message": "<strong>ఇది యాడ్ బ్లాకర్ (Ad-blocker) కాదు:</strong> వీడియోలలో వచ్చే యాడ్స్‌ను తొలగించడం అనేది యూట్యూబ్ నియమాల ప్రకారం నేరం. <br /> <strong>రహస్య చిట్కా:</strong> మీరు ఉచితంగా దొరికే \"AdBlocker\" ని ఇన్‌స్టాల్ చేసుకోండి. దానివల్ల మా ఎక్స్‌టెన్షన్‌కి ఎలాంటి నష్టం రాదు! పైగా మీకు యాడ్స్ లేని వీడియోస్ వస్తాయి."
+   },
+   "guide_how_works": {
+      "message": "<strong>ఇది ఎలా పని చేస్తుంది?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>డేటా ప్రైవసీ:</strong> మేము మీ సిస్టమ్ నుంచి ఏ డేటానూ దొంగిలించం. అలాగే మీ హిస్టరీ కేవలం మీ ఇంటర్నెట్ బ్రౌజర్ (Google Chrome)లో మాత్రమే భద్రంగా ఉంటుంది."
+   },
+   "guide_step_1": {
+      "message": "1. ముందుగా YouTube Shorts, TikTok లేదా Reels ఓపెన్ చేయండి. ఆ తర్వాత మా ఎక్స్‌టెన్షన్ పాపప్ ఓపెన్ చేసి \"ఆటో స్క్రోల్\" ని ON చేయండి."
+   },
+   "guide_step_2": {
+      "message": "2. అత్యంత ముఖ్యమైనది: మీరు రీసెంట్ గా దీన్ని ఇన్‌స్టాల్ చేసుకుని ఉంటే వెబ్‌సైట్‌ను రిఫ్రెష్ (F5 కి నొక్కండి) చేయడం మర్చిపోకండి!"
+   },
+   "guide_step_3": {
+      "message": "3. ప్రీమియం సూపర్ పవర్: PiP మోడ్‌ని ఆన్ చేసినప్పుడు వీడియో వెబ్‌సైట్ నుండి విడిపోయి, మీరు ఏ పనుల్లో ఉన్నా వీడియో మాత్రం સ્ક్రీన్‌ లో ఓ మూలన ప్లే అవుతూ ఉంటుంది!"
+   },
+   "guide_subtitle": {
+      "message": "ముందుగా ఇక్కడ చూడండి!"
+   },
+   "guide_title": {
+      "message": "60 సెకన్ల గైడ్"
+   },
+   "guide_trouble_1": {
+      "message": "1. ఆటో స్క్రోల్ పని చేయడం లేదా? మీరు Shorts లేదా Tiktok లింక్‌లో ఉన్నారో లేదో చూడండి. పేజీని \"రిఫ్రెష్ (F5)\" చేయండి."
+   },
+   "guide_trouble_2": {
+      "message": "2. మినిమైజ్ చేసిన వీడియో నుంచి నార్మల్ వెబ్‌సైట్‌కి వెళ్ళాక సడెన్‌గా Like/Comment బటన్లు గజిబిజిగా మారినట్లయితే, F5 నొక్కండి. ఇది Youtube సమస్య."
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTok పిక్చర్-ఇన్-పిక్చర్ (PiP): సెట్టింగ్‌ని ఆన్ చేసి పాపప్ ని వెంటనే క్లోజ్ చేయండి. అప్పుడు పిక్చర్ ఎఫెక్ట్ దానంతట అదే వస్తుంది."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>సమస్యలు - పరిష్కారాలు</strong>"
+   },
+   "nav_break_timer": {
+      "message": "విరామం రిమైండర్"
+   },
+   "nav_floating_vid": {
+      "message": "తేలియాడే వీడియో"
+   },
+   "nav_platforms": {
+      "message": "ప్లాట్‌ఫారమ్‌లు"
+   },
+   "nav_quick_guide": {
+      "message": "క్విక్ గైడ్"
+   },
+   "nav_shortcut_key": {
+      "message": "షార్ట్‌కట్‌లు"
+   },
+   "nav_statistics": {
+      "message": "నా గణాంకాలు"
+   },
+   "pip_customize_chrome": {
+      "message": "Chrome ఎక్స్‌టెన్షన్‌ సెట్టింగ్‌ల నుండి మార్చండి"
+   },
+   "pip_guide_1": {
+      "message": "1. వీడియో సజావుగా ప్లే కావడానికి దయచేసి మీ <strong>ఇంటర్నెట్ స్పీడ్</strong> బాగుందో లేదో సరిచూసుకోండి."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>YouTube Shorts / FB Reels లో PiP ఆన్ చేయడం:</strong> <br /> మొదట మీ ఆటో స్క్రోల్ బటన్ ఆన్‌లో ఉందని నిర్ధారించుకోండి. అప్పుడు ఈ PiP బటన్‌పై క్లిక్ చేయండి; ఆ పైన వెబ్‌సైట్ దానంతట అదే రిఫ్రెష్ అవ్వడానికి వేచిచూడండి. పేజీ రిఫ్రెష్ అయిన తర్వాత, వీడియో మీద కుడివైపు పైన ఒక చిన్న ఐకాన్ వస్తుంది — దాన్ని క్లిక్ చేయగానే వీడియో మిమ్మల్ని తక్కువ స్క్రీన్‌తో (Popup లాగా) ఫాలో అవుతుంది. మీరు దాన్ని ఎక్కడికైనా జరుపుకోవచ్చు."
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>TikTok ప్లాట్‌ఫారమ్ కోసం PiP:</strong> <br /> సెట్టింగ్ ఆన్ చేశాక, ఎక్స్‌టెన్షన్ మెను క్లోజ్ చేయండి. TikTok దానంతట అదే రిఫ్రెష్ అవుతుంది. అంతే ముగిసింది."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>గమనిక (Instagram):</strong> ప్రస్తుతానికి Reels కోసం PiP అందుబాటులో లేదు. దానిపై పనిచేస్తున్నాము."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>PiP మోడ్ నుంచి సాధారణ YouTube స్క్రీన్‌కి తిరిగి వచ్చాక లేఅవుట్ (Like బటన్లు) సరిగ్గా అనిపించకపోతే, కంగారుపడకండి. F5 బటన్ లేదా రిఫ్రెష్ నొక్కండి!</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>ఇది యాడ్స్ (Ads) బ్లాక్ చేయదు:</strong> యాడ్స్ తొలగించడం వెబ్‌సైట్ నిబంధనలకు విరుద్ధం, దీని వల్ల Google వాళ్లు మమ్మల్ని బ్యాన్ చేస్తారు. <br /> మా పరిష్కారం: దానికి బదులుగా స్వతంత్ర 'Ad-block' సాధనాన్ని ఇన్‌స్టాల్ చేయండి. మా ఆటో స్క్రోల్ దానికి ఎలాంటి ఇబ్బంది లేకుండా పని చేస్తుంది!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>తేలియాడే వీడియో (PiP)ని ఎలా వాడాలి?</strong>"
+   },
+   "pip_info_note": {
+      "message": "ఇవి Chrome యొక్క \"గ్లోబల్\" షార్ట్‌కట్‌లు — అంటే మీరు <strong>ఏ ట్యాబ్ (Tab)లో పని చేస్తున్నా సరే</strong>, వీడియోను సులభంగా కంట్రోల్ చేయగలరు. దీన్ని నేరుగా Chrome సెట్టింగ్‌ల మెను ద్వారా నియంత్రించవచ్చు."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — త్వరలో వస్తోంది"
+   },
+   "pip_label_default": {
+      "message": "ఈ ప్లాట్‌ఫారమ్‌లో"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels పని చేస్తుంది"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok పని చేస్తుంది"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts పని చేస్తుంది"
+   },
+   "pip_maintenance_desc": {
+      "message": "ప్రస్తుతం ఇది అందుబాటులో లేదు. మేం దీనిపై పనిచేస్తున్నాము!"
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram కోసం పిక్చర్-ఇన్-పిక్చర్ మోడ్ త్వరలో వస్తోంది."
+   },
+   "pip_notice_desc_platform": {
+      "message": "దయచేసి ముందుగా $PLATFORM$ కోసం ఆటో స్క్రోల్‌ని ఆన్ చేసి, ఆపై PiP ని యాక్టివేట్ చేయండి.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "ముందుగా ఆటో స్క్రోల్‌ని ఆన్ చేసి, ఆపై PiPని ప్రారంభించండి."
+   },
+   "pip_notice_enable_first": {
+      "message": "ముందుగా ఆటో స్క్రోల్‌ని ఆన్ చేయండి"
+   },
+   "pip_ready_text": {
+      "message": "PiP ప్రారంభించబడింది, పేజీ విజయవంతంగా రిఫ్రెష్ చేయబడింది!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "తర్వాతి వీడియో (PiP)"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "ప్లే / పాజ్ చేయండి (PiP)"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "మునుపటి వీడియో (PiP)"
+   },
+   "pip_shortcuts_header": {
+      "message": "పిక్చర్-ఇన్-పిక్చర్ (PiP) షార్ట్‌కట్‌లు"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "వీటిని మీరు బ్యాక్‌గ్రౌండ్‌లో రన్ చేస్తున్నప్పటికీ ఉపయోగించవచ్చు."
+   },
+   "pip_subtitle": {
+      "message": "తేలియాడే వీడియోలో ఆటో స్క్రోలింగ్‌ని ప్రారంభించండి!"
+   },
+   "pip_support_default": {
+      "message": "వీడియో ఓపెన్ చేసి PiP ఆన్ చేయండి"
+   },
+   "pip_support_facebook": {
+      "message": "Reels ఓపెన్ చేసి దీన్ని ప్రారంభించండి"
+   },
+   "pip_support_instagram": {
+      "message": "Reels ఓపెన్ చేసి దీన్ని ప్రారంభించండి"
+   },
+   "pip_support_youtube": {
+      "message": "Shorts వీడియో ఓపెన్ చేసి దీన్ని ఆన్ చేయండి"
+   },
+   "pip_title": {
+      "message": "పిక్చర్-ఇన్-పిక్చర్ (PiP) మోడ్"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "ఆటో స్క్రోల్ ఎక్కడ పని చేయాలో ఇక్కడ నియంత్రించండి"
+   },
+   "platforms_title": {
+      "message": "ప్లాట్‌ఫారమ్‌లు"
+   },
+   "refresh_default": {
+      "message": "కనెక్టివిటీ సర్దుబాటు చేయబడుతోంది."
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels రిఫ్రెష్ అవుతోంది."
+   },
+   "refresh_tiktok": {
+      "message": "కొత్త సెషన్‌ను స్టార్ట్ చేయడానికి సిద్ధం."
+   },
+   "refresh_youtube": {
+      "message": "కొత్తగా YouTube ని లోడ్ చేయడం జరుగుతోంది."
+   },
+   "reset_body": {
+      "message": "కన్ఫర్మ్ చేస్తే, మీరు ఇప్పటివరకు చూసిన మొత్తం వీడియో గణాంకాలన్నీ (Stats) శాశ్వతంగా తొలగించబడతాయి."
+   },
+   "reset_title": {
+      "message": "డేటాను రీసెట్ చేయడం"
+   },
+   "shortcut_customize_btn": {
+      "message": "ఎడిట్ చేయండి"
+   },
+   "shortcut_next_video": {
+      "message": "తర్వాతి వీడియో"
+   },
+   "shortcut_next_video_desc": {
+      "message": "కొత్త వీడియోకి వెళ్లడానికి మాన్యువల్‌గా ఒక అడుగు వెయ్యండి"
+   },
+   "shortcut_play_pause": {
+      "message": "ప్లే / పాజ్ చేయండి"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "ప్రస్తుత వీడియోని తక్షణం పాజ్ లేదా ప్లే చేయండి."
+   },
+   "shortcut_press_key": {
+      "message": "మీ కీబోర్డ్‌పై ఇష్టమొచ్చిన బటన్ నొక్కండి."
+   },
+   "shortcut_prev_video": {
+      "message": "మునుపటి వీడియో"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "వెనక్కి వెళ్లి ఇదివరకే చూసిన వీడియోకి తిరిగి వెళ్ళండి"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "బటన్‌లను వాడి వీడియోలను ప్లే/పాజ్ చేయండి"
+   },
+   "shortcuts_enable_title": {
+      "message": "షార్ట్‌కట్‌లను ఆన్ చేయండి"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. YouTube Shorts, Facebook, మరియు TikTok అన్నింటిలోనూ ఈ బటన్‌లు ఒకేలా పని చేస్తాయి."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>పేజీ ఆధారిత షార్ట్‌కట్‌లు</strong> మీరు వీడియో సైట్‌లో ఉన్నప్పుడే పని చేస్తాయి."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP షార్ట్‌కట్‌లు:</strong> మీరు మరేదైనా వెబ్‌సైట్‌లో వార్తలు చదువుతున్నాసరే, బ్యాక్‌గ్రౌండ్‌లో నడుస్తున్న వీడియో కోసం ఈ కమాండ్స్ పని చేస్తాయి."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. మీ సొంత షార్ట్‌కట్ సెట్ చేయడానికి పైన బాక్స్ లో క్లిక్ చేసి <strong>మీ కీబోర్డులో ఇష్టమైన బటన్ నొక్కండి!</strong>"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. స్మార్ట్ డిటెక్షన్: మీరు సెర్చ్ బాక్స్ లో లేదా కామెంట్స్ టైప్ చేస్తున్నప్పుడు ఈ షార్ట్‌కట్స్ దానంతట అవే ఆగిపోతాయి, కనుక ఇబ్బంది ఉండదు."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>షార్ట్‌కట్స్ ఎలా పని చేస్తాయి?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "వెబ్‌సైట్ పైన కేంద్రీకరించినప్పుడు మాత్రమే ఈ షార్ట్‌కట్‌లు పని చేస్తాయి."
+   },
+   "shortcuts_page_header": {
+      "message": "పేజీ ఆధారిత షార్ట్‌కట్‌లు"
+   },
+   "shortcuts_reset_all": {
+      "message": "డీఫాల్ట్‌కి రీసెట్ చేయండి"
+   },
+   "shortcuts_subtitle": {
+      "message": "కీబోర్డ్ ద్వారా సులభంగా నావిగేట్ చేయండి"
+   },
+   "shortcuts_title": {
+      "message": "కీబోర్డ్ షార్ట్‌కట్‌లు"
+   },
+   "speed_control_subtitle": {
+      "message": "వీడియోల వేగాన్ని మీ అవసరానికి తగ్గట్టు మార్చండి"
+   },
+   "speed_control_title": {
+      "message": "స్పీడ్ కంట్రోల్స్"
+   },
+   "speed_label": {
+      "message": "వీడియో స్పీడ్"
+   },
+   "speed_normal": {
+      "message": "సాధారణం (1×)"
+   },
+   "stats_export_btn": {
+      "message": "CSV ఫైల్‌గా ఎగుమతి చేయండి"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "పాత డేటాను దిగుమతి చేయండి"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "అన్నిటినీ రీసెట్ చేయండి"
+   },
+   "stats_subtitle": {
+      "message": "నేను చూసిన వీడియోల సంఖ్య"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "నాకు సంబంధించిన వివరాలు"
+   },
+   "stats_total_scrolls": {
+      "message": "మొత్తం స్క్రోల్ అయిన వీడియోలు"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "ఆటో స్క్రోల్: ఆఫ్‌లో ఉంది"
+   },
+   "status_autoscroll_enabled": {
+      "message": "ఆటో స్క్రోల్: ఆన్‌లో ఉంది"
+   },
+   "status_not_supported": {
+      "message": "ఈ పేజీకి మద్దతు లేదు"
+   },
+   "status_pip_disabled": {
+      "message": "PiP ఆఫ్‌లో ఉంది"
+   },
+   "status_pip_enabled": {
+      "message": "PiP ఆన్‌లో ఉంది"
+   },
+   "status_supported_autoscroll": {
+      "message": "ఇక్కడ మద్దతు ఉంది • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "ఇక్కడ మద్దతు ఉంది • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

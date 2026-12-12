@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Bloker Reels-skærmen for en pause efter et indstillet interval."
+   },
+   "break_enable_title": {
+      "message": "Aktiver Pausepåmindelser"
+   },
+   "break_interval_label": {
+      "message": "Påmindelsesinterval (minutter)"
+   },
+   "break_subtitle": {
+      "message": "Konfigurer pausepåmindelser og videohastighed"
+   },
+   "break_title": {
+      "message": "Pauseindstillinger"
+   },
+   "btn_cancel": {
+      "message": "Annuller"
+   },
+   "btn_confirm": {
+      "message": "Bekræft"
+   },
+   "ext_description": {
+      "message": "Auto scroll YouTube Shorts, TikTok, Instagram & Facebook Reels. Se i billed-i-billede (PiP), videohastighed & pausetimer"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Bemærk:</strong> Ingen reklamefri funktion for Reels og Shorts på nogen platform, fordi fjernelse af native annoncer ville overtræde YouTube, TikTok og Instagrams politikker, hvilket kunne føre til fjernelse af vores værktøj. <br /> <strong>Tip:</strong> For den bedste oplevelse, brug en AdBlocker sammen med vores udvidelse. På denne måde kan du nyde problemfri auto-scrolling uden afbrydelser!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Hvordan virker denne udvidelse?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privatliv:</strong> Alle dine data forbliver lokale og synkroniseres kun med din Chrome-konto. Ingen eksterne servere, ingen dataindsamling."
+   },
+   "guide_step_1": {
+      "message": "1. Åbn en understøttet side/URL og aktiver auto-scroll for platforme."
+   },
+   "guide_step_2": {
+      "message": "2. Opdater siden automatisk én gang efter aktivering for at initialisere."
+   },
+   "guide_step_3": {
+      "message": "3. Forbedr Videovisning (Valgfrit): Aktiver billed-i-billede (PiP) i fanen Flydende Video, og nyd auto-scroll inde i PiP-vinduet. Træk eller ændr størrelsen på PiP-vinduet til din foretrukne størrelse."
+   },
+   "guide_subtitle": {
+      "message": "Kom i gang på under et minut"
+   },
+   "guide_title": {
+      "message": "Hurtig Guide"
+   },
+   "guide_trouble_1": {
+      "message": "1. Hvis auto-scroll fejler, sørg for, at du er på den korrekte Shorts/Reels URL/side og opdater."
+   },
+   "guide_trouble_2": {
+      "message": "2. Hvis du bemærker blinkende ikoner efter at vende tilbage fra PiP-vinduet på YT Shorts, skal du opdatere siden for at løse det. Dette er en YouTube-kontrol og er uden for vores scripts kontrol."
+   },
+   "guide_trouble_3": {
+      "message": "3. For at aktivere PiP-tilstand på TikTok: slå funktionen til, luk pop-up-grænsefladen, vent på automatisk opdatering af siden, og åbn derefter grænsefladen igen for at afslutte opsætningen."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Fejlfinding</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Pausetimer"
+   },
+   "nav_floating_vid": {
+      "message": "Flydende Video"
+   },
+   "nav_platforms": {
+      "message": "Platforme"
+   },
+   "nav_quick_guide": {
+      "message": "Hurtig Guide"
+   },
+   "nav_shortcut_key": {
+      "message": "Genvejstaster"
+   },
+   "nav_statistics": {
+      "message": "Min Statistik"
+   },
+   "pip_customize_chrome": {
+      "message": "Tilpas i Chrome-indstillinger"
+   },
+   "pip_guide_1": {
+      "message": "1. Sørg for, at din <strong>internethastighed</strong> er god nok til at bruge billed-i-billede-funktionen uden forsinkelse."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>For at aktivere PiP-tilstand på YouTube Shorts eller Facebook Reels:</strong> <br /> Sørg først for, at auto-scroll er aktiveret på platformen. Slå derefter funktionen til, og vent på, at siden opdateres automatisk. Når den er opdateret, vil du se et PiP-ikon i øverste højre hjørne; klik blot på det for at åbne vinduet. Du kan derefter trække eller ændre størrelsen på PiP-vinduet efter behov. Nyd nu auto-scroll i PiP-tilstand!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>For at aktivere PiP-tilstand på TikTok:</strong> <br /> Slå funktionen til, luk pop-up-grænsefladen, opdater siden, og åbn derefter grænsefladen igen for at afslutte opsætningen."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Kommer snart, billed-i-billede-funktion på Instagram.</strong> Ikke tilgængelig på Instagram Reels i øjeblikket."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Hvis du bemærker blinkende ikoner efter at vende tilbage fra PiP-vinduet, især på YT Shorts, skal du opdatere YouTube Shorts-siden.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Ingen reklamefri funktion for Reels og Shorts på nogen platform:</strong> Det skyldes, at fjernelse af native annoncer ville overtræde YouTube, TikTok og Instagrams politikker, hvilket kunne føre til fjernelse af vores værktøj. Tip: For den bedste oplevelse, brug en AdBlocker sammen med vores udvidelse. På denne måde kan du nyde problemfri auto-scrolling uden afbrydelser!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Hvordan virker PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Disse er genvejstaster på browserniveau via Chrome — de virker fra <strong>enhver fane</strong>, selv når PiP-vinduet er i fokus. Du kan tilpasse dem i Chromes indstillinger for udvidelsesgenvejes."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Kommer Snart"
+   },
+   "pip_label_default": {
+      "message": "denne platform"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP til Instagram Reels er midlertidigt utilgængeligt. Vi arbejder på det."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP kommer snart."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Slå $PLATFORM$ auto-scroll til, og aktiver derefter PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Slå auto-scroll til for denne platform, og aktiver derefter PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Aktiver auto-scroll først"
+   },
+   "pip_ready_text": {
+      "message": "PiP er klar på denne side, automatisk opdatering aktiveret!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Næste Video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Afspil / Pause"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Forrige Video"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP-tilstand Genveje"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Disse virker selv, når PiP-vinduet er i fokus"
+   },
+   "pip_subtitle": {
+      "message": "Aktiver auto-scroll i billed-i-billede-tilstand, Nyd det!"
+   },
+   "pip_support_default": {
+      "message": "Åbn en video, og slå derefter PiP til her"
+   },
+   "pip_support_facebook": {
+      "message": "Åbn en Reels-video, og slå derefter PiP til her"
+   },
+   "pip_support_instagram": {
+      "message": "Åbn en Reels-video, og slå derefter PiP til her"
+   },
+   "pip_support_youtube": {
+      "message": "Åbn en Shorts-video, og slå derefter PiP til her"
+   },
+   "pip_title": {
+      "message": "PiP-tilstand"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Administrer auto-scroll-indstillinger for forskellige platforme"
+   },
+   "platforms_title": {
+      "message": "Platforme"
+   },
+   "refresh_default": {
+      "message": "Opdater automatisk siden"
+   },
+   "refresh_instagram": {
+      "message": "Opdater automatisk Instagram Reels-siden"
+   },
+   "refresh_tiktok": {
+      "message": "Opdater automatisk TikTok-siden"
+   },
+   "refresh_youtube": {
+      "message": "Opdater automatisk YouTube Shorts-siden"
+   },
+   "reset_body": {
+      "message": "Dette vil slette samlede og daglige tællinger for alle platforme."
+   },
+   "reset_title": {
+      "message": "Nulstil Statistik?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Tilpas"
+   },
+   "shortcut_next_video": {
+      "message": "Næste Video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Spring til den næste reel eller short i feedet"
+   },
+   "shortcut_play_pause": {
+      "message": "Afspil / Pause"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Skift videoafspilning på den aktuelle reel eller short"
+   },
+   "shortcut_press_key": {
+      "message": "Tryk på en tast…"
+   },
+   "shortcut_prev_video": {
+      "message": "Forrige Video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Naviger til den forrige reel eller short i feedet"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Styr videoer med dit tastatur på alle platforme"
+   },
+   "shortcuts_enable_title": {
+      "message": "Aktiver Genvejstaster"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Genvejstaster virker på alle understøttede platforme — YouTube Shorts, TikTok, Instagram Reels & Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Sidegenveje</strong> (ovenfor) virker, når fanen er i fokus."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP-genveje</strong> virker selv, når PiP-vinduet er i fokus, eller du er på en anden fane."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Klik på et vilkårligt tastfelt ovenfor for at <strong>optage en ny genvej</strong>, og tryk derefter på den ønskede tastekombination."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Genvejstaster er deaktiveret, når du skriver i søgefelter, kommentarer eller indtastningsfelter."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Hvordan virker Genvejstaster?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Disse virker, når platformens fane er i fokus, hvilket betyder, at du først skal aktivere auto-scroll for platformen."
+   },
+   "shortcuts_page_header": {
+      "message": "Sidegenveje"
+   },
+   "shortcuts_reset_all": {
+      "message": "Nulstil Alle til Standard"
+   },
+   "shortcuts_subtitle": {
+      "message": "Styr videoafspilning med genvejstaster"
+   },
+   "shortcuts_title": {
+      "message": "Genvejstaster"
+   },
+   "speed_control_subtitle": {
+      "message": "Juster standardhastigheden for auto-scrollede videoer"
+   },
+   "speed_control_title": {
+      "message": "Videohastighed"
+   },
+   "speed_label": {
+      "message": "Hastighed"
+   },
+   "speed_normal": {
+      "message": "1× (Normal)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Tilføj poster til spin!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Ryd"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook Reels"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Læs Quick Guide"
+   },
+   "spinwheel_default_6": {
+      "message": "Pause"
+   },
+   "spinwheel_duration": {
+      "message": "Varighed"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Episk"
+   },
+   "spinwheel_duration_long": {
+      "message": "Lang"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normal"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Hurtig"
+   },
+   "spinwheel_entries_title": {
+      "message": "Indgange"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Tilføj ny post."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Tilføj eller fjern poster fra listen — hjulet opdateres i realtid."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Tryk på <strong>SPIN</strong> og vent på, at hjulet stopper ved en tilfældig indtastning."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Vinderen vises med en festanimation!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Juster spin-varigheden og skift lydeffekter ved hjælp af kontrollerne under hjulet."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Dine bidrag, indstillinger og vinderhistorik gemmes automatisk."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Hvordan virker Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Ingen spins endnu"
+   },
+   "spinwheel_history_title": {
+      "message": "Vinderhistorie"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Fjern post"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Nulstil til standarder"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Lydeffekter"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPIN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Kan du ikke bestemme, hvad du vil se? Lad hjulet bestemme for dig!"
+   },
+   "spinwheel_title": {
+      "message": "Drej hjulet"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Fantastisk!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Vinder!"
+   },
+   "stats_export_btn": {
+      "message": "Eksporter CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Importer Data"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Nulstil Statistik"
+   },
+   "stats_subtitle": {
+      "message": "Scrolltællinger og datastyring"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistik"
+   },
+   "stats_total_scrolls": {
+      "message": "Scrolls i Alt"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Auto-scroll deaktiveret"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Auto-scroll aktiveret"
+   },
+   "status_not_supported": {
+      "message": "Ikke understøttet på denne side"
+   },
+   "status_pip_disabled": {
+      "message": "PiP deaktiveret"
+   },
+   "status_pip_enabled": {
+      "message": "PiP aktiveret"
+   },
+   "status_supported_autoscroll": {
+      "message": "Understøttes her • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Understøttes her • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

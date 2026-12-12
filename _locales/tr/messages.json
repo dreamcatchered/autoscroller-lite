@@ -1,0 +1,353 @@
+{
+   "brand_name": {
+      "message": "Otomatik Kaydırma"
+   },
+   "break_enable_subtitle": {
+      "message": "Vakit bittiğinde oynatıcı kararır ekranınız kilitlenir. Göz dinlendirme vaktidir."
+   },
+   "break_enable_title": {
+      "message": "Duraklama Alarmı Aç"
+   },
+   "break_interval_label": {
+      "message": "İstenilen Süre (Dakika) Şeklinde"
+   },
+   "break_subtitle": {
+      "message": "Zamanın akıp gitmesine dur deyin, molayı unutmayın"
+   },
+   "break_title": {
+      "message": "Sağlıklı Mola Sınırı"
+   },
+   "btn_cancel": {
+      "message": "Eyvah, İptal Geri Al."
+   },
+   "btn_confirm": {
+      "message": "Kesinlikle Kıyım Yap"
+   },
+   "ext_description": {
+      "message": "YouTube Shorts, TikTok, Instagram ve Facebook Reels için otomatik kaydırma. Resim İçinde Resim (PiP) kullanın, hızı yönetin ve molaları ayarlayın."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Neden Videolara Gösterim Reklamları Girmektedir?:</strong> Aha bu Youtube politikası kalesidir, o reklamları bloklarsak dükkanımızdan acımasızca def edilip sürgün yeriz. <br /> <strong>Bizim Alternatif Kurnaz Stratejimiz:</strong> Bu derde tek çözüm piyasada serbes dolanan babayiğit Ad-block eklentilerinin tekini chromeye yansıtıp. Arkadan da bizim eklentyi çalıştırıp sıfır pürüzlü ve mükembel reklamsız yağ gibi kayan filmin sefasına dalmaktır!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Nasıl Tetiklememiz Gereken Bir Sisteme Sahibiz?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Veri Politikası Rütbesi (Gizlilik Algımız):</strong> Biz gizli haramiler gibi arka depoya internet şifreleriniz veya mouse geziniklik verisini çekemeyiz. Toplanan skor bilgilerinin enjekte edildiği depo bizzat kendi kilitli pc donanımlarınız içerisinde yaşar!"
+   },
+   "guide_step_1": {
+      "message": "1. Tiktok yada youtube reels alanlarının doğrudan üstüne gidiyorsun. Sonrada sağ şeritten eklendiğimizi tıklayıp kolu aktif ediyorsun ON!"
+   },
+   "guide_step_2": {
+      "message": "2. Eklentiyi az evvel hayatında daha önce hiç ilk kez indirmemiş biriysen. Chrome motoruna bunu idrak etme payı ver (YENİLE BUTONU F5'i Zımbala!!)."
+   },
+   "guide_subtitle": {
+      "message": "Sadece bakıp okuması saniyesi saniye süren bilgi deposu!"
+   },
+   "guide_title": {
+      "message": "Hızlı Kalkış Planı"
+   },
+   "guide_trouble_1": {
+      "message": "1. Cihazım Otomatiğe Geçmedi ve Sıkıştı Kaldı Ne Etmeliyim? İlk başta doğru platform bağlantı alanları içindemiyiz kontrol çekiniz, sonrada ekranda sıkışıklığu şutlamak adına yenile (f5 klavye) tuşlarına başvurunuz."
+   },
+   "guide_trouble_2": {
+      "message": "2. Şapşal YouTube Bugları : PIP pencerenden geri ana sinema Youtube ortamına zıplarken, beğeni ve dislike tus takımı şaşırmış sağ sola şaşılığa dönmüş şekilde bulabilirsin. Cihazınıza gülümsenip f5 panzehiri vurunca aniden düzeldiklerini anlıyacaksın!!"
+   },
+   "guide_trouble_3": {
+      "message": "3. Titkok PiP Nasıl Eklenticek?: Tiktok şalterlerini kaldırınca bizim eklentiyi tırslet kapat. Bırak tiktok sistemi kendiliğinden bir resfresh atacak ardınından işlem 4x4 halledilmiş vaziyete kavuştu!!"
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Büg Hataları / Arızalardaki Kaçış Yolumuz Nedir?</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Mola Hatırlatıcı"
+   },
+   "nav_floating_vid": {
+      "message": "Pencere Videosu"
+   },
+   "nav_platforms": {
+      "message": "Platformlar"
+   },
+   "nav_quick_guide": {
+      "message": "Hızlı Rehber"
+   },
+   "nav_shortcut_key": {
+      "message": "Klavye Kısayolları"
+   },
+   "nav_statistics": {
+      "message": "İstatistiklerim"
+   },
+   "pip_customize_chrome": {
+      "message": "Google Kısayollar Paneline Fırla"
+   },
+   "pip_guide_1": {
+      "message": "1. Pürüzsüz bir kayma hissi için <strong>İnternet Bağlantınızın Hızlı ve Stabil</strong> olduğundan mutlaka emin olun."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>YouTube Shorts / Facebook Reels Ayarları İçin:</strong> <br /> Unutmayın, otomatik atlama kapalıysa PiP işe yaramaz. O yüzden kaymayı açtıktan sonra PiP tuşuna dokunun. Web sitesi otomatik kendini tazeler (refresh). Yüklendiğinde ekranın sağ tepesinde ufak bir icon belirir. Ona bastığınızda video dışarı fırlar ve ekranın dilediğiniz bir sınırına taşıyarak izlemeye devam edersiniz!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>TikTok Platformu (PiP):</strong> <br /> Butona dokunduğunuzda Chrome üzerinden uzantının eklenti menüsünü manuel kapatın. TikTok kendi kendini onararak (refresh) küçültülmüş videoyu sahneye alacaktır."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Reels Kullanıcılarına (Instagram):</strong> Meta güvenlik güncellemelerinden dolayı PiP devrimizde geçici duraklama vardır."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>YouTube küçültülmüş ekrandan normal tam boy panele geçtiğinizde bazen Like(Beğeni) butonlarının veya görüntünün dengesi bozulur. Meraklanmayın sistem çökmedi, (F5) yenile tuşunuza bastığınızda Youtube eski formuna dönecektir!</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Reklam (Ads) Kesici İçermez:</strong> Kendiliğinden videolardaki reklamları bloke etmesi Chrome kurallarına kesinlikle ayrıkıdır. <br /> Altın Çözüm: Güvendiğiniz sağlam bir \"Ad-Blocker\" (reklam engelleyici) indirin. Eklentimiz onlarla süper dost çalışır, otomatik atlama aralara hiç takılmaz!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Uçan Küçültülmüş Video (PiP) Nasıl İşler?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Hangi internet platformunda haber okuyor veya Word/Excel gibi <strong>herhangi bir başka programda iseniz dahi (Global Uzay)</strong> tuşlarınız video penceremize sinyal ulaştırır. Düzenlemeyi sadece Chrome'in kendi yetkili penceresinde yapmanıza izin verilir."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Çok Yakında"
+   },
+   "pip_label_default": {
+      "message": "Seçilen sayfada"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels Eklentisi"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels Paneli"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok Platformu"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts Sitesi"
+   },
+   "pip_maintenance_desc": {
+      "message": "Bu ortam için mod uyumsuzlaşmıştır, teknik onarım yapıyoruz!"
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Resim İçinde Resim modunda bakım yapılıyor."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Lütfen önce $PLATFORM$ üzerinde Otomatik kaydırmayı çalışır hale getirin, daha sonra PiP özelliğini başlatın.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "PiP modunu açmadan önce o site için lütfen düğmeden kaydırmayı aktifleştir."
+   },
+   "pip_notice_enable_first": {
+      "message": "Önce otomatik kaydırmayı açınız"
+   },
+   "pip_ready_text": {
+      "message": "PiP motorları devrede, Site hızlıca yeniden canlandırıldı!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Yenisine Atlama (PiP)"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Dizginleri Tut / Bırak (PiP)"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Eskisine Atlama (PiP)"
+   },
+   "pip_shortcuts_header": {
+      "message": "Arkaplan PiP Global Tuş Kombini"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Nerede olursanız olun klip çalışıyorsa her sekmede tetikte bekler."
+   },
+   "pip_subtitle": {
+      "message": "Küçük ekranda otomatik kaydırmalı izle!"
+   },
+   "pip_support_default": {
+      "message": "Gösterim moduna girmek için oynatılmalara dokun"
+   },
+   "pip_support_facebook": {
+      "message": "FB Reels sayfası üzerine geçtiğinde aktif olur"
+   },
+   "pip_support_instagram": {
+      "message": "Reels videosu üstündeyken buraya tıklayınız"
+   },
+   "pip_support_youtube": {
+      "message": "PiP açmak için bir Shorts yayınına girin"
+   },
+   "pip_title": {
+      "message": "Resim İçinde Resim (PiP) Modu"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Nerede otomatik kaydırma yapmak istediğinizi seçin"
+   },
+   "platforms_title": {
+      "message": "Sosyal Medya Siteleri"
+   },
+   "refresh_default": {
+      "message": "Gezgin Sayfasına Yeniden Ateşleniliyor."
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels Tazelenip Kalkıyor."
+   },
+   "refresh_tiktok": {
+      "message": "TikTok Veri Motoru Yeniden Sürüldü!"
+   },
+   "refresh_youtube": {
+      "message": "Youtube Ağırlaşıyor Yeniden Yapılandır."
+   },
+   "reset_body": {
+      "message": "Evraklarınızı kıyıpcacığınıza idda ediyormusunz. Bilgileri zımbaladığında geçmişine dair video birikintileri rakam skolları komple yangın yerine dönüp sonsuza deka kaybolcaktırlar !"
+   },
+   "reset_title": {
+      "message": "Temiz Kağıt Arınma Talebi."
+   },
+   "shortcut_customize_btn": {
+      "message": "Şekillendir Özelleş"
+   },
+   "shortcut_next_video": {
+      "message": "El ile Aşağı Düşmek"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Alt ok tuşuyla hızlı yoldan diğer klipi çağır."
+   },
+   "shortcut_play_pause": {
+      "message": "Oynat veya Duraklama"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "İzlenen sahneyi kilitler veya devam ettirir."
+   },
+   "shortcut_press_key": {
+      "message": "Klavyesinden bir Hedeife tuş beklemekteyiz vurmana.!"
+   },
+   "shortcut_prev_video": {
+      "message": "Bir Arkadan Gelen Klip"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "ÜST ok basarak geçmiş eski izlenenlere ters takla at."
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Web sayfasındaki yönlendirmeleri kütüphane üzerinden tanır"
+   },
+   "shortcuts_enable_title": {
+      "message": "Kısayollara Yetki Ver"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. YouTube, Instagram hepsi ortak havuz koduna bağlı çalışır, platform ayırt etmez."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Bağımsız Sekmelerde (Sayfa İçi),</strong> eklenti doğrudan sayfanın içine giren kilit komutu atar, dolasıyısıyla sadece gezerken o video ortamında gücünü sürdürür."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Deli Dehşet (Global Uzay PiP) Gücü:</strong> Ufacık bir pencede videonuz akarken farenizi arka plana atın. Oklar üzerinden kontrol asla o sekmenin içine girmeden sekmeden bağımsız halledilebilir."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Seçili olmasını istediğin düğmeyi tahsis etmek için ekrandaki kutucuğu maus ile tıklayıp aklınızdaki <strong>favori harfe ve tuşa basmanız anında işlemi okeye çevirir!</strong>"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Yazı Güvenliği: Eğer Tiktok yorumları deşiyor, arama motorunda gıybet arıyorsanız sistem klavye harflerine video yöneltmeyi anında akıllıcasına keser. İstenmeyen zıplamalar önlenmiş olur."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Kısayol Tuş Kombinasyonu Nedir Nasıl Yapıtaşı Oluştururuz?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Sadece odaklandığınız ve bulunduğunuz sekmede gezerken komutları geçerlidir."
+   },
+   "shortcuts_page_header": {
+      "message": "Aktif Sayfa Tabanlı Tuşlar"
+   },
+   "shortcuts_reset_all": {
+      "message": "Fabrika Dizilimine Aktar"
+   },
+   "shortcuts_subtitle": {
+      "message": "Kablolu veya kablosuz donanımla yönetme izni"
+   },
+   "shortcuts_title": {
+      "message": "Klavye Kısayol Düzeni"
+   },
+   "speed_control_subtitle": {
+      "message": "Ağır çekimi düzeltin veya izlemeyi iki kat ivmelendirin"
+   },
+   "speed_control_title": {
+      "message": "Hız Değiştirici"
+   },
+   "speed_label": {
+      "message": "Oynatma Hızı"
+   },
+   "speed_normal": {
+      "message": "Varsayılan Hal (1×)"
+   },
+   "stats_export_btn": {
+      "message": "Doküman (CSV) Olarak Çıkar"
+   },
+   "stats_facebook_label": {
+      "message": "Reels Geçmişi"
+   },
+   "stats_import_btn": {
+      "message": "Eski Dosyaları Cihazdan (CSV) Çek"
+   },
+   "stats_instagram_label": {
+      "message": "Insta Yüzdesi"
+   },
+   "stats_reset_btn": {
+      "message": "Tüm Listemi Sıfıra Eşitle"
+   },
+   "stats_subtitle": {
+      "message": "Ekran karşısında geçirgenlik durumlarını ölçümleyin"
+   },
+   "stats_tiktok_label": {
+      "message": "Tiktok Hacmi"
+   },
+   "stats_title": {
+      "message": "Analiz Merkezi"
+   },
+   "stats_total_scrolls": {
+      "message": "Toplam Kaydırılanlar"
+   },
+   "stats_youtube_label": {
+      "message": "YT Verileri"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Kaydırma: KAPALI"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Kaydırma: AÇIK"
+   },
+   "status_not_supported": {
+      "message": "Sayfa desteklenmiyor"
+   },
+   "status_pip_disabled": {
+      "message": "PiP KAPALI"
+   },
+   "status_pip_enabled": {
+      "message": "PiP AÇIK"
+   },
+   "status_supported_autoscroll": {
+      "message": "Destekleniyor • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Destekleniyor • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

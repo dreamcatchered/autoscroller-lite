@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Bloqueja la pantalla de Reels per fer una pausa després d'un interval definit."
+   },
+   "break_enable_title": {
+      "message": "Activa els Recordatoris de Pausa"
+   },
+   "break_interval_label": {
+      "message": "Interval de Recordatori (minuts)"
+   },
+   "break_subtitle": {
+      "message": "Configura recordatoris de pausa i control de velocitat del vídeo"
+   },
+   "break_title": {
+      "message": "Configuració de Pausa"
+   },
+   "btn_cancel": {
+      "message": "Cancel·lar"
+   },
+   "btn_confirm": {
+      "message": "Confirmar"
+   },
+   "ext_description": {
+      "message": "Desplaçament automàtic de YouTube Shorts, TikTok, Instagram i Facebook Reels. Veure en PiP, control de velocitat i temporitzador"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Nota:</strong> No hi ha funció sense anuncis per a Reels i Shorts a cap plataforma, ja que eliminar els anuncis natius violaria les polítiques de YouTube, TikTok i Instagram, cosa que podria provocar l'eliminació de la nostra eina. <br /> <strong>Consell:</strong> Per a la millor experiència, utilitza un AdBlocker juntament amb la nostra extensió. D'aquesta manera, podràs gaudir d'un desplaçament automàtic fluid sense interrupcions!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Com funciona aquesta extensió?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privacitat:</strong> Totes les teves dades es queden locals i només es sincronitzen amb el teu compte de Chrome. Sense servidors externs, sense recollida de dades."
+   },
+   "guide_step_1": {
+      "message": "1. Obre una pàgina/URL compatible i activa el desplaçament automàtic per a les plataformes."
+   },
+   "guide_step_2": {
+      "message": "2. Actualitza automàticament la pàgina un cop després d'activar per inicialitzar."
+   },
+   "guide_step_3": {
+      "message": "3. Millora la Visualització de Vídeos (Opcional): Activa Imatge en imatge (PiP) a la pestanya Vídeo Flotant, i gaudeix del desplaçament automàtic dins de la finestra PiP. Arrossega o redimensiona la finestra PiP a la mida preferida."
+   },
+   "guide_subtitle": {
+      "message": "Comença en menys d'un minut"
+   },
+   "guide_title": {
+      "message": "Guia Ràpida"
+   },
+   "guide_trouble_1": {
+      "message": "1. Si el desplaçament automàtic falla, assegura't que estàs a l'URL/pàgina exacta de Shorts/Reels i actualitza."
+   },
+   "guide_trouble_2": {
+      "message": "2. Si observes icones parpellejants després de tornar de la finestra PiP a YT Shorts, si us plau actualitza la pàgina per solucionar-ho. Això és un control del costat de YouTube i està fora del control del nostre script."
+   },
+   "guide_trouble_3": {
+      "message": "3. Per activar el mode PiP a TikTok: activa la funció, surt de la interfície emergent, espera l'actualització automàtica de la pàgina i torna a obrir la interfície per finalitzar la configuració."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Resolució de Problemes</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Temporitzador de Pausa"
+   },
+   "nav_floating_vid": {
+      "message": "Vídeo Flotant"
+   },
+   "nav_platforms": {
+      "message": "Plataformes"
+   },
+   "nav_quick_guide": {
+      "message": "Guia Ràpida"
+   },
+   "nav_shortcut_key": {
+      "message": "Dreceres de Teclat"
+   },
+   "nav_statistics": {
+      "message": "Les Meves Estadístiques"
+   },
+   "pip_customize_chrome": {
+      "message": "Personalitza a la Configuració de Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Assegura't que la teva <strong>velocitat d'Internet</strong> és prou bona per utilitzar la funció d'Imatge en imatge sense retards."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Per activar el mode PiP a YouTube Shorts o Facebook Reels:</strong> <br /> Primer, assegura't que el desplaçament automàtic està activat a la plataforma. Després, activa la funció i espera que la pàgina s'actualitzi automàticament. Un cop actualitzada, veuràs una icona PiP a la cantonada superior dreta; simplement clica-la per obrir la finestra. Després pots arrossegar o canviar la mida de la finestra PiP segons les teves necessitats. Ara gaudeix del desplaçament automàtic dins del mode PiP!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Per activar el mode PiP a TikTok:</strong> <br /> Activa la funció, surt de la interfície emergent, actualitza la pàgina i torna a obrir la interfície per finalitzar la configuració."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Properament, funció d'Imatge en imatge a Instagram.</strong> Actualment no disponible a Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Si observes icones parpellejants després de tornar de la finestra PiP, especialment a YT Shorts, si us plau actualitza la pàgina de YouTube Shorts.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>No hi ha funció sense anuncis per a Reels i Shorts a cap plataforma:</strong> Eliminar els anuncis natius violaria les polítiques de YouTube, TikTok i Instagram, cosa que podria provocar l'eliminació de la nostra eina. Consell: Per a la millor experiència, utilitza un AdBlocker juntament amb la nostra extensió. D'aquesta manera, podràs gaudir d'un desplaçament automàtic fluid sense interrupcions!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Com funciona el PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Aquestes són dreceres a nivell de navegador via Chrome — funcionen des de <strong>qualsevol pestanya</strong>, fins i tot quan la finestra PiP està en primer pla. Pots personalitzar-les a la configuració de dreceres d'extensions de Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Properament"
+   },
+   "pip_label_default": {
+      "message": "aquesta plataforma"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "El PiP per a Instagram Reels no està disponible temporalment. Hi estem treballant."
+   },
+   "pip_maintenance_title": {
+      "message": "El PiP d'Instagram Reels arriba properament."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Activa el desplaçament automàtic de $PLATFORM$ i després activa PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Activa el desplaçament automàtic per a aquesta plataforma i després activa PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Primer activa el desplaçament automàtic"
+   },
+   "pip_ready_text": {
+      "message": "PiP llest en aquesta pàgina, actualització automàtica activada!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Vídeo Següent"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Reproduir / Pausar"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Vídeo Anterior"
+   },
+   "pip_shortcuts_header": {
+      "message": "Dreceres del Mode PiP"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Funcionen fins i tot quan la finestra PiP està en primer pla"
+   },
+   "pip_subtitle": {
+      "message": "Activa el desplaçament automàtic dins del mode Imatge en imatge, Gaudeix-ne!"
+   },
+   "pip_support_default": {
+      "message": "Obre un vídeo i activa PiP aquí"
+   },
+   "pip_support_facebook": {
+      "message": "Obre un vídeo de Reels i activa PiP aquí"
+   },
+   "pip_support_instagram": {
+      "message": "Obre un vídeo de Reels i activa PiP aquí"
+   },
+   "pip_support_youtube": {
+      "message": "Obre un vídeo de Shorts i activa PiP aquí"
+   },
+   "pip_title": {
+      "message": "Mode PiP"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Gestiona la configuració del desplaçament automàtic per a diferents plataformes"
+   },
+   "platforms_title": {
+      "message": "Plataformes"
+   },
+   "refresh_default": {
+      "message": "Actualització automàtica de la pàgina"
+   },
+   "refresh_instagram": {
+      "message": "Actualització automàtica de la pàgina d'Instagram Reels"
+   },
+   "refresh_tiktok": {
+      "message": "Actualització automàtica de la pàgina de TikTok"
+   },
+   "refresh_youtube": {
+      "message": "Actualització automàtica de la pàgina de YouTube Shorts"
+   },
+   "reset_body": {
+      "message": "Això esborrarà els recomptes totals i diaris de totes les plataformes."
+   },
+   "reset_title": {
+      "message": "Restablir Estadístiques?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Personalitzar"
+   },
+   "shortcut_next_video": {
+      "message": "Vídeo Següent"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Salta al següent reel o short del feed"
+   },
+   "shortcut_play_pause": {
+      "message": "Reproduir / Pausar"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Alterna la reproducció del reel o short actual"
+   },
+   "shortcut_press_key": {
+      "message": "Prem una tecla…"
+   },
+   "shortcut_prev_video": {
+      "message": "Vídeo Anterior"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Navega al reel o short anterior del feed"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Controla vídeos amb el teu teclat a totes les plataformes"
+   },
+   "shortcuts_enable_title": {
+      "message": "Activa les Dreceres de Teclat"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Les dreceres funcionen a totes les plataformes compatibles — YouTube Shorts, TikTok, Instagram Reels i Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Les <strong>dreceres de pàgina</strong> (a dalt) funcionen quan la pestanya està en primer pla."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. Les <strong>dreceres PiP</strong> funcionen fins i tot quan la finestra PiP està en primer pla o estàs en una altra pestanya."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Clica qualsevol casella de tecla a dalt per <strong>gravar una nova drecera</strong>, i després prem la combinació de tecles desitjada."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Les dreceres es desactiven quan estàs escrivint en barres de cerca, comentaris o camps d'entrada."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Com funcionen les Dreceres?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Funcionen quan la pestanya de la plataforma està en primer pla, és a dir, primer has d'activar el desplaçament automàtic per a la plataforma."
+   },
+   "shortcuts_page_header": {
+      "message": "Dreceres de Pàgina"
+   },
+   "shortcuts_reset_all": {
+      "message": "Restablir Tot als Valors Predeterminats"
+   },
+   "shortcuts_subtitle": {
+      "message": "Controla la reproducció de vídeo amb dreceres de teclat"
+   },
+   "shortcuts_title": {
+      "message": "Dreceres de Teclat"
+   },
+   "speed_control_subtitle": {
+      "message": "Ajusta la velocitat predeterminada del vídeo per als vídeos amb desplaçament automàtic"
+   },
+   "speed_control_title": {
+      "message": "Control de Velocitat del Vídeo"
+   },
+   "speed_label": {
+      "message": "Velocitat"
+   },
+   "speed_normal": {
+      "message": "1× (Normal)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Afegeix entrades per girar!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Clar"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Carret d'Instagram"
+   },
+   "spinwheel_default_3": {
+      "message": "Reels de Facebook"
+   },
+   "spinwheel_default_4": {
+      "message": "Curts de YouTube"
+   },
+   "spinwheel_default_5": {
+      "message": "Llegiu la guia ràpida"
+   },
+   "spinwheel_default_6": {
+      "message": "Trenca"
+   },
+   "spinwheel_duration": {
+      "message": "Durada"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Èpica"
+   },
+   "spinwheel_duration_long": {
+      "message": "Llarg"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normal"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Ràpid"
+   },
+   "spinwheel_entries_title": {
+      "message": "Entrades"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Afegeix una entrada nova…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Afegeix o elimina entrades de la llista: la roda s'actualitza en temps real."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Premeu <strong>GIRAR</strong> i espereu que la roda s'aturi en una entrada aleatòria."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. El guanyador es mostra amb una animació de celebració!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Ajusteu la durada del gir i canvieu els efectes de so amb els controls que hi ha a sota de la roda."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Les teves entrades, la configuració i l'historial de guanyadors es desaran automàticament."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Com funciona Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Encara no hi ha girs"
+   },
+   "spinwheel_history_title": {
+      "message": "Historial dels guanyadors"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Elimina l'entrada"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Restableix els valors per defecte"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Efectes de so"
+   },
+   "spinwheel_spin_btn": {
+      "message": "GIRA"
+   },
+   "spinwheel_subtitle": {
+      "message": "No pots decidir què mirar? Deixa que la roda decideixi per tu!"
+   },
+   "spinwheel_title": {
+      "message": "Gira la roda"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Genial!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Guanyador!"
+   },
+   "stats_export_btn": {
+      "message": "Exportar CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Importar Dades"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Restablir Estadístiques"
+   },
+   "stats_subtitle": {
+      "message": "Recompte de desplaçaments i gestió de dades"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Estadístiques"
+   },
+   "stats_total_scrolls": {
+      "message": "Total de Desplaçaments"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Desplaçament automàtic desactivat"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Desplaçament automàtic activat"
+   },
+   "status_not_supported": {
+      "message": "No compatible en aquesta pàgina"
+   },
+   "status_pip_disabled": {
+      "message": "PiP desactivat"
+   },
+   "status_pip_enabled": {
+      "message": "PiP activat"
+   },
+   "status_supported_autoscroll": {
+      "message": "Compatible aquí • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Compatible aquí • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

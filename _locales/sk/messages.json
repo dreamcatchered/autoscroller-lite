@@ -1,0 +1,446 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Stena varovaní pozastaví automatizované plynulosti u týchto skrollov po presiahnutí definície!"
+   },
+   "break_enable_title": {
+      "message": "Spusťte limity pop-up varovaní o prestávkach čítaní"
+   },
+   "break_interval_label": {
+      "message": "Časovač v Minute – Nahlási limitáciu zobrazenia"
+   },
+   "break_subtitle": {
+      "message": "Blokujte prehrávania na obmedzok stratení času pred klipmi"
+   },
+   "break_title": {
+      "message": "Dizajn prestávok"
+   },
+   "btn_cancel": {
+      "message": "Preklik. Ne!"
+   },
+   "btn_confirm": {
+      "message": "Ano s istoto Pre Nulou!"
+   },
+   "ext_description": {
+      "message": "Automatický posun pre YouTube Shorts, TikTok, Instagram a Facebook Reels. Sledujte v režime Obraz v obraze (PiP), upravte rýchlosť a pripomenutia."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Ciel z Reálneho Vynecha Video Reklam!</strong> Meta y YouTube ma pália sankcia s ban za ukrad adbloky funkcia do vstavanie od u vnútri pre tento add-on rozšírenia. <br /> <strong>Pomoc u tajných fígel:</strong> Obeha k obstaraniu od iný soft klasiki ad bloke od chrome na reklama a zladene k spomínano za skvelistom videe a z auto rolky."
+   },
+   "guide_how_works": {
+      "message": "<strong>Otázky pre postupovosti od tohto v rozšír?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Diskus na ochranu udaj od Privacy ochrany</strong> Záväze nevťahujú zhromaždiť dat pod kôša von! Ostane o logiky len a pre PC v lokalit chrom tab bez do export."
+   },
+   "guide_step_1": {
+      "message": "1. Predísť na plošinu videí vo Shorts web adresa do vyhľadanú tiktoku platform a spusti gombíka automa do na zobrazeniach v ponuke pod!"
+   },
+   "guide_step_2": {
+      "message": "2. Rád dopytom z F5 uvidí ak z znovusputenie stlači ako načítanie stran pred vneseních a z aktivované."
+   },
+   "guide_subtitle": {
+      "message": "Predbieha teoretike pod necelé minút v nasmerení!"
+   },
+   "guide_title": {
+      "message": "Štartér Povesť"
+   },
+   "guide_trouble_1": {
+      "message": "1. Posuny vo rolovania uviaza vo nečinnost. Naviedol z do url pod Shorts ale neda. U urovne načte obnov a refresh po stranu F5."
+   },
+   "guide_trouble_2": {
+      "message": "2. Deformacie tlačitek vo lajkov. U youtube vidia z zrušení z Pip pod po navrate vo plno obraziek. Obnovenia vyjasni z poruch originál algoritmu z youTube so fresh (f5).!!"
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTok PIP u rozkaz funkcie. Pusti kliknut - daj sa prec panel okno po refresh sieti web z po loadu od web. Stlač PIP menu potom do zapnute na vidiek v malum."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Trúblovanie za Opravami k Chybe"
+   },
+   "nav_break_timer": {
+      "message": "Pripomenutie prestávky"
+   },
+   "nav_floating_vid": {
+      "message": "Plávajúce video"
+   },
+   "nav_platforms": {
+      "message": "Platformy"
+   },
+   "nav_quick_guide": {
+      "message": "Rýchly sprievodca"
+   },
+   "nav_shortcut_key": {
+      "message": "Klávesové skratky"
+   },
+   "nav_statistics": {
+      "message": "Štatistiky"
+   },
+   "pip_customize_chrome": {
+      "message": "Mení To Nativ V Základu Ponukách Web Extensií v chrome z poník"
+   },
+   "pip_guide_1": {
+      "message": "1. Skontrolujte si najmä <strong>stabilitu a prenos</strong> Vášho internetového streamovania."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Zapnutie okienka zobrazenia prostredníctvom YT Shorts alebo Fb Reels:</strong><br /> Zapnite tlačidlo platformy, stlačte spínač režimov PiP, počkajte pre overovací proces – okno webu sa nanovo sformátuje čím spraví Re-fresh. Symbol grafiky nájdete zakorenený priamo vo video obsahu pravého rohu obrazu na karte. Tu máte právomoc otátač, naťahať a spravovať veľkosť plávajúcich miniohnísk popri posunovaní na stôl plochy PC."
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Smernica nastavení k videám v TikTok platforme:</strong> <br /> Zapnete hlavný prepínač, opustite menu rozšírenia kliknutím mimo boxu rozšírení čím nastane auto-refresh v podobe znova načítavania domácej obrazovky z TikTok siete."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Nedostupnosť Meta Reels k IG (Instagram):</strong> Programátori hľadajú ideálne riešenie k natívnym okienkam."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Chyba vrstvených ikon po opustení voči platforme od youtube?</strong> Tento fenomén chýb v ikonkách odstránite triviálnou záchranou – prosto kliknete F5 (aktualizovať znova) a YT vizuálne zrovná tlačítka na svojich video vrstvách."
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Aplikácie a výnimky reklám vo vnútri platform:</strong> S ohľadom na zásady k ochrane od strán Meta The TikTok And Youtube nedosiahneme preprogramovať zrušenia týchto vloženín video ad. Za inštalácie klasických Ad bloker k ochrane sa postaráme v prepojení oboch súčiastok obrovského komfortu!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Definícia PiP Okna - Ako pracuje Plávajúci formát?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Vyžarujú rázny rázom natívny z webu Chrome jadrami stelesňované riadenia zosiela vo prúde príkaza <strong>celoplošné funkcie nad ostatnými zložkami všetkých tab okien Chrome</strong> takže do malých piP. Vyžadujú odomknúť konfigov z adresné ponuky na kláves. skratkách chrome sekcii rozšírení!"
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Na ceste!"
+   },
+   "pip_label_default": {
+      "message": "tejto sieti"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Dizajnéri práve upravujú infraštruktúru pre korektný beh!"
+   },
+   "pip_maintenance_title": {
+      "message": "Obraz v obraze platformy Instagram zatiaľ nedostupný."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Najprv aktivujte posun pre $PLATFORM$, voľba sa zosúladí.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Povoľte v menu základný automatický posun platformy."
+   },
+   "pip_notice_enable_first": {
+      "message": "Najprv aktivujte Automatický Posun"
+   },
+   "pip_ready_text": {
+      "message": "Stav aktivovaný – stránka potvrdila načítavanie (reload)!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Dolu Nabehávk. Obojsmer."
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Pozabudni Hra / Začínane Obojsmerné"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Pod Videách Prv Krok v okien."
+   },
+   "pip_shortcuts_header": {
+      "message": "Tlačidlá pod PiP Rozsiahlostiach Menu"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Zanecháva stopu výkonnosti nezľakne sa dokonca opusteniu vizuálneho rzutu vonku vo videí."
+   },
+   "pip_subtitle": {
+      "message": "Zapnite si funkciu PiP pre sledovanie bez obmedzení!"
+   },
+   "pip_support_default": {
+      "message": "Ak spustíte klip – sprievodca sa odomkne pre túto stránku!"
+   },
+   "pip_support_facebook": {
+      "message": "Prepni spínač, otvor web pre nahrávky video."
+   },
+   "pip_support_instagram": {
+      "message": "Nahrávky Insty v sekcii videí čakajú na príkazy."
+   },
+   "pip_support_youtube": {
+      "message": "Cesta ku kráťasom na kanáloch YouTube a kliknite!"
+   },
+   "pip_title": {
+      "message": "Režim Obraz v obraze (PiP)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Spravujte automatické posúvanie pre rôzne platformy"
+   },
+   "platforms_title": {
+      "message": "Platformy"
+   },
+   "refresh_default": {
+      "message": "Refresh pre pre stranky u Video a Na Webou z Aktuálo."
+   },
+   "refresh_instagram": {
+      "message": "Dávan o Znova U Načíta O Instal Gram za Reelsoch."
+   },
+   "refresh_tiktok": {
+      "message": "Obeháv. Pustili refreshs z aplikácou i Na Tiktv."
+   },
+   "refresh_youtube": {
+      "message": "Úspešu pre Refresh u Shorts Na YT"
+   },
+   "reset_body": {
+      "message": "U prísloviek sa z metie k nula navratu od po scrollované časi za celok z platforiem u histórii na cisto."
+   },
+   "reset_title": {
+      "message": "Ohlásili Mydlenia a Na Čišt z Datum O Dat?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Od Zmeni a Modyfy"
+   },
+   "shortcut_next_video": {
+      "message": "Rázný pád vo vysielaniach dolu"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Učinýte rázny odchod prosto vo videám hned pri vklade."
+   },
+   "shortcut_play_pause": {
+      "message": "Prerušovacia/Púšťacia Cesta na Štart"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Položíte k bodovému prechodu za okno play priamo vo video poli"
+   },
+   "shortcut_press_key": {
+      "message": "Tlači Tvoji Gombíč Na Volený Klaves v Dote."
+   },
+   "shortcut_prev_video": {
+      "message": "Prevezmite z krok na Videoclipy Spolu"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Vynes vás pred posuv predtým než začal."
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Vyber príkaz s aplikáciami povelov do prostrediac videí naprieč platform!"
+   },
+   "shortcuts_enable_title": {
+      "message": "Otvor a priradzaj funkcie skratkového panela z poník"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Jednodušia riadenia pult priam v zväzkoch napriek okoly z YouTube a Insta reels či cez Tiktokových základoch a webok."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Predurčená vizuálna spojená stránková (na Vrch) plátna z kláves <strong>posúdi z reálnej vidiny</strong> na daných plochách pre aktívnu kartu a web a tam prevezem rolu."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Preto zmenšená z PIP oknové prístupové moci z Príkazov</strong> sa dožadujú na trati od z oknách na ktorom moment tržíš fokus alebo hoc z pri iných text na článkoch mimo piP rámu v podlahe.!"
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Vyber s presným pokynom dotyk pole pre kód skratky vo okienko menu; <strong>Vyzývame vás udretím dané zložkové gombiky do uloženie na záznamu.</strong> Otestujete potom mimo menšie okno."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Ochrana k priamym sklzovaniam ak napíše do pisarnej o ríky ako hľadaní, správičky - Funkcie zamrzvú chybovým riadeniám do času než v zadanom koncoch."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Skratke Podklady Prístrojové – Účelné Tvary z Ovládacej Lóže</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Zostávajú funkčné a stúpajúc na sile ak sa aktuálna vymeraná karta nachádza aktívnym fókusom pri okne na prehľad."
+   },
+   "shortcuts_page_header": {
+      "message": "Nastav si Tlačidlová Tabuľky Výberom"
+   },
+   "shortcuts_reset_all": {
+      "message": "Posuň Tieto Na Originál Návratnosti Nastavov."
+   },
+   "shortcuts_subtitle": {
+      "message": "Riaď si navigáciu ukladania preskočení cez vlastnú priradenú stopu z klávesnice."
+   },
+   "shortcuts_title": {
+      "message": "Klávesové priraďovače (Skratky)"
+   },
+   "speed_control_subtitle": {
+      "message": "Dolaďte si plynulosť vizuálnych ukážok pomocou ovládacích pák"
+   },
+   "speed_control_title": {
+      "message": "Upravujte rýchlosť k prechodu prehrávaní videa"
+   },
+   "speed_label": {
+      "message": "Číslo násobitele Rýchlosti z Prehr."
+   },
+   "speed_normal": {
+      "message": "Úroveň Štandard = 1× (Základné plynulosti)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Pridajte položky na roztočenie!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Jasné"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook kotúče"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Prečítajte si Stručný návod"
+   },
+   "spinwheel_default_6": {
+      "message": "Prestávka"
+   },
+   "spinwheel_duration": {
+      "message": "Trvanie"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epické"
+   },
+   "spinwheel_duration_long": {
+      "message": "Dlhé"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normálne"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Rýchle"
+   },
+   "spinwheel_entries_title": {
+      "message": "Príspevky"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Pridať nový záznam…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Pridajte alebo odstráňte položky zo zoznamu – koleso sa aktualizuje v reálnom čase."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Stlačte <strong>SPIN</strong> a počkajte, kým sa koleso zastaví pri náhodnom zadaní."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Víťaz sa zobrazí s animáciou osláv!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Pomocou ovládacích prvkov pod kolieskom upravte trvanie otáčania a prepínajte zvukové efekty."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Vaše záznamy, nastavenia a história víťazov sa uložia automaticky."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Ako funguje Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Zatiaľ žiadne zatočenia"
+   },
+   "spinwheel_history_title": {
+      "message": "História víťazov"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Odstrániť záznam"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Obnoviť predvolené"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Zvukové efekty"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPIN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Neviete sa rozhodnúť, čo si pozrieť? Nechajte koleso rozhodnúť za vás!"
+   },
+   "spinwheel_title": {
+      "message": "Roztočte koleso"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "úžasné!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Víťaz!"
+   },
+   "stats_export_btn": {
+      "message": "Záznam posunem Na Výpis (Dáta CSV)"
+   },
+   "stats_facebook_label": {
+      "message": "Grafiky Fb posuny v celom"
+   },
+   "stats_import_btn": {
+      "message": "Pracovať Z Nahrávacieho Ex Post Záznamovača Dat."
+   },
+   "stats_instagram_label": {
+      "message": "Koncentráty videí IG"
+   },
+   "stats_reset_btn": {
+      "message": "Odčítam Na Základňu Bodov (Prečítaných 0)"
+   },
+   "stats_subtitle": {
+      "message": "Telescopia prehľadnosti metrík za obdobie denných prebehov skroll"
+   },
+   "stats_tiktok_label": {
+      "message": "Obtekanie Video cez platform."
+   },
+   "stats_title": {
+      "message": "Údaje a Dáta Použív."
+   },
+   "stats_total_scrolls": {
+      "message": "Dovŕšenia Súm Dnešku (A Záznamov Pred tým)"
+   },
+   "stats_youtube_label": {
+      "message": "Prvok Youtube Posunov"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Auto posun: VYPNUTÝ"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Auto posun: ZAPNUTÝ"
+   },
+   "status_not_supported": {
+      "message": "Nepodporované na tejto stránke"
+   },
+   "status_pip_disabled": {
+      "message": "PiP VYPNUTÝ"
+   },
+   "status_pip_enabled": {
+      "message": "PiP ZAPNUTÝ"
+   },
+   "status_supported_autoscroll": {
+      "message": "Podporované • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Podporované • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

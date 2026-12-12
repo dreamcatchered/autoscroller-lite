@@ -1,0 +1,446 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Släcker visningen och begär ögonvila under ett bestämt uppehåll."
+   },
+   "break_enable_title": {
+      "message": "Sätt Påminnelse (Paus)"
+   },
+   "break_interval_label": {
+      "message": "Antal minuters frekvens"
+   },
+   "break_subtitle": {
+      "message": "Undvik timslut för skärmtittning. Bestäm maxtid."
+   },
+   "break_title": {
+      "message": "Paus & Hälsa"
+   },
+   "btn_cancel": {
+      "message": "Spärra val Ej !"
+   },
+   "btn_confirm": {
+      "message": "Avyttra Noll."
+   },
+   "ext_description": {
+      "message": "Automatisk rullning för YouTube Shorts, TikTok, Instagram och Facebook Reels. Titta i Bild-i-Bild läge, justera hastigheten och påminnelser."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Gällade Annons inuti filmreels till avbrotten i bland!</strong> ByteDance & YouTube gillar ge förbod ang inbryt reklam ( Ad blocken) var en risk nedstäng fr storshoppen webben. <br /> <strong>Smart finess o lagligt knep:</strong> Gå ur ladda eget externt o populär (Adblock på Google Chromet!! ) Rätt över appen o båda kör i harmoni och rullar av ren film utan paus avsnitt!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Hur det ser och bygger autoscroller i verklighets läge?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Om Spårning(Privacy Policy):</strong> Ingrepp kring nät och pass i fil för utomståendes vinning icke finns kodningen fr oss! Historisk räkning lokalt göms inne i er hemdators egen bas minnen"
+   },
+   "guide_step_1": {
+      "message": "1. Nå fram plattform Shorts / Reels uppe högra hörn meny i extensionet! Veva grön ON."
+   },
+   "guide_step_2": {
+      "message": "2. Uppstart är kritisk i minnet. Har u lagt app nys på plats (Tryck av ny f5 ref ) Så länkaget om injecktion stäm överens webbsidors koden.!"
+   },
+   "guide_subtitle": {
+      "message": "Under 15 sekund av kunskapsläge lärande"
+   },
+   "guide_title": {
+      "message": "Startfält Snabbguide."
+   },
+   "guide_trouble_1": {
+      "message": "1. Har skroll pausat ner i källarn? Inspektera er själva på Rätt form fr i adress fält (Är det reels ? / Shorts etc) Och en F5 refresh ger krafts igång."
+   },
+   "guide_trouble_2": {
+      "message": "2. Fördärvad Youtube ikon design hjärt ( Like mfl) efter du fäll tillbaka bild ur PIP utöver normal skärm stor. Webplats Youtube med problem i uppdatering egna struktur form algoritms. Smäll ut F5 i refresh till webbläs o klart å fix. !"
+   },
+   "guide_trouble_3": {
+      "message": "3. Aktiverings system PIP fr Tiktoks Värld! Går in – stänga fält - TikTok upplever sid reloads. Vänd dej tebax knäppe Pip igen!"
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Felsök i Kniper. Tips o Trix!</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Påminnelse om paus"
+   },
+   "nav_floating_vid": {
+      "message": "Flytande video"
+   },
+   "nav_platforms": {
+      "message": "Plattformar"
+   },
+   "nav_quick_guide": {
+      "message": "Snabbguide"
+   },
+   "nav_shortcut_key": {
+      "message": "Kortkommandon"
+   },
+   "nav_statistics": {
+      "message": "Min statistik"
+   },
+   "pip_customize_chrome": {
+      "message": "Välj kombination i din inställnings-del från C-hrome."
+   },
+   "pip_guide_1": {
+      "message": "1. Se till att ha <strong>stabilt nätverk</strong> så videon rullar smidigt."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Aktivering via YouTube Shorts samt FB Reels:</strong> <br /> Autoscrollknappen måste dras igång först! Klicka aktivering via PiP reglaget direkt därefter låt skärmytan själv göra webbläsaruppdatering. Din upplevelse hamnar som popup formatering precis uppe till skärmens hörn! Den går jättefint att förstora hur man vill och arbeta samtidigt!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Sätt den på TikTok fönstret:</strong> <br /> Slå till spaken i fältet on/off. Du måste klicka ur extensions-rutan (fönsterstängare). Sidan på TikTok dras igång om på nytt. Tuta o kör!"
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Litet meddelande rörande Instagram (PiP):</strong> Stöds ej temporärt för dessa typer Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Om gilla-knapparna och utseendet av någon magisk form har hamnat snett vid övergång fr PiP på Youtube. Refresh är din räddning. Träffa knappen F5 på tangentbordet för omstart!</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Ingen reklam borttagning existerar innifrån koden våran:</strong> Vill vi överleva hos Googles Webstore då måste annonserna ligga kvar. <br /> Snabb lösning: Integrera våran lösning tillsammans med egeninstallerat klassiskt *Ad-block* tillägg, vilket kapar annonser - oerhört snyggt autoscroll resultat uppstår!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Hur navigerar man Flytande Video (PiP)?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Kallas även för Global Chrome Kortkommandon. De registrerar från <strong>helt valfri fönsterflik, minskad till systemfältet utav datorn till o med o du scrollar på textbladet under en paus.</strong> Denna programmeringssteg nås och binds igenom valen för inställningarna genom det ursprungliga Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — På väg"
+   },
+   "pip_label_default": {
+      "message": "denna plattformen"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Fönster-läget fungerar tekniskt sett inte just här. Det fixas snart!"
+   },
+   "pip_maintenance_title": {
+      "message": "PiP strömmning kommer till Instagram inom kort."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Sätt igång skrollningen på $PLATFORM$, sedan tillåt PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Aktivera autoscroll-reglaget innan du testar PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Starta autoscroll först"
+   },
+   "pip_ready_text": {
+      "message": "Inladdad via PiP, webbsidan har uppdaterats felfritt!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Framföra via skärm (Global PiP)"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Start/Stop Klipp (Global PiP)"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Kliv ett steg bak(Global PiP)"
+   },
+   "pip_shortcuts_header": {
+      "message": "Kommandon i Bakgrunds-PiP läget"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Lyssnar åt din spärr och tangenter fr vartsomhelst flikar webbt."
+   },
+   "pip_subtitle": {
+      "message": "Titta med autoscroll i en flytande ruta!"
+   },
+   "pip_support_default": {
+      "message": "Kör ett vanligt videoklipp och öppna skärmen"
+   },
+   "pip_support_facebook": {
+      "message": "Öppna Reels i fältet och tryck knappen PiP"
+   },
+   "pip_support_instagram": {
+      "message": "Öppna Reels knappen och klicka i"
+   },
+   "pip_support_youtube": {
+      "message": "Spela en Shorts för starta PiP funktionen"
+   },
+   "pip_title": {
+      "message": "Bild-i-bild läge (PiP)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Välj vilka sidor som ska ha autoscroll"
+   },
+   "platforms_title": {
+      "message": "Plattformar"
+   },
+   "refresh_default": {
+      "message": "Framkalla en ny re fresh ur fönsterna."
+   },
+   "refresh_instagram": {
+      "message": "Omkaliber Instagram ladd process!"
+   },
+   "refresh_tiktok": {
+      "message": "Länknings TikTok anrop igång fr nya tag. !"
+   },
+   "refresh_youtube": {
+      "message": "Sluss YouTube igång nytt. Omgående."
+   },
+   "reset_body": {
+      "message": "I utskrift nollställes era sifferrullar videon som setts! Finns inge back-knappar tbx för akt."
+   },
+   "reset_title": {
+      "message": "Utraderande av Maskinräkning."
+   },
+   "shortcut_customize_btn": {
+      "message": "Reglerar Mod!"
+   },
+   "shortcut_next_video": {
+      "message": "Växla klippet ned framåt"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Skicka oerhörd forcering tll följande avsnitt i listan."
+   },
+   "shortcut_play_pause": {
+      "message": "Rulla In / Pausa Spelare"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Spelar över ock fäster den till stilla frys."
+   },
+   "shortcut_press_key": {
+      "message": "Skymtar i vänt e din knäpp fr en knapp utav Dig."
+   },
+   "shortcut_prev_video": {
+      "message": "Hoppa upp till föregående video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Vänd och se åter fr omhoppade videos"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Växla över kommandon genom dina inbyggda tangenter"
+   },
+   "shortcuts_enable_title": {
+      "message": "Sätt På Kortkommandon"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Inbyggd paritet: Kommandon flyter perfekt, TikTok som YouTube."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. De allmänna tangentkommandon rör funktionen då du kollar över själva fliken <strong>med aktiv fokus-lås.</strong>"
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Det Globala PIP genvägssystem!</strong> Uppfattar din sträng utanför fönstret! Spelar roll inte vad för app är tänd innan mediamiljön i bak."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Förändra enklast genom trycka muspekare på rektanglbox samt <strong>lägg din önskan via fingrarna på ditt egna tangentbord. Det fastnar dir!</strong>"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Smart igenkänning skyddar kommandospråk om ni befinner i fälts för inskrift samt chattfunktion på sidohyllan fr klipp. Ni upplever noll falsk scroll in!"
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Genvägarna inom kort — Förklaringarna bakom systemet</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "För att lyckas med genvägen måste fönstermiljön ligga uppe lokalt och öppet."
+   },
+   "shortcuts_page_header": {
+      "message": "Lokala Webbläsar Kommandon"
+   },
+   "shortcuts_reset_all": {
+      "message": "Återställ bindningar standardlägen."
+   },
+   "shortcuts_subtitle": {
+      "message": "Manövrera och hantera flödet direkt via tangent"
+   },
+   "shortcuts_title": {
+      "message": "Inställning Kortkommandon"
+   },
+   "speed_control_subtitle": {
+      "message": "Sätt önskad visningshastighet permanent i koden"
+   },
+   "speed_control_title": {
+      "message": "Hastighetsjustering"
+   },
+   "speed_label": {
+      "message": "Uppspelningshastighet"
+   },
+   "speed_normal": {
+      "message": "Normalt läge (1×)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Lägg till poster för att snurra!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Rensa"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook Reels"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Läs Snabbguide"
+   },
+   "spinwheel_default_6": {
+      "message": "Paus"
+   },
+   "spinwheel_duration": {
+      "message": "Längd"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epos"
+   },
+   "spinwheel_duration_long": {
+      "message": "Lång"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normal"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Snabbt"
+   },
+   "spinwheel_entries_title": {
+      "message": "Inlägg"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Lägg till ny post."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Lägg till eller ta bort poster från listan — hjulet uppdateras i realtid."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Tryck på <strong>SPIN</strong> och vänta tills hjulet stannar vid en slumpmässig ingång."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Vinnaren visas med en firande animation!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Justera spinns varaktighet och växla ljudeffekter med kontrollerna under hjulet."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Dina bidrag, inställningar och vinnarhistorik sparas automatiskt."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Hur fungerar Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Inga snurr ännu"
+   },
+   "spinwheel_history_title": {
+      "message": "Vinnarhistorik"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Ta bort post"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Återställ till standard"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Ljudeffekter"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPINN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Kan du inte bestämma vad du ska titta på? Låt hjulet bestämma åt dig!"
+   },
+   "spinwheel_title": {
+      "message": "Snurra hjulet"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Fantastisk!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Vinnare!"
+   },
+   "stats_export_btn": {
+      "message": "Spara filer inom (CSV)"
+   },
+   "stats_facebook_label": {
+      "message": "Antal mätt Fb."
+   },
+   "stats_import_btn": {
+      "message": "Framkalla loggar i (CSV)"
+   },
+   "stats_instagram_label": {
+      "message": "Totalt fr. IG"
+   },
+   "stats_reset_btn": {
+      "message": "Nollställ systemhistorik"
+   },
+   "stats_subtitle": {
+      "message": "Visar översikt gällande rullade antal"
+   },
+   "stats_tiktok_label": {
+      "message": "Scroll för TikTok"
+   },
+   "stats_title": {
+      "message": "Min Statistik"
+   },
+   "stats_total_scrolls": {
+      "message": "Videos Rullade"
+   },
+   "stats_youtube_label": {
+      "message": "Från YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Autoscroll: AV"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Autoscroll: PÅ"
+   },
+   "status_not_supported": {
+      "message": "Sidan stöds inte"
+   },
+   "status_pip_disabled": {
+      "message": "PiP AV"
+   },
+   "status_pip_enabled": {
+      "message": "PiP PÅ"
+   },
+   "status_supported_autoscroll": {
+      "message": "Stöds här • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Stöds • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

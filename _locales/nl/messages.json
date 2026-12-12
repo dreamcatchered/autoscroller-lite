@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Blokkeer het Reels-scherm voor een pauze na een ingestelde tijdsduur."
+   },
+   "break_enable_title": {
+      "message": "Zet pauzeherinneringen aan"
+   },
+   "break_interval_label": {
+      "message": "Herinneringsinterval (Minuten)"
+   },
+   "break_subtitle": {
+      "message": "Stel pauzeherinneringen en videosnelheidsregeling in"
+   },
+   "break_title": {
+      "message": "Pauze-instellingen"
+   },
+   "btn_cancel": {
+      "message": "Annuleer"
+   },
+   "btn_confirm": {
+      "message": "Voortaan met bevestigen"
+   },
+   "ext_description": {
+      "message": "Automatisch scrollen op YouTube Shorts, TikTok, Instagram & Facebook Reels. Kijk met PiP, videosnelheidsregeling en pauzetimer."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Kijk naar dit:</strong> De afweging waaronder ad-vrije modules zijn voor weining toepassingen. Aangezien van die verbod op advertentie regelingen YouTube, Tiktok en als het overkomt onze uitbreiding onbehoorlijk behandeld word. <br /> <strong>Advies:</strong> Doe het maar zoals overigen Ad-Blocker downloaden langs jou heen voor beter genot in rustige video weergave!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Hoe werkt deze uitbreiding?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privacybeleid:</strong> Waarborgen vanuit ons in lokaal. Nul-stuks inzichten door onze servers. Waardoor jou verbinding wordt veilig tot in de laatste moment gevestigd."
+   },
+   "guide_step_1": {
+      "message": "1. Open je benodigde webpagina URL van de ondersteunde platforms en zet dan op die sites de status automatisch op Tellen over Auto-Scroll."
+   },
+   "guide_step_2": {
+      "message": "2. Achterna dat die aangezet staat. Wordt jij dan verplicht eenmaal via de verversing je opgestelde programma tot laten leiden."
+   },
+   "guide_step_3": {
+      "message": "3. Met name nog te regelen voor hogere kijkervaring?"
+   },
+   "guide_subtitle": {
+      "message": "Aan de slag in minder dan een minuut"
+   },
+   "guide_title": {
+      "message": "Snelgids"
+   },
+   "guide_trouble_1": {
+      "message": "1. Mocht jou webpagina in het weigeren voor veranderen? Even nakijken of in orde het platform url bedraagt Shorts/Reels."
+   },
+   "guide_trouble_2": {
+      "message": "2. Zie je dat YouTube niet mee snapt? Komen flikkerende fragmenten langs jou Shorts PiP! Dit is hun schuld — eventueel tabblad opschoon en probleem opgelost is de aanbestede trucjes."
+   },
+   "guide_trouble_3": {
+      "message": "3. Voor PiP te ontgrendelen wegens op Tiktok omgeving: Druk en maak pop-up interface dicht; vervolgens bij automatiese tab verfrissingsmoment moet dat de oplossing bieden na her-opent te hebben!"
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Probleemoplossing</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Pauzetimer"
+   },
+   "nav_floating_vid": {
+      "message": "Zwevende video"
+   },
+   "nav_platforms": {
+      "message": "Platformen"
+   },
+   "nav_quick_guide": {
+      "message": "Snelgids"
+   },
+   "nav_shortcut_key": {
+      "message": "Sneltoetsen"
+   },
+   "nav_statistics": {
+      "message": "Mijn statistieken"
+   },
+   "pip_customize_chrome": {
+      "message": "Aanpassen in Chrome-instellingen"
+   },
+   "pip_guide_1": {
+      "message": "1. Zorg ervoor dat je <strong>internetsnelheid</strong> goed genoeg is om Scherm-in-scherm zonder vertraging te gebruiken."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Om PiP-modus voor YouTube Shorts of Facebook Reels te activeren:</strong> <br /> Zorg er eerst voor dat auto-scroll in het platform aanstaat. Zet dan de functie aan en wacht tot de pagina automatisch vernieuwt. Na het vernieuwen zie je een PiP-icoontje in de rechterbovenhoek; klik daarop om het venster te openen. Je kunt het PiP-venster vervolgens slepen of vergroten/verkleinen zoals je wilt. Geniet nu van auto-scroll in PiP-modus!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Om PiP-modus op TikTok te activeren:</strong> <br /> Zet de functie aan, sluit de pop-up, vernieuw de pagina en open pop-up opnieuw om de installatie te voltooien."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Binnenkort: Scherm-in-scherm-functie op Instagram.</strong> Momenteel niet beschikbaar op Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Als je een glitch opmerkt nadat je bent teruggekeerd uit het PiP-venster, in het bijzonder bij YT Shorts, vernieuw dan de YouTube Shorts pagina.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Er is geen reclamevrije functie op Reels en Shorts voor geen enkel platform:</strong> Het verwijderen van native advertenties overtreedt de voorwaarden van YouTube, TikTok en Instagram. Onze uitbreiding zou dan verwijderd kunnen worden. Tip: Gebruik AdBlocker samen met onze uitbreiding voor de beste ervaring. Zodoende kunt u genieten van soepel, ononderbroken auto-scrollen!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Hoe werkt PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Dit zijn sneltoetsen op browserniveau van Chrome — ze werken op <strong>ieder tabblad</strong>, zelfs wanneer je in het PiP-venster zit. Je kunt ze aanpassen in de Chrome-sneltoetsinstellingen voor uitbreidingen."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Binnenkort beschikbaar"
+   },
+   "pip_label_default": {
+      "message": "dit platform"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP voor Instagram Reels is tijdelijk niet beschikbaar. We werken eraan."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP is binnenkort beschikbaar."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Zet auto-scroll aan op $PLATFORM$ en activeer dan PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Zet auto-scroll aan voor dit platform en activeer dan PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Zet eerst Auto-scroll AAN"
+   },
+   "pip_ready_text": {
+      "message": "PiP is klaar op deze pagina, auto-refresh aangezet!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Volgende video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Afspelen / Pauze"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Vorige video"
+   },
+   "pip_shortcuts_header": {
+      "message": "Sneltoetsen voor PiP-modus"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Deze werken nog steeds, zelfs als de aandacht op het PiP-venster is gericht"
+   },
+   "pip_subtitle": {
+      "message": "Schakel auto-scroll in in Scherm-in-scherm modus en geniet!"
+   },
+   "pip_support_default": {
+      "message": "Open een video en zet PiP hier aan"
+   },
+   "pip_support_facebook": {
+      "message": "Open een Reels-video en zet PiP hier aan"
+   },
+   "pip_support_instagram": {
+      "message": "Open een Reels-video en zet PiP hier aan"
+   },
+   "pip_support_youtube": {
+      "message": "Open een Shorts-video en zet PiP hier aan"
+   },
+   "pip_title": {
+      "message": "PiP Modus"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Beheer auto-scroll instellingen voor verschillende platformen"
+   },
+   "platforms_title": {
+      "message": "Platformen"
+   },
+   "refresh_default": {
+      "message": "Pagina tabblad vernieuwing bezig!"
+   },
+   "refresh_instagram": {
+      "message": "Binnen in de Instagram in verversingstatuur gegaan"
+   },
+   "refresh_tiktok": {
+      "message": "Via TikTok in ververversingstatuur gegaan"
+   },
+   "refresh_youtube": {
+      "message": "Via de YouTube Shorts in verversingstatuur gegaan"
+   },
+   "reset_body": {
+      "message": "Tot gevolgen daarvan de tabtelling zult de dagelijkse telling over alle platform weggewerkt."
+   },
+   "reset_title": {
+      "message": "De Statistieken gegevens terugnemen?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Instelwerk!"
+   },
+   "shortcut_next_video": {
+      "message": "Volgende video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Weer naar de volgende Reel of Short in de feed"
+   },
+   "shortcut_play_pause": {
+      "message": "Afspelen / Pauze"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Het afspelen van de huidige Reel of Short aanzetten"
+   },
+   "shortcut_press_key": {
+      "message": "Kies de sleuteltoetsen."
+   },
+   "shortcut_prev_video": {
+      "message": "Vorige video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Ga naar de vorige Reel of Short in de feed"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Beheer video's dwars over de platforms heen via je toetsenbord"
+   },
+   "shortcuts_enable_title": {
+      "message": "Sneltoetsen aanzetten"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Sneltoetsen werken op alle ondersteunde platforms — YouTube Shorts, TikTok, Instagram Reels en Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Paginasneltoetsen</strong> (hierboven) werken wanneer het tabblad actief is."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP-sneltoetsen</strong> werken zelfs als het PiP-venster is gefocust of als je op een ander tabblad bent."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Klik hierboven in een willekeurig toetsvak om <strong>een nieuwe sneltoets in te stellen</strong> en druk vervolgens op de gewenste toetscombinatie."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Sneltoetsen worden uitgezet tijdens het typen in zoekbalken, comments of andere invoervelden."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Hoe werken sneltoetsen?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Deze werken wanneer het platformtabblad actief is, wat betekent dat je auto-scroll voor dat platform eerst aan moet zetten."
+   },
+   "shortcuts_page_header": {
+      "message": "Paginasneltoetsen"
+   },
+   "shortcuts_reset_all": {
+      "message": "Alles resetten naar de standaardwaarde"
+   },
+   "shortcuts_subtitle": {
+      "message": "Beheer het afspelen van video's met toetsenbord sneltoetsen"
+   },
+   "shortcuts_title": {
+      "message": "Sneltoetsen"
+   },
+   "speed_control_subtitle": {
+      "message": "Pas de standaardsnelheid voor automatisch scrollende video's aan"
+   },
+   "speed_control_title": {
+      "message": "Videosnelheid-regeling"
+   },
+   "speed_label": {
+      "message": "Snelheid"
+   },
+   "speed_normal": {
+      "message": "1× (Normaal)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Voeg vermeldingen toe om te draaien!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Wis"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram-haspel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook-rollen"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube-shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Lees de korte handleiding"
+   },
+   "spinwheel_default_6": {
+      "message": "Breek"
+   },
+   "spinwheel_duration": {
+      "message": "Duur"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Episch"
+   },
+   "spinwheel_duration_long": {
+      "message": "Lang"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normaal"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Snel"
+   },
+   "spinwheel_entries_title": {
+      "message": "Inzendingen"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Nieuw item toevoegen…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Voeg items toe aan of verwijder ze uit de lijst: het wiel wordt in realtime bijgewerkt."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Druk op <strong>SPIN</strong> en wacht tot het wiel stopt bij een willekeurige inzending."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. De winnaar wordt weergegeven met een feestanimatie!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Pas de draaiduur aan en schakel geluidseffecten in met de bedieningselementen onder het wiel."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Uw inzendingen, instellingen en winnaargeschiedenis worden automatisch opgeslagen."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Hoe werkt Draai het Wiel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Nog geen spins"
+   },
+   "spinwheel_history_title": {
+      "message": "Winnaargeschiedenis"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Verwijder item"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Terugzetten naar standaardwaarden"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Geluidseffecten"
+   },
+   "spinwheel_spin_btn": {
+      "message": "DRAAI"
+   },
+   "spinwheel_subtitle": {
+      "message": "Kunt u niet beslissen wat u wilt bekijken? Laat het wiel voor u beslissen!"
+   },
+   "spinwheel_title": {
+      "message": "Draai aan het wiel"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Geweldig!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Winnaar!"
+   },
+   "stats_export_btn": {
+      "message": "Exporteren naar CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Gegevens importeren"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Statistieken resetten"
+   },
+   "stats_subtitle": {
+      "message": "Scrolltellingen en gegevensbeheer"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistieken"
+   },
+   "stats_total_scrolls": {
+      "message": "Totaal aantal scrolls"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Auto-scroll staat UIT"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Auto-scroll staat AAN"
+   },
+   "status_not_supported": {
+      "message": "Niet ondersteund op deze pagina"
+   },
+   "status_pip_disabled": {
+      "message": "PiP staat UIT"
+   },
+   "status_pip_enabled": {
+      "message": "PiP staat AAN"
+   },
+   "status_supported_autoscroll": {
+      "message": "Ondersteund hier • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Ondersteund hier • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

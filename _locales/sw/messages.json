@@ -1,0 +1,428 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Skrini yako italia kisha itasimama ghafla kukuonya upumzike."
+   },
+   "break_enable_title": {
+      "message": "Washa Kikumbusho"
+   },
+   "break_interval_label": {
+      "message": "Muda wa Kikumbusho (Dakika)"
+   },
+   "break_subtitle": {
+      "message": "Punguza kutazama bila kikomo. Unahitaji kupumzika."
+   },
+   "break_title": {
+      "message": "Kikumbusho cha Mapumziko"
+   },
+   "btn_cancel": {
+      "message": "Usiogope - Ghairi"
+   },
+   "btn_confirm": {
+      "message": "Bofya Haribu Kweli !"
+   },
+   "ext_description": {
+      "message": "Kusogeza kiotomatiki kwa YouTube Shorts, TikTok, Instagram na Facebook Reels. Tazama kwa ufupi (PiP), dhibiti kasi na pumzika."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Hatukatai Kuzima Kuonekana kwa Matangazo(Adblock):</strong> Watuletea kesi toka Youtube wenyewe au Kampuni ya Tiktok !! Bunge Letu la kizuizi laweza kutolewa Duka la Google. <br /> <strong>Mbinu Nyingine Safi tu:</strong> Chukua Kibodi Sakinisha Add blocker Kwenye chome kisha iruhusu ifanye Kazi ! Adblock imebamba Pamoja na ScrollYetu vizuri!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Hatua Ya Msingi— Inafanyaje kazi Hakika?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Uhakikisho Wetu Kutoka Data Binafsi (Sheria za Private):</strong> Meseji zako au Data Kamwe Hayakusanywi Mbali Yako!! Hakuna Mteja wetu, Vuguvugu litakaa tu Kwenye Laptop Zako Kijifiche!"
+   },
+   "guide_step_1": {
+      "message": "1. Jisimamie kwanza, Gusa jukwaa zuri lako. Imba TikTok, Ig, au Reels Youtube. Baada ya video Bonyeza Kitufe pale ukiketi!"
+   },
+   "guide_step_2": {
+      "message": "2. Kumbukumbu Haraka. Baada tu ya kubonyeza mfumo mwezeshaji; (Piga F5 Ku-refresh skrini kuanzisha mzuka).!"
+   },
+   "guide_subtitle": {
+      "message": "Tambua na Ueleweshe Mfumo Wetu Haraka tu!"
+   },
+   "guide_title": {
+      "message": "Mwongozo Rahisi wa Sekunde Chache"
+   },
+   "guide_trouble_1": {
+      "message": "1. Msaada ? Sioni Video Inajisogeza yenyewe? Chunguza mienendo kwenye URL wazi? Je upo Youtube Shorts Au Reels? Zungusha kwa F5 kurasa hiyo upya."
+   },
+   "guide_trouble_2": {
+      "message": "2. Vitu vimeteleza ukingoni ? Unaporejea Youtube Reels— Utauona Mfinyo unakatiza Like Gufi? (Refresh F5 tu) Ndoo msaada mkubwa wa mtandao halisi. Sio kosa la Extension Ni System yenyewe ya Utazamo inacheza na Hitilafu."
+   },
+   "guide_trouble_3": {
+      "message": "3. Nataabika Kuitazama TikTok (PIP). Shikilia Kichupo na Washa. Achana nayo rudisha ufumbuzi upya ndani!"
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Kuleta Suluhisho ya Kitu Kinacholeta Matatizo Kwenye Kifaa</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Kikumbusho cha Mapumziko"
+   },
+   "nav_floating_vid": {
+      "message": "Video Inayoelea"
+   },
+   "nav_platforms": {
+      "message": "Mitandao"
+   },
+   "nav_quick_guide": {
+      "message": "Mwongozo wa Haraka"
+   },
+   "nav_shortcut_key": {
+      "message": "Njia za Mkato"
+   },
+   "nav_statistics": {
+      "message": "Takwimu Zangu"
+   },
+   "pip_customize_chrome": {
+      "message": "Badilisha kupitia Chrome Moja Kwa Moja"
+   },
+   "pip_guide_1": {
+      "message": "1. Uhakikishe kuwa <strong>mtandao wako ni wa kasi</strong> kuweza kusogeza picha vizuri."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Kuwasha YouTube Shorts/Facebook Reels PiP:</strong> <br /> Hakikisha \"kusogeza kiotomatiki\" kumewashwa kwanza. Bonyeza kitufe cha PiP hapa ndipo usubiri programu ijipakie yenyewe haraka. Video itaruka na kuja juu ya skrini yako kulia! Ikona imehifadhiwa ndani ya video—bonyeza na utawale eneo la skrini bila taabu!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Dirisha la TikTok Kuwasha:</strong> <br /> Unapowasha kusogeza, toka kisha rudi kidogo. Pakia upya itaweka vitu vizuri baada ya kufanya."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Tahadhari Mfumo wa Instagram.</strong> Bado inafanyiwa kazi ya Picha ndani ya Picha."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Ukipata vitufe vya YouTube vinakaa vibaya wakati unaporudi kutoka PiP kwenda ukurasa mzima, gusa ufunguo F5 kwenye kompyuta yako tu (refresh)!</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Hatuzuii Matangazo Moja kwa Moja:</strong> Tunafanya kazi kuendana na masharti ya Chrome na kampuni. Ukiweka *Adblocker* yako nzuri zaidi tofauti, utapata utazamaji mtamu!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Je, Unatumiaje Dirisha la PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Hizi ndizo njia za mkato na mienendo rasmi kupitia *Global Chrome Shortcuts* — hufanya amri ya sauti au mkato <strong>bila kuwapo kule utakapochezea video.</strong> Kwa uhakiki wewe rekebisha Chrome Extension settings peke yake."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Iko njiani"
+   },
+   "pip_label_default": {
+      "message": "kwenye mtandao huu"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Picha ndani ya Picha haifanyi kazi vizuri hapa. Tunaitengeneza sasa!"
+   },
+   "pip_maintenance_title": {
+      "message": "Video ya PiP itawasili kwenye Instagram hivi karibuni."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Kwanza washa kusogeza kwenye $PLATFORM$, kisha uwashe PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Washa kusogeza kiotomatiki kwa mtandao huu, kisha uiwashe PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Kwanza, washa kitufe cha kusogeza"
+   },
+   "pip_ready_text": {
+      "message": "PiP iko tayari, upakiaji upya wa kiotomatiki umefanikiwa!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Nenda Chini katika Dirisha Ndogo (PiP)"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Simamisha/Washa Ndani ya Dirisha Dogo"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Juu kidogo kwenye Video Zilizotazamwa"
+   },
+   "pip_shortcuts_header": {
+      "message": "Njia za Mkato (Ndani ya PiP pekee)"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Hizi hufanya kazi kokote uendako - japo utekeleze kazi nje ya video."
+   },
+   "pip_subtitle": {
+      "message": "Washa kusogeza kiotomatiki katika video inayoelea!"
+   },
+   "pip_support_default": {
+      "message": "Fungua video ili uwashe PiP"
+   },
+   "pip_support_facebook": {
+      "message": "Ifungue Reels kisha uwashe PiP"
+   },
+   "pip_support_instagram": {
+      "message": "Ifungue Reels kisha uwashe PiP"
+   },
+   "pip_support_youtube": {
+      "message": "Ifungue Shorts kisha uwashe PiP"
+   },
+   "pip_title": {
+      "message": "Hali ya Picha ndani ya Picha (PiP)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Dhibiti mipangilio ya kusogeza kiotomatiki"
+   },
+   "platforms_title": {
+      "message": "Mitandao ya Kijamii"
+   },
+   "refresh_default": {
+      "message": "Matumizi Yanathibitisha Miongozo Ya Awali."
+   },
+   "refresh_instagram": {
+      "message": "Washa Reels Kwenda Kushoto kwa IG."
+   },
+   "refresh_tiktok": {
+      "message": "Zungusha Upya na Utosheleze Matakwa Kwa TokTok"
+   },
+   "refresh_youtube": {
+      "message": "Kuanzisha Kupakiza YT Shorts Upya."
+   },
+   "reset_body": {
+      "message": "Utokomeza kura zako ulizocheki pamoja na Takwimu Zake Milele. Uhakika Hamtakuwa na Urejesho Wakupatikana!"
+   },
+   "reset_title": {
+      "message": "Zima Kabisa Data Zako za Kuangalia Leo?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Mchakato Wa Kiuhifadhi!"
+   },
+   "shortcut_next_video": {
+      "message": "Teleza Kwenda Video Mpya"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Buruta mara moja kuangalia clip inayofuata."
+   },
+   "shortcut_play_pause": {
+      "message": "Endesha / Simamisha Video"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Inazuia au inaruhusu video kucheza wakati unapotaka"
+   },
+   "shortcut_press_key": {
+      "message": "Tunangojea Uzamishe Kidole Kibodi Na Kuchagua…"
+   },
+   "shortcut_prev_video": {
+      "message": "Rudi Ndani Kwenye Video ya Zamani"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Sogea juu kuruka kuelekea video isiyocheza hapo juu"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Inafanya kazi popote utakapotazama clips"
+   },
+   "shortcuts_enable_title": {
+      "message": "Washa Vimkato vya Kibodi"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Zote hukubalika bila kujali ni TikTok,Insta au Youtube na Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Bofya zako <strong>zinafanya katika mtiririko halisi</strong> ukiwa ndani na mwelekeo umekaziwa kwenye tab husika kwa mfano video."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Picha (PiP) ndogo hukuruhusu kubofya bila kutazama moja kwa moja!</strong> Bofya, na itaachilia clip mpya ghafla!"
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Una uhuru kamili — Ingia kwa kifungo kubonyeza ili uchague <strong>ufunguo wako mzuri kwa utumiaji rahisi!</strong>"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Haina ghasia - kama ungependa kuandika barua au meseji za utaftaji njia hizi zinakuwa zinajifunga kwa wepesi"
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Unafanyaje Kazi Njia Za Mkato kwenye programu yetu?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Hii itafanya kazi ikiwa tu umeruhusu kuzingatia (focus) kwenye dirisha hili."
+   },
+   "shortcuts_page_header": {
+      "message": "Kibodi Kwenye Kichupo cha Ushirikiano"
+   },
+   "shortcuts_reset_all": {
+      "message": "Rejesha kwenye mipangilio iliyotokana awali"
+   },
+   "shortcuts_subtitle": {
+      "message": "Tumia Kibodi Mkononi kudhibiti na kuruka video"
+   },
+   "shortcuts_title": {
+      "message": "Mwongozo Njia za Mkato"
+   },
+   "speed_control_subtitle": {
+      "message": "Rekebisha kasi ya video jinsi unavyopenda wewe"
+   },
+   "speed_control_title": {
+      "message": "Udhibiti Kasi"
+   },
+   "speed_label": {
+      "message": "Kiwango cha Kasi"
+   },
+   "speed_normal": {
+      "message": "Cha Kawaida (1×)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Ongeza maingizo ili kusokota!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Wazi"
+   },
+   "spinwheel_duration": {
+      "message": "Muda"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epic"
+   },
+   "spinwheel_duration_long": {
+      "message": "Muda mrefu"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Kawaida"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Haraka"
+   },
+   "spinwheel_entries_title": {
+      "message": "Maingizo"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Ongeza ingizo jipya."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Ongeza au ondoa maingizo kutoka kwenye orodha - gurudumu linasasishwa kwa wakati halisi."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Gonga <strong>SPIN</strong> na usubiri gurudumu lisimame kwenye ingizo la nasibu."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Mshindi anaonyeshwa na uhuishaji wa sherehe!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Rekebisha muda wa mzunguko na ugeuze athari za sauti kwa kutumia vidhibiti vilivyo chini ya gurudumu."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Maingizo yako, mipangilio, na historia ya mshindi huhifadhiwa kiotomatiki."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Je, Spin the Wheel inafanya kazi vipi?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Bado hakuna mizunguko"
+   },
+   "spinwheel_history_title": {
+      "message": "Historia ya Mshindi"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Ondoa kiingilio"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Weka Upya kwa Chaguomsingi"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Athari za Sauti"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPIN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Huwezi kuamua utazame nini? Acha gurudumu likuamulie!"
+   },
+   "spinwheel_title": {
+      "message": "Zungusha Gurudumu"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Inashangaza!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Mshindi!"
+   },
+   "stats_export_btn": {
+      "message": "Hamisha katika CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Dhibiti hapa Fb"
+   },
+   "stats_import_btn": {
+      "message": "Ingiza faili lako ya CSV"
+   },
+   "stats_instagram_label": {
+      "message": "Matumizi ya IG"
+   },
+   "stats_reset_btn": {
+      "message": "Futa Taarifa Zote (Rekodi)"
+   },
+   "stats_subtitle": {
+      "message": "Angalia idadi na matumizi yako ya mtandao leo"
+   },
+   "stats_tiktok_label": {
+      "message": "Jumla ya TikTok"
+   },
+   "stats_title": {
+      "message": "Takwimu za Programu"
+   },
+   "stats_total_scrolls": {
+      "message": "Jumla ya Mikato"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube Video"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Kusogeza: IMEZIMWA"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Kusogeza: IMEWASHWA"
+   },
+   "status_not_supported": {
+      "message": "Ukurasa hautumiki"
+   },
+   "status_pip_disabled": {
+      "message": "PiP IMEZIMWA"
+   },
+   "status_pip_enabled": {
+      "message": "PiP IMEWASHWA"
+   },
+   "status_supported_autoscroll": {
+      "message": "Inatumika • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Inatumika • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

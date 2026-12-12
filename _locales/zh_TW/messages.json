@@ -1,0 +1,356 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "達到設定的時間間隔後，鎖定 Reels 螢幕強制休息。"
+   },
+   "break_enable_title": {
+      "message": "開啟休息提醒"
+   },
+   "break_interval_label": {
+      "message": "提醒間隔（分鐘）"
+   },
+   "break_subtitle": {
+      "message": "設定休息提醒並控制影片速度"
+   },
+   "break_title": {
+      "message": "休息設定"
+   },
+   "btn_cancel": {
+      "message": "取消"
+   },
+   "btn_confirm": {
+      "message": "確認"
+   },
+   "ext_description": {
+      "message": "在 YouTube Shorts、TikTok、Instagram 和 Facebook Reels 上自動捲動。支援子母畫面 (PiP) 觀看、影片速度控制與休息提醒計時器。"
+   },
+   "guide_ads_note": {
+      "message": "<strong>請注意：</strong> 基於不違背服務條款之立場，此套件不會移除原生的內建廣告，否則恐遭平台下架停用。 <br /> <strong>使用訣竅：</strong> 最聰明的做法就是為瀏覽器搭配正規的廣告攔截器 (AdBlocker)。雙重合作讓您擁有乾淨無干擾的全自動刷片體驗！"
+   },
+   "guide_how_works": {
+      "message": "<strong>這個擴充功能是如何運作的？</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>隱私說明：</strong> 擴充功能不會收集資料，所有日常設定僅透過您自己的 Chrome 帳戶安全地保存在本地端。"
+   },
+   "guide_step_1": {
+      "message": "1. 開啟一個影片平台 (例如 Shorts 或 TikTok) 然後啟用自動捲動。"
+   },
+   "guide_step_2": {
+      "message": "2. 當擴充開啟後，順手重新整理一下您所在的影片頁面以便讓腳本生效。"
+   },
+   "guide_step_3": {
+      "message": "3. 獲得更好的多任務體驗（選用）：在懸浮影片分類中點選開啟子母畫面，並在工作同時享受小窗影片播放與自動切換！"
+   },
+   "guide_subtitle": {
+      "message": "只需不到一分鐘即可完成設定"
+   },
+   "guide_title": {
+      "message": "快速上手指南"
+   },
+   "guide_trouble_1": {
+      "message": "1. 自動捲動沒有觸發嗎？先確保瀏覽器網址確實於 Shorts/Reels 中，並按下 F5 重新整理頁面。"
+   },
+   "guide_trouble_2": {
+      "message": "2. 關閉子母畫面回到網頁時（YouTube尤為明顯），發現點讚圖示變形破損？這屬影片網頁自帶的錯誤，請藉由重新整理將它復原。"
+   },
+   "guide_trouble_3": {
+      "message": "3. 在 TikTok 使用子母畫面：先觸發按鈕，關掉擴充介面，等待頁面重新整理，重新整理完再點回介面開啟。"
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>疑難排解</strong>"
+   },
+   "nav_break_timer": {
+      "message": "休息提醒"
+   },
+   "nav_floating_vid": {
+      "message": "懸浮影片"
+   },
+   "nav_platforms": {
+      "message": "支援平台"
+   },
+   "nav_quick_guide": {
+      "message": "快速指南"
+   },
+   "nav_shortcut_key": {
+      "message": "快捷鍵"
+   },
+   "nav_statistics": {
+      "message": "我的統計"
+   },
+   "pip_customize_chrome": {
+      "message": "在 Chrome 設定中自訂"
+   },
+   "pip_guide_1": {
+      "message": "1. 確保您的<strong>網路速度</strong>夠快，以便能流暢使用子母畫面功能。"
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>在 YouTube Shorts 或 Facebook Reels 啟用子母畫面：</strong><br /> 首先確保該平台的自動捲動功能已開啟。然後開啟此功能並等待頁面自動重新整理。重新整理後，您將在右上角看到子母畫面圖示；點擊它以打開視窗。您可以隨後拖曳或調整子母畫面視窗的大小。現在盡情享受子母畫面模式下的自動捲動吧！"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>在 TikTok 上啟用子母畫面：</strong><br /> 開啟功能，關閉彈出視窗介面，等待頁面重新整理，然後重新打開介面以完成設定。"
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>即將推出：Instagram 的子母畫面功能。</strong> 目前尚不支援 Instagram Reels。"
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>若您從子母畫面視窗返回後發現明顯的錯誤圖示，尤其是在 YouTube Shorts 上，請手動重新整理頁面。</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>任何平台都沒有針對 Reels 和 Shorts 的去廣告功能：</strong> 去除原生廣告會違反 YouTube、TikTok 和 Instagram 的政策，可能導致我們的工具下架。提示：為了獲得最佳體驗，建議搭配廣告攔截器 (AdBlocker) 與我們的擴充功能一起使用。這樣您就能享受不被打斷的順暢自動捲動了！"
+   },
+   "pip_guide_title": {
+      "message": "<strong>子母畫面如何運作？</strong>"
+   },
+   "pip_info_note": {
+      "message": "這些是來自 Chrome 瀏覽器層級的快捷鍵 — 它們可在<strong>任意分頁</strong>中運作，即使打開了子母畫面。您可以在 Chrome 擴充功能的快捷鍵設定裡進行自訂修改。"
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — 即將推出"
+   },
+   "pip_label_default": {
+      "message": "該平台"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reels 的子母畫面功能暫時無法使用。我們正在努力開發中。"
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels 的子母畫面功能即將推出。"
+   },
+   "pip_notice_desc_platform": {
+      "message": "請先開啟 $PLATFORM$ 自動捲動，再啟用子母畫面。",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "請先為該平台開啟自動捲動，然後再啟用子母畫面。"
+   },
+   "pip_notice_enable_first": {
+      "message": "請先開啟自動捲動"
+   },
+   "pip_ready_text": {
+      "message": "本頁面的子母畫面已準備就緒，自動重新整理已啟用！"
+   },
+   "pip_shortcut_next_video": {
+      "message": "下一個影片"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "播放 / 暫停"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "上一個影片"
+   },
+   "pip_shortcuts_header": {
+      "message": "子母畫面快捷鍵"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "即使在子母畫面視窗運作時也能生效"
+   },
+   "pip_subtitle": {
+      "message": "在子母畫面中開啟自動捲動，享受觀看樂趣！"
+   },
+   "pip_support_default": {
+      "message": "打開影片然後在此處開啟子母畫面"
+   },
+   "pip_support_facebook": {
+      "message": "打開一個 Reels 影片，然後在此處開啟子母畫面"
+   },
+   "pip_support_instagram": {
+      "message": "打開一個 Reels 影片，然後在此處開啟子母畫面"
+   },
+   "pip_support_youtube": {
+      "message": "打開一個 Shorts 影片，然後在此處開啟子母畫面"
+   },
+   "pip_title": {
+      "message": "子母畫面 (PiP)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "管理各平台的自動捲動設定"
+   },
+   "platforms_title": {
+      "message": "支援平台"
+   },
+   "refresh_default": {
+      "message": "啟動頁面重新整理程序"
+   },
+   "refresh_instagram": {
+      "message": "準備重新載入 Instagram Reels 以執行"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok 內容區觸發自動更新"
+   },
+   "refresh_youtube": {
+      "message": "正對 YouTube Shorts 完成畫面自動更新"
+   },
+   "reset_body": {
+      "message": "此操作將會不可逆地清除所有平台上累積的總數字與今日數字。"
+   },
+   "reset_title": {
+      "message": "確定要重設資料嗎？"
+   },
+   "shortcut_customize_btn": {
+      "message": "點此自訂"
+   },
+   "shortcut_next_video": {
+      "message": "下一個影片"
+   },
+   "shortcut_next_video_desc": {
+      "message": "跳至列表中的下一個影片"
+   },
+   "shortcut_play_pause": {
+      "message": "播放 / 暫停"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "切換目前 Reel 或 Short 影片的播放狀態"
+   },
+   "shortcut_press_key": {
+      "message": "此時按下相應鍵盤."
+   },
+   "shortcut_prev_video": {
+      "message": "上一個影片"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "返回列表上的上一個影片"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "在多個平台透過鍵盤控制影片"
+   },
+   "shortcuts_enable_title": {
+      "message": "開啟快捷鍵功能"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. 快捷鍵支援所有的生效平台 — YouTube Shorts、TikTok、Instagram Reels 和 Facebook Reels。"
+   },
+   "shortcuts_guide_2": {
+      "message": "2. 當影片分頁處於活動狀態時，<strong>頁面快捷鍵</strong>（位於上方）將會生效。"
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>子母畫面快捷鍵</strong>即使在子母畫面視窗獲取焦點，或您正在瀏覽其他分頁時也能發生作用。"
+   },
+   "shortcuts_guide_4": {
+      "message": "4. 點擊上方的任一按鍵框即可<strong>錄製新快捷鍵</strong>，然後按下您想要的鍵盤組合。"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. 在搜尋欄、留言區或其他輸入框中打字時，快捷鍵將暫時失效以避免衝突。"
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>快捷鍵是如何運作的？</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "當平台分頁處於活動狀態時，這些快捷鍵才會起作用（需先開啟該平台的自動捲動）。"
+   },
+   "shortcuts_page_header": {
+      "message": "頁面快捷鍵"
+   },
+   "shortcuts_reset_all": {
+      "message": "全部恢復預設值"
+   },
+   "shortcuts_subtitle": {
+      "message": "使用鍵盤快捷鍵控制影片播放"
+   },
+   "shortcuts_title": {
+      "message": "快捷鍵"
+   },
+   "speed_control_subtitle": {
+      "message": "調整自動捲動影片的預設播放速度"
+   },
+   "speed_control_title": {
+      "message": "影片速度控制"
+   },
+   "speed_label": {
+      "message": "速度"
+   },
+   "speed_normal": {
+      "message": "1× (正常)"
+   },
+   "stats_export_btn": {
+      "message": "匯出至 CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "匯入資料"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "重設統計數據"
+   },
+   "stats_subtitle": {
+      "message": "捲動計數與資料管理"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "統計數據"
+   },
+   "stats_total_scrolls": {
+      "message": "總捲動次數"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "自動捲動已關閉"
+   },
+   "status_autoscroll_enabled": {
+      "message": "自動捲動已開啟"
+   },
+   "status_not_supported": {
+      "message": "此頁面不支援"
+   },
+   "status_pip_disabled": {
+      "message": "子母畫面已關閉"
+   },
+   "status_pip_enabled": {
+      "message": "子母畫面已開啟"
+   },
+   "status_supported_autoscroll": {
+      "message": "此處支援 • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "此處支援 • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

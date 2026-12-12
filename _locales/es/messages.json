@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Bloquea la pantalla de Reels para un descanso después de un intervalo definido."
+   },
+   "break_enable_title": {
+      "message": "Activar Recordatorios de Descanso"
+   },
+   "break_interval_label": {
+      "message": "Intervalo de Recordatorio (minutos)"
+   },
+   "break_subtitle": {
+      "message": "Configura recordatorios de descanso y control de velocidad del vídeo"
+   },
+   "break_title": {
+      "message": "Ajustes de Descanso"
+   },
+   "btn_cancel": {
+      "message": "Cancelar"
+   },
+   "btn_confirm": {
+      "message": "Confirmar"
+   },
+   "ext_description": {
+      "message": "Auto scroll en YouTube Shorts, TikTok, Instagram y Facebook Reels. Ver en PiP, velocidad de vídeo y temporizador de descanso"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Nota:</strong> No hay función sin anuncios para Reels y Shorts en ninguna plataforma, ya que eliminar los anuncios nativos violaría las políticas de YouTube, TikTok e Instagram, lo que podría resultar en la eliminación de nuestra herramienta. <br /> <strong>Consejo:</strong> Para la mejor experiencia, usa un AdBlocker junto con nuestra extensión. ¡Así puedes disfrutar de auto-scroll fluido sin interrupciones!"
+   },
+   "guide_how_works": {
+      "message": "<strong>¿Cómo funciona esta extensión?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privacidad:</strong> Todos tus datos permanecen locales y solo se sincronizan con tu cuenta de Chrome. Sin servidores externos, sin recopilación de datos."
+   },
+   "guide_step_1": {
+      "message": "1. Abre una página/URL compatible y activa el auto-scroll para las plataformas."
+   },
+   "guide_step_2": {
+      "message": "2. Actualiza la página una vez después de activar para inicializar."
+   },
+   "guide_step_3": {
+      "message": "3. Mejora la Visualización de Vídeos (Opcional): Activa Imagen en imagen (PiP) en la pestaña Vídeo Flotante, y disfruta del auto-scroll dentro de la ventana PiP. Arrastra o cambia el tamaño de la ventana PiP a tu preferencia."
+   },
+   "guide_subtitle": {
+      "message": "Comienza en menos de un minuto"
+   },
+   "guide_title": {
+      "message": "Guía Rápida"
+   },
+   "guide_trouble_1": {
+      "message": "1. Si el auto-scroll falla, asegúrate de estar en la URL/página exacta de Shorts/Reels y actualiza."
+   },
+   "guide_trouble_2": {
+      "message": "2. Si notas iconos parpadeantes después de volver de la ventana PiP en YT Shorts, actualiza la página para solucionarlo. Esto es un control del lado de YouTube y está fuera del control de nuestro script."
+   },
+   "guide_trouble_3": {
+      "message": "3. Para activar el modo PiP en TikTok: activa la función, sal de la interfaz emergente, espera a que la página se actualice automáticamente y luego abre la interfaz de nuevo para finalizar la configuración."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Solución de Problemas</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Temporizador de Descanso"
+   },
+   "nav_floating_vid": {
+      "message": "Vídeo Flotante"
+   },
+   "nav_platforms": {
+      "message": "Plataformas"
+   },
+   "nav_quick_guide": {
+      "message": "Guía Rápida"
+   },
+   "nav_shortcut_key": {
+      "message": "Atajos de Teclado"
+   },
+   "nav_statistics": {
+      "message": "Mis Estadísticas"
+   },
+   "pip_customize_chrome": {
+      "message": "Personalizar en Ajustes de Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Asegúrate de que tu <strong>velocidad de Internet</strong> sea lo suficientemente buena para usar la función de Imagen en imagen sin retrasos."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Para activar el modo PiP en YouTube Shorts o Facebook Reels:</strong> <br /> Primero, asegúrate de que el auto-scroll esté activado en la plataforma. Luego, activa la función y espera a que la página se actualice automáticamente. Después de la actualización, verás un icono PiP en la esquina superior derecha; simplemente haz clic para abrir la ventana. Luego puedes arrastrar o cambiar el tamaño de la ventana PiP a tu gusto. ¡Ahora disfruta del auto-scroll en modo PiP!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Para activar el modo PiP en TikTok:</strong> <br /> Activa la función, sal de la interfaz emergente, actualiza la página y luego abre la interfaz de nuevo para finalizar la configuración."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Próximamente, función de Imagen en imagen en Instagram.</strong> No disponible actualmente en Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Si notas iconos parpadeantes después de volver de la ventana PiP, especialmente en YT Shorts, por favor actualiza la página de YouTube Shorts.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>No hay función sin anuncios para Reels y Shorts en ninguna plataforma:</strong> Eliminar los anuncios nativos violaría las políticas de YouTube, TikTok e Instagram, lo que podría resultar en la eliminación de nuestra herramienta. Consejo: Para la mejor experiencia, usa un AdBlocker junto con nuestra extensión. ¡Así puedes disfrutar de auto-scroll sin interrupciones!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>¿Cómo funciona PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Estos son atajos a nivel de navegador a través de Chrome — funcionan desde <strong>cualquier pestaña</strong>, incluso cuando la ventana PiP está en primer plano. Puedes personalizarlos en los ajustes de atajos de extensiones de Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Próximamente"
+   },
+   "pip_label_default": {
+      "message": "esta plataforma"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "El PiP para Instagram Reels no está disponible temporalmente. Estamos trabajando en ello."
+   },
+   "pip_maintenance_title": {
+      "message": "El PiP de Instagram Reels llegará pronto."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Activa el auto-scroll de $PLATFORM$ y luego activa PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Activa el auto-scroll para esta plataforma y luego activa PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Primero activa el auto-scroll"
+   },
+   "pip_ready_text": {
+      "message": "PiP listo en esta página, ¡actualización automática activada!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Siguiente Vídeo"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Reproducir / Pausar"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Vídeo Anterior"
+   },
+   "pip_shortcuts_header": {
+      "message": "Atajos del Modo PiP"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Funcionan incluso cuando la ventana PiP está en primer plano"
+   },
+   "pip_subtitle": {
+      "message": "Activa el auto-scroll en el modo Imagen en imagen, ¡Disfrútalo!"
+   },
+   "pip_support_default": {
+      "message": "Abre un vídeo y luego activa PiP aquí"
+   },
+   "pip_support_facebook": {
+      "message": "Abre un vídeo de Reels y luego activa PiP aquí"
+   },
+   "pip_support_instagram": {
+      "message": "Abre un vídeo de Reels y luego activa PiP aquí"
+   },
+   "pip_support_youtube": {
+      "message": "Abre un vídeo de Shorts y luego activa PiP aquí"
+   },
+   "pip_title": {
+      "message": "Modo PiP"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Administra los ajustes de auto-scroll para diferentes plataformas"
+   },
+   "platforms_title": {
+      "message": "Plataformas"
+   },
+   "refresh_default": {
+      "message": "Actualización automática de la página"
+   },
+   "refresh_instagram": {
+      "message": "Actualización automática de la página de Instagram Reels"
+   },
+   "refresh_tiktok": {
+      "message": "Actualización automática de la página de TikTok"
+   },
+   "refresh_youtube": {
+      "message": "Actualización automática de la página de YouTube Shorts"
+   },
+   "reset_body": {
+      "message": "Esto eliminará los conteos totales y diarios de todas las plataformas."
+   },
+   "reset_title": {
+      "message": "¿Restablecer Estadísticas?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Personalizar"
+   },
+   "shortcut_next_video": {
+      "message": "Siguiente Vídeo"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Saltar al siguiente reel o short en el feed"
+   },
+   "shortcut_play_pause": {
+      "message": "Reproducir / Pausar"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Alternar la reproducción del reel o short actual"
+   },
+   "shortcut_press_key": {
+      "message": "Pulsa una tecla…"
+   },
+   "shortcut_prev_video": {
+      "message": "Vídeo Anterior"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Navegar al reel o short anterior en el feed"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Controla vídeos con tu teclado en todas las plataformas"
+   },
+   "shortcuts_enable_title": {
+      "message": "Activar Atajos de Teclado"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Los atajos funcionan en todas las plataformas compatibles — YouTube Shorts, TikTok, Instagram Reels y Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Los <strong>atajos de página</strong> (arriba) funcionan cuando la pestaña está en primer plano."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. Los <strong>atajos PiP</strong> funcionan incluso cuando la ventana PiP está en primer plano o estás en otra pestaña."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Haz clic en cualquier casilla de tecla arriba para <strong>grabar un nuevo atajo</strong>, y luego presiona la combinación de teclas deseada."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Los atajos se desactivan al escribir en barras de búsqueda, comentarios o campos de entrada."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>¿Cómo funcionan los Atajos?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Funcionan cuando la pestaña de la plataforma está en primer plano, es decir, primero debes activar el auto-scroll para la plataforma."
+   },
+   "shortcuts_page_header": {
+      "message": "Atajos de Página"
+   },
+   "shortcuts_reset_all": {
+      "message": "Restablecer Todo a los Valores Predeterminados"
+   },
+   "shortcuts_subtitle": {
+      "message": "Controla la reproducción de vídeo con atajos de teclado"
+   },
+   "shortcuts_title": {
+      "message": "Atajos de Teclado"
+   },
+   "speed_control_subtitle": {
+      "message": "Ajusta la velocidad predeterminada para los vídeos con auto-scroll"
+   },
+   "speed_control_title": {
+      "message": "Control de Velocidad del Vídeo"
+   },
+   "speed_label": {
+      "message": "Velocidad"
+   },
+   "speed_normal": {
+      "message": "1× (Normal)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "¡Agrega entradas para girar!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Borrar"
+   },
+   "spinwheel_default_1": {
+      "message": "Tik Tok"
+   },
+   "spinwheel_default_2": {
+      "message": "Carrete de Instagram"
+   },
+   "spinwheel_default_3": {
+      "message": "Carretes de Facebook"
+   },
+   "spinwheel_default_4": {
+      "message": "Cortometrajes de YouTube"
+   },
+   "spinwheel_default_5": {
+      "message": "Leer Guía Rápida"
+   },
+   "spinwheel_default_6": {
+      "message": "Descanso"
+   },
+   "spinwheel_duration": {
+      "message": "Duración"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Épico"
+   },
+   "spinwheel_duration_long": {
+      "message": "Largo"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normal"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Rápido"
+   },
+   "spinwheel_entries_title": {
+      "message": "Entradas"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Agregar nueva entrada…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Agregue o elimine entradas de la lista: la rueda se actualiza en tiempo real."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Pulsa <strong>GIRAR</strong> y espera a que la rueda se detenga en una entrada aleatoria."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. ¡El ganador aparece con una animación de celebración!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Ajuste la duración del giro y alterne los efectos de sonido usando los controles debajo de la rueda."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Tus entradas, configuraciones e historial de ganadores se guardan automáticamente."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>¿Cómo funciona Gira la Rueda?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Aún no hay giros"
+   },
+   "spinwheel_history_title": {
+      "message": "Historial de ganadores"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Eliminar entrada"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Restablecer los valores predeterminados"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Efectos de sonido"
+   },
+   "spinwheel_spin_btn": {
+      "message": "GIRAR"
+   },
+   "spinwheel_subtitle": {
+      "message": "¿No puedes decidir qué mirar? ¡Deja que la rueda decida por ti!"
+   },
+   "spinwheel_title": {
+      "message": "Gira la rueda"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "¡Impresionante!"
+   },
+   "spinwheel_winner_label": {
+      "message": "¡Ganador!"
+   },
+   "stats_export_btn": {
+      "message": "Exportar CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Importar Datos"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Restablecer Estadísticas"
+   },
+   "stats_subtitle": {
+      "message": "Conteos de scroll y gestión de datos"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Estadísticas"
+   },
+   "stats_total_scrolls": {
+      "message": "Scrolls Totales"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Auto-scroll desactivado"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Auto-scroll activado"
+   },
+   "status_not_supported": {
+      "message": "No compatible en esta página"
+   },
+   "status_pip_disabled": {
+      "message": "PiP desactivado"
+   },
+   "status_pip_enabled": {
+      "message": "PiP activado"
+   },
+   "status_supported_autoscroll": {
+      "message": "Compatible aquí • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Compatible aquí • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

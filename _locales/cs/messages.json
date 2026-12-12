@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Zablokuje obrazovku Reels pro pauzu po nastaveném intervalu."
+   },
+   "break_enable_title": {
+      "message": "Zapnout Připomínky Pauzy"
+   },
+   "break_interval_label": {
+      "message": "Interval Připomínky (minuty)"
+   },
+   "break_subtitle": {
+      "message": "Nastavte připomínky pauzy a ovládání rychlosti videa"
+   },
+   "break_title": {
+      "message": "Nastavení Pauzy"
+   },
+   "btn_cancel": {
+      "message": "Zrušit"
+   },
+   "btn_confirm": {
+      "message": "Potvrdit"
+   },
+   "ext_description": {
+      "message": "Automatické posouvání YouTube Shorts, TikTok, Instagram a Facebook Reels. Sledujte v režimu PiP, rychlost videa a časovač"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Poznámka:</strong> Žádná funkce bez reklam pro Reels a Shorts na žádné platformě, protože odstranění nativních reklam by porušilo zásady YouTube, TikTok a Instagramu, což by mohlo vést k odebrání našeho nástroje. <br /> <strong>Tip:</strong> Pro nejlepší zážitek používejte blokátor reklam společně s naším rozšířením. Tak si můžete užít plynulé automatické posouvání bez přerušení!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Jak toto rozšíření funguje?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Soukromí:</strong> Všechna vaše data zůstávají lokální a synchronizují se pouze s vaším účtem Chrome. Žádné externí servery, žádný sběr dat."
+   },
+   "guide_step_1": {
+      "message": "1. Otevřete podporovanou stránku/URL a zapněte automatické posouvání pro platformy."
+   },
+   "guide_step_2": {
+      "message": "2. Po zapnutí jednou obnovte stránku pro inicializaci."
+   },
+   "guide_step_3": {
+      "message": "3. Vylepšete Sledování Videí (Volitelné): Zapněte Obraz v obraze (PiP) na kartě Plovoucí Video a užijte si automatické posouvání uvnitř okna PiP. Přetáhněte nebo změňte velikost okna PiP podle vašich preferencí."
+   },
+   "guide_subtitle": {
+      "message": "Začněte za méně než minutu"
+   },
+   "guide_title": {
+      "message": "Rychlý Průvodce"
+   },
+   "guide_trouble_1": {
+      "message": "1. Pokud automatické posouvání nefunguje, ujistěte se, že jste na přesné URL/stránce Shorts/Reels a obnovte ji."
+   },
+   "guide_trouble_2": {
+      "message": "2. Pokud si všimnete blikajících ikon po návratu z okna PiP na YT Shorts, prosím obnovte stránku. Toto je ovládání na straně YouTube a je mimo kontrolu našeho skriptu."
+   },
+   "guide_trouble_3": {
+      "message": "3. Pro aktivaci režimu PiP na TikToku: zapněte funkci, opusťte vyskakovací rozhraní, počkejte na automatické obnovení stránky a poté znovu otevřete rozhraní pro dokončení nastavení."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Řešení Problémů</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Časovač Pauzy"
+   },
+   "nav_floating_vid": {
+      "message": "Plovoucí Video"
+   },
+   "nav_platforms": {
+      "message": "Platformy"
+   },
+   "nav_quick_guide": {
+      "message": "Rychlý Průvodce"
+   },
+   "nav_shortcut_key": {
+      "message": "Klávesové Zkratky"
+   },
+   "nav_statistics": {
+      "message": "Moje Statistiky"
+   },
+   "pip_customize_chrome": {
+      "message": "Přizpůsobit v Nastavení Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Ujistěte se, že vaše <strong>rychlost internetu</strong> je dostatečně dobrá pro plynulé používání funkce Obraz v obraze."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Pro aktivaci režimu PiP na YouTube Shorts nebo Facebook Reels:</strong> <br /> Nejprve se ujistěte, že je automatické posouvání na platformě zapnuté. Poté zapněte funkci a počkejte, až se stránka automaticky obnoví. Po obnovení uvidíte ikonu PiP v pravém horním rohu; jednoduše na ni klikněte pro otevření okna. Poté můžete okno PiP přetahovat nebo měnit jeho velikost dle potřeby. Nyní si užijte automatické posouvání v režimu PiP!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Pro aktivaci režimu PiP na TikToku:</strong> <br /> Zapněte funkci, opusťte vyskakovací rozhraní, obnovte stránku a poté znovu otevřete rozhraní pro dokončení nastavení."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Již brzy, funkce Obraz v obraze na Instagramu.</strong> V současné době není k dispozici pro Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Pokud si všimnete blikajících ikon po návratu z okna PiP, zejména na YT Shorts, prosím obnovte stránku YouTube Shorts.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Žádná funkce bez reklam pro Reels a Shorts na žádné platformě:</strong> Odstranění nativních reklam by porušilo zásady YouTube, TikTok a Instagramu, což by mohlo vést k odebrání našeho nástroje. Tip: Pro nejlepší zážitek používejte blokátor reklam společně s naším rozšířením. Tak si můžete užít plynulé automatické posouvání bez přerušení!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Jak funguje PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Toto jsou zkratky na úrovni prohlížeče prostřednictvím Chrome — fungují z <strong>jakékoli karty</strong>, i když je okno PiP v popředí. Můžete je přizpůsobit v nastavení klávesových zkratek rozšíření Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Již Brzy"
+   },
+   "pip_label_default": {
+      "message": "tuto platformu"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP pro Instagram Reels je dočasně nedostupné. Pracujeme na tom."
+   },
+   "pip_maintenance_title": {
+      "message": "PiP pro Instagram Reels bude brzy k dispozici."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Zapněte automatické posouvání $PLATFORM$ a poté aktivujte PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Zapněte automatické posouvání pro tuto platformu a poté aktivujte PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Nejprve zapněte automatické posouvání"
+   },
+   "pip_ready_text": {
+      "message": "PiP je připraveno na této stránce, automatické obnovení aktivováno!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Další Video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Přehrát / Pozastavit"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Předchozí Video"
+   },
+   "pip_shortcuts_header": {
+      "message": "Zkratky Režimu PiP"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Fungují i když je okno PiP v popředí"
+   },
+   "pip_subtitle": {
+      "message": "Aktivujte automatické posouvání v režimu Obraz v obraze, Užijte si to!"
+   },
+   "pip_support_default": {
+      "message": "Otevřete video a poté zde zapněte PiP"
+   },
+   "pip_support_facebook": {
+      "message": "Otevřete video Reels a poté zde zapněte PiP"
+   },
+   "pip_support_instagram": {
+      "message": "Otevřete video Reels a poté zde zapněte PiP"
+   },
+   "pip_support_youtube": {
+      "message": "Otevřete video Shorts a poté zde zapněte PiP"
+   },
+   "pip_title": {
+      "message": "Režim PiP"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Spravujte nastavení automatického posouvání pro různé platformy"
+   },
+   "platforms_title": {
+      "message": "Platformy"
+   },
+   "refresh_default": {
+      "message": "Automatické obnovení stránky"
+   },
+   "refresh_instagram": {
+      "message": "Automatické obnovení stránky Instagram Reels"
+   },
+   "refresh_tiktok": {
+      "message": "Automatické obnovení stránky TikTok"
+   },
+   "refresh_youtube": {
+      "message": "Automatické obnovení stránky YouTube Shorts"
+   },
+   "reset_body": {
+      "message": "Toto vymaže celkové a denní počty pro všechny platformy."
+   },
+   "reset_title": {
+      "message": "Resetovat Statistiky?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Přizpůsobit"
+   },
+   "shortcut_next_video": {
+      "message": "Další Video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Přeskočit na další reel nebo short ve feedu"
+   },
+   "shortcut_play_pause": {
+      "message": "Přehrát / Pozastavit"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Přepne přehrávání videa u aktuálního reelu nebo shortu"
+   },
+   "shortcut_press_key": {
+      "message": "Stiskněte klávesu…"
+   },
+   "shortcut_prev_video": {
+      "message": "Předchozí Video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Přejít na předchozí reel nebo short ve feedu"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Ovládejte videa klávesnicí na všech platformách"
+   },
+   "shortcuts_enable_title": {
+      "message": "Zapnout Klávesové Zkratky"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Zkratky fungují na všech podporovaných platformách — YouTube Shorts, TikTok, Instagram Reels a Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Zkratky stránky</strong> (výše) fungují, když je karta v popředí."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP zkratky</strong> fungují i když je okno PiP v popředí nebo jste na jiné kartě."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Klikněte na libovolné pole klávesy výše pro <strong>nahrání nové zkratky</strong>, poté stiskněte požadovanou kombinaci kláves."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Zkratky jsou deaktivovány, když píšete do vyhledávacích polí, komentářů nebo vstupních polí."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Jak fungují Klávesové Zkratky?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Fungují, když je karta platformy v popředí, což znamená, že musíte nejprve zapnout automatické posouvání pro danou platformu."
+   },
+   "shortcuts_page_header": {
+      "message": "Zkratky Stránky"
+   },
+   "shortcuts_reset_all": {
+      "message": "Resetovat Vše na Výchozí"
+   },
+   "shortcuts_subtitle": {
+      "message": "Ovládejte přehrávání videa pomocí klávesových zkratek"
+   },
+   "shortcuts_title": {
+      "message": "Klávesové Zkratky"
+   },
+   "speed_control_subtitle": {
+      "message": "Upravte výchozí rychlost videa pro automaticky posouvané videa"
+   },
+   "speed_control_title": {
+      "message": "Ovládání Rychlosti Videa"
+   },
+   "speed_label": {
+      "message": "Rychlost"
+   },
+   "speed_normal": {
+      "message": "1× (Normální)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Přidejte položky do roztočení!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Vymazat"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook kotouče"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Přečtěte si Rychlý průvodce"
+   },
+   "spinwheel_default_6": {
+      "message": "Přestávka"
+   },
+   "spinwheel_duration": {
+      "message": "Délka"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epic"
+   },
+   "spinwheel_duration_long": {
+      "message": "Dlouhé"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normální"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Rychle"
+   },
+   "spinwheel_entries_title": {
+      "message": "Příspěvky"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Přidat nový záznam…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Přidejte nebo odeberte položky ze seznamu — kolo se aktualizuje v reálném čase."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Stiskněte <strong>SPIN</strong> a počkejte, až se kolo zastaví na náhodném zadání."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Vítěz se zobrazí s animací oslav!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Pomocí ovládacích prvků pod kolečkem upravte dobu otáčení a přepínejte zvukové efekty."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Vaše záznamy, nastavení a historie vítězů se ukládají automaticky."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Jak funguje Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Zatím žádná otočení"
+   },
+   "spinwheel_history_title": {
+      "message": "Historie vítězů"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Odebrat záznam"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Obnovit výchozí"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Zvukové efekty"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPIN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Nemůžete se rozhodnout, co sledovat? Nechte kolo rozhodnout za vás!"
+   },
+   "spinwheel_title": {
+      "message": "Roztočte kolo"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Děsivý!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Vítěz!"
+   },
+   "stats_export_btn": {
+      "message": "Exportovat CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Importovat Data"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Resetovat Statistiky"
+   },
+   "stats_subtitle": {
+      "message": "Počty posunů a správa dat"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistiky"
+   },
+   "stats_total_scrolls": {
+      "message": "Celkem Posunů"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Automatické posouvání vypnuto"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Automatické posouvání zapnuto"
+   },
+   "status_not_supported": {
+      "message": "Na této stránce není podporováno"
+   },
+   "status_pip_disabled": {
+      "message": "PiP vypnuto"
+   },
+   "status_pip_enabled": {
+      "message": "PiP zapnuto"
+   },
+   "status_supported_autoscroll": {
+      "message": "Podporováno zde • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Podporováno zde • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

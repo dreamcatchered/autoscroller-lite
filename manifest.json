@@ -1,0 +1,56 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icons/icon128.png",
+         "16": "icons/icon16.png",
+         "32": "icons/icon32.png",
+         "48": "icons/icon48.png"
+      },
+      "default_popup": "popup.html",
+      "default_title": "Auto Scroll"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "commands": {
+      "shortcut-next-video": {
+         "description": "Next video (works in PiP)",
+         "suggested_key": {
+            "default": "Alt+Shift+Right"
+         }
+      },
+      "shortcut-play-pause": {
+         "description": "Play / Pause current video (works in PiP)",
+         "suggested_key": {
+            "default": "Alt+Shift+P"
+         }
+      },
+      "shortcut-prev-video": {
+         "description": "Previous video (works in PiP)",
+         "suggested_key": {
+            "default": "Alt+Shift+Left"
+         }
+      }
+   },
+   "content_scripts": [ {
+      "js": [ "content.js" ],
+      "matches": [ "https://www.instagram.com/*", "https://www.tiktok.com/*", "https://www.youtube.com/*", "https://youtube.com/*", "https://www.facebook.com/*", "https://facebook.com/*", "https://web.facebook.com/*" ],
+      "run_at": "document_end"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'self'; connect-src 'self';"
+   },
+   "default_locale": "en",
+   "description": "__MSG_ext_description__",
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+   },
+   "manifest_version": 3,
+   "name": "Auto Scroll & PiP (Lite)",
+   "permissions": [ "tabs", "storage" ],
+   "short_name": "Auto Scroll",
+   "version": "3.0.1"
+}

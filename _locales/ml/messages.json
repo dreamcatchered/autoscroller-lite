@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "നിശ്ചിത സമയത്തിന് ശേഷം ഇടവേളയ്ക്കായി Reels സ്‌ക്രീൻ ബ്ലോക്ക് ചെയ്യുക."
+   },
+   "break_enable_title": {
+      "message": "ബ്രേക്ക് റിമൈൻഡറുകൾ ഓണാക്കുക"
+   },
+   "break_interval_label": {
+      "message": "റിമൈൻഡർ ഇടവേള (മിനിറ്റുകൾ)"
+   },
+   "break_subtitle": {
+      "message": "ബ്രേക്ക് റിമൈൻഡറുകളും വീഡിയോ സ്പീഡ് നിയന്ത്രണവും സജ്ജമാക്കുക"
+   },
+   "break_title": {
+      "message": "ബ്രേക്ക് ക്രമീകരണങ്ങൾ"
+   },
+   "btn_cancel": {
+      "message": "ക്യാൻസൽ"
+   },
+   "btn_confirm": {
+      "message": "ഉറപ്പാക്കുക"
+   },
+   "ext_description": {
+      "message": "YouTube Shorts, TikTok, Instagram, Facebook Reels എന്നിവ ഓട്ടോ-സ്ക്രോൾ ചെയ്യുക. PiP-യിൽ കാണുക, വീഡിയോ സ്പീഡ് & ബ്രേക്ക് ടൈമർ"
+   },
+   "guide_ads_note": {
+      "message": "<strong>ശ്രദ്ധിക്കുക:</strong> ഒരു പ്ലാറ്റ്‌ഫോമിലും Reels, Shorts എന്നിവയ്ക്ക് പരസ്യരഹിത ഫീച്ചറില്ല. പരസ്യങ്ങൾ നീക്കം ചെയ്യുന്നത് YouTube, TikTok, Instagram എന്നിവയുടെ നയങ്ങൾക്ക് വിരുദ്ധമാണ്, ഇത് ഞങ്ങളുടെ ടൂൾ നീക്കം ചെയ്യപ്പെടുന്നതിന് കാരണമാകാം. <br /> <strong>ടിപ്പ്:</strong> മികച്ച അനുഭവത്തിനായി ഞങ്ങളുടെ എക്സ്റ്റെൻഷനൊപ്പം AdBlocker ഉപയോഗിക്കുക. അതുവഴി, തടസ്സങ്ങളില്ലാത്ത ഓട്ടോ-സ്ക്രോളിംഗ് ആസ്വദിക്കാനാകും!"
+   },
+   "guide_how_works": {
+      "message": "<strong>ഈ എക്സ്റ്റെൻഷൻ എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>സ്വകാര്യത:</strong> നിങ്ങളുടെ എല്ലാ ഡാറ്റയും ലോക്കലായി സൂക്ഷിക്കുകയും നിങ്ങളുടെ Chrome അക്കൗണ്ടുമായി മാത്രം സിങ്ക് ചെയ്യപ്പെടുകയും ചെയ്യുന്നു. ബാഹ്യ സെർവറുകളോ ഡാറ്റ ശേഖരണമോ ഇല്ല."
+   },
+   "guide_step_1": {
+      "message": "1. പിന്തുണയ്ക്കുന്ന ഒരു പേജ്/URL തുറന്ന് പ്ലാറ്റ്‌ഫോമുകൾക്കായി ഓട്ടോ-സ്ക്രോൾ ഓണാക്കുക."
+   },
+   "guide_step_2": {
+      "message": "2. ഓണാക്കിയ ശേഷം ഒന്നു റിഫ്രഷ് ചെയ്യുക."
+   },
+   "guide_step_3": {
+      "message": "3. മികച്ച വീഡിയോ അനുഭവം (ഓപ്ഷണൽ): ഫ്ലോട്ടിംഗ് വീഡിയോ ടാബിൽ പിക്ചർ-ഇൻ-പിക്ചർ (PiP) ഓണാക്കി, PiP വിൻഡോയ്ക്കുള്ളിൽ ഓട്ടോ-സ്ക്രോൾ ആസ്വദിക്കുക. നിങ്ങൾക്ക് ആവശ്യമുള്ള രീതിയിൽ PiP വിൻഡോ വലിച്ചിടാനോ (drag) വലുപ്പം മാറ്റാനോ കഴിയും."
+   },
+   "guide_subtitle": {
+      "message": "ഒരു മിനിറ്റിനുള്ളിൽ ആരംഭിക്കുക"
+   },
+   "guide_title": {
+      "message": "ക്വിക്ക് ഗൈഡ്"
+   },
+   "guide_trouble_1": {
+      "message": "1. ഓട്ടോ-സ്ക്രോൾ പ്രവർത്തിക്കുന്നില്ലെങ്കിൽ, നിങ്ങൾ ശരിയായ Shorts/Reels URL/പേജിലാണെന്ന് ഉറപ്പാക്കി റിഫ്രഷ് ചെയ്യുക."
+   },
+   "guide_trouble_2": {
+      "message": "2. YT Shorts-ൽ PiP വിൻഡോയിൽ നിന്ന് മടങ്ങിയ ശേഷം ഗ്ലിച്ച് ഐക്കണുകൾ കാണുകയാണെങ്കിൽ, പേജ് റിഫ്രഷ് ചെയ്യുക. ഇത് YouTube-ൻ്റെ നിയന്ത്രണത്തിലുള്ളതാണ്."
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTok-ൽ PiP മോഡ് ഓണാക്കാൻ: ഫീച്ചർ ഓണാക്കുക, ഇന്റർഫേസ് അടയ്ക്കുക, പേജ് സ്വയമേവ റിഫ്രഷ് ആകുന്നതുവരെ കാത്തിരിക്കുക, തുടർന്ന് സജ്ജീകരണം പൂർത്തിയാക്കാൻ ഇന്റർഫേസ് വീണ്ടും തുറക്കുക."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>ട്രബിൾഷൂട്ടിംഗ്</strong>"
+   },
+   "nav_break_timer": {
+      "message": "ബ്രേക്ക് ടൈമർ"
+   },
+   "nav_floating_vid": {
+      "message": "ഫ്ലോട്ടിംഗ് വീഡിയോ"
+   },
+   "nav_platforms": {
+      "message": "പ്ലാറ്റ്‌ഫോമുകൾ"
+   },
+   "nav_quick_guide": {
+      "message": "ക്വിക്ക് ഗൈഡ്"
+   },
+   "nav_shortcut_key": {
+      "message": "കുറുക്കുവഴികൾ"
+   },
+   "nav_statistics": {
+      "message": "എൻ്റെ സ്ഥിതിവിവരക്കണക്കുകൾ"
+   },
+   "pip_customize_chrome": {
+      "message": "Chrome ക്രമീകരണങ്ങളിൽ കസ്റ്റമൈസ് ചെയ്യുക"
+   },
+   "pip_guide_1": {
+      "message": "1. ലാഗ് ഇല്ലാതെ പിക്ചർ-ഇൻ-പിക്ചർ ഫീച്ചർ ഉപയോഗിക്കാൻ പര്യാപ്തമായ <strong>ഇന്റർനെറ്റ് സ്പീഡ്</strong> ഉറപ്പാക്കുക."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>YouTube Shorts-ലോ Facebook Reels-ലോ PiP മോഡ് ഓണാക്കാൻ:</strong> <br /> ആദ്യം പ്ലാറ്റ്‌ഫോമിൽ ഓട്ടോ-സ്ക്രോൾ ഓണാണെന്ന് ഉറപ്പാക്കുക. തുടർന്ന് ഫീച്ചർ ഓണാക്കി പേജ് സ്വയമേവ റിഫ്രഷ് ആകാൻ കാത്തിരിക്കുക. റിഫ്രഷിന് ശേഷം, മുകളിൽ വലത് കോണിൽ ഒരു PiP ഐക്കൺ കാണാം; വിൻഡോ തുറക്കാൻ അത് ക്ലിക്ക് ചെയ്യുക. ശേഷം നിങ്ങൾക്ക് ആവശ്യമുള്ള രീതിയിൽ PiP വിൻഡോ വലിച്ചിടാനോ (drag) വലുപ്പം മാറ്റാനോ കഴിയും. ഇപ്പോൾ PiP മോഡിൽ ഓട്ടോ-സ്ക്രോൾ ആസ്വദിക്കൂ!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>TikTok-ൽ PiP മോഡ് ഓണാക്കാൻ:</strong> <br /> ഫീച്ചർ ഓണാക്കുക, പോപ്പ്അപ്പ് അടയ്ക്കുക, പേജ് റിഫ്രഷ് ചെയ്യുക, സജ്ജീകരണം പൂർത്തിയാക്കാൻ ഇന്റർഫേസ് വീണ്ടും തുറക്കുക."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>ഉടൻ വരുന്നു: Instagram-ൽ പിക്ചർ-ഇൻ-പിക്ചർ ഫീച്ചർ.</strong> നിലവിൽ Instagram Reels-ന് ലഭ്യമല്ല."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>PiP വിൻഡോയിൽ നിന്ന് മടങ്ങിയ ശേഷം ഗ്ലിച്ച് ഉള്ള ഐക്കണുകൾ കാണുകയാണെങ്കിൽ, പ്രത്യേകിച്ച് YT Shorts-ൽ, YouTube Shorts പേജ് റിഫ്രഷ് ചെയ്യുക.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>ഒരു പ്ലാറ്റ്‌ഫോമിലും Reels, Shorts എന്നിവയ്ക്ക് പരസ്യരഹിത ഫീച്ചറില്ല:</strong> പരസ്യങ്ങൾ നീക്കം ചെയ്യുന്നത് YouTube, TikTok, Instagram എന്നിവയുടെ നയങ്ങൾക്ക് വിരുദ്ധമാണ്, ഇത് ഞങ്ങളുടെ ടൂൾ നീക്കം ചെയ്യപ്പെടുന്നതിന് കാരണമാകാം. ടിപ്പ്: മികച്ച അനുഭവത്തിനായി ഞങ്ങളുടെ എക്സ്റ്റെൻഷനൊപ്പം AdBlocker ഉപയോഗിക്കുക. അതുവഴി, തടസ്സങ്ങളില്ലാത്ത ഓട്ടോ-സ്ക്രോളിംഗ് ആസ്വദിക്കാനാകും!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>PiP എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്?</strong>"
+   },
+   "pip_info_note": {
+      "message": "ഇവ Chrome വഴിയുള്ള ബ്രൗസർ തലത്തിലുള്ള ഷോർട്ട്‌കട്ടുകളാണ് — PiP വിൻഡോ സജീവമായിരിക്കുമ്പോഴും <strong>ഏത് ടാബിൽ നിന്നും</strong> ഇവ പ്രവർത്തിക്കുന്നു. Chrome-ൻ്റെ വിപുലീകരണ ഷോർട്ട്‌കട്ട് ക്രമീകരണങ്ങളിൽ ഇവ കസ്റ്റമൈസ് ചെയ്യാവുന്നതാണ്."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — ഉടൻ വരുന്നു"
+   },
+   "pip_label_default": {
+      "message": "ഈ പ്ലാറ്റ്‌ഫോം"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reels-നുള്ള PiP താൽക്കാലികമായി ലഭ്യമല്ല. ഞങ്ങൾ അതിൽ പ്രവർത്തിച്ചുകൊണ്ടിരിക്കുന്നു."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP ഉടൻ വരുന്നു."
+   },
+   "pip_notice_desc_platform": {
+      "message": "$PLATFORM$ ഓട്ടോ-സ്ക്രോൾ ഓണാക്കുക, ശേഷം PiP പ്രവർത്തനക്ഷമമാക്കുക.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "ഈ പ്ലാറ്റ്‌ഫോമിനായി ഓട്ടോ-സ്ക്രോൾ ഓണാക്കുക, തുടർന്ന് PiP പ്രവർത്തനക്ഷമമാക്കുക."
+   },
+   "pip_notice_enable_first": {
+      "message": "ആദ്യം ഓട്ടോ-സ്ക്രോൾ ഓണാക്കുക"
+   },
+   "pip_ready_text": {
+      "message": "PiP ഈ പേജിൽ തയ്യാറാണ്, ഓട്ടോ-റിഫ്രഷ് പ്രവർത്തനക്ഷമമാക്കി!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "അടുത്ത വീഡിയോ"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "പ്ലേ / പോസ്"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "മുൻ വീഡിയോ"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP മോഡ് കുറുക്കുവഴികൾ"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "PiP വിൻഡോ സജീവമായിരിക്കുമ്പോഴും ഇവ പ്രവർത്തിക്കുന്നു"
+   },
+   "pip_subtitle": {
+      "message": "പിക്ചർ-ഇൻ-പിക്ചർ മോഡിൽ ഓട്ടോ-സ്ക്രോൾ ഓണാക്കി ആസ്വദിക്കൂ!"
+   },
+   "pip_support_default": {
+      "message": "വീഡിയോ തുറന്ന് ഇവിടെ PiP ഓണാക്കുക"
+   },
+   "pip_support_facebook": {
+      "message": "Reels വീഡിയോ തുറന്ന് ഇവിടെ PiP ഓണാക്കുക"
+   },
+   "pip_support_instagram": {
+      "message": "Reels വീഡിയോ തുറന്ന് ഇവിടെ PiP ഓണാക്കുക"
+   },
+   "pip_support_youtube": {
+      "message": "Shorts വീഡിയോ തുറന്ന് ഇവിടെ PiP ഓണാക്കുക"
+   },
+   "pip_title": {
+      "message": "PiP മോഡ്"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "വിവിധ പ്ലാറ്റ്‌ഫോമുകൾക്കായുള്ള ഓട്ടോ-സ്ക്രോൾ ക്രമീകരണങ്ങൾ നിയന്ത്രിക്കുക"
+   },
+   "platforms_title": {
+      "message": "പ്ലാറ്റ്‌ഫോമുകൾ"
+   },
+   "refresh_default": {
+      "message": "പേജ് ഓട്ടോ-റിഫ്രഷ് ആവുന്നു"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels പേജ് ഓട്ടോ-റിഫ്രഷ് ആവുന്നു"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok പേജ് ഓട്ടോ-റിഫ്രഷ് ആവുന്നു"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shorts പേജ് ഓട്ടോ-റിഫ്രഷ് ആവുന്നു"
+   },
+   "reset_body": {
+      "message": "ഇത് എല്ലാ പ്ലാറ്റ്‌ഫോമുകൾക്കുമുള്ള മൊത്തം സ്ക്രോൾ കൗണ്ട് പൂർണ്ണമായും ഇല്ലാതാക്കും."
+   },
+   "reset_title": {
+      "message": "സ്ഥിതിവിവരക്കണക്കുകൾ റീസെറ്റ് ചെയ്യണോ?"
+   },
+   "shortcut_customize_btn": {
+      "message": "കസ്റ്റമൈസ് ചെയ്യുക"
+   },
+   "shortcut_next_video": {
+      "message": "അടുത്ത വീഡിയോ"
+   },
+   "shortcut_next_video_desc": {
+      "message": "അടുത്ത റീൽ അല്ലെങ്കിൽ ഷോർട്ടിലേക്ക് മാറുക"
+   },
+   "shortcut_play_pause": {
+      "message": "പ്ലേ / പോസ്"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "നിലവിലെ റീൽ അല്ലെങ്കിൽ ഷോർട്ട് പ്ലേബാക്ക് ടോഗിൾ ചെയ്യുക"
+   },
+   "shortcut_press_key": {
+      "message": "ഒരു കീ അമർത്തുക…"
+   },
+   "shortcut_prev_video": {
+      "message": "മുൻ വീഡിയോ"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "മുമ്പത്തെ റീൽ അല്ലെങ്കിൽ ഷോർട്ടിലേക്ക് മാറുക"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "എല്ലാ പ്ലാറ്റ്‌ഫോമുകളിലും നിങ്ങളുടെ കീബോർഡ് ഉപയോഗിച്ച് വീഡിയോകൾ നിയന്ത്രിക്കുക"
+   },
+   "shortcuts_enable_title": {
+      "message": "കുറുക്കുവഴികൾ ഓണാക്കുക"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. പിന്തുണയ്ക്കുന്ന എല്ലാ പ്ലാറ്റ്‌ഫോമുകളിലും ഷോർട്ട്‌കട്ടുകൾ പ്രവർത്തിക്കുന്നു — YouTube Shorts, TikTok, Instagram Reels, Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. ടാബ് സജീവമായിരിക്കുമ്പോൾ <strong>പേജ് ഷോർട്ട്‌കട്ടുകൾ</strong> പ്രവർത്തിക്കുന്നു."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. PiP വിൻഡോ ഫോക്കസിലായിരിക്കുമ്പോഴോ നിങ്ങൾ മറ്റൊരു ടാബിലായിരിക്കുമ്പോഴോ <strong>PiP ഷോർട്ട്‌കട്ടുകൾ</strong> പ്രവർത്തിക്കുന്നു."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. പുതിയൊരു <strong>ഷോർട്ട്‌കട്ട് റെക്കോർഡ് ചെയ്യാൻ</strong> മുകളിലുള്ള ഏതെങ്കിലും കീ ബോക്സിൽ ക്ലിക്ക് ചെയ്യുക, തുടർന്ന് നിങ്ങളുടെ പുതിയ കീ കോമ്പിനേഷൻ അമർത്തുക."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. തിരയൽ ബാറുകളിലോ, കമന്റുകളിലോ മറ്റ് ഇൻപുട്ട് ഫീൽഡുകളിലോ ടൈപ്പ് ചെയ്യുമ്പോൾ കുറുക്കുവഴികൾ പ്രവർത്തനരഹിതമാകും."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>കുറുക്കുവഴികൾ എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "പ്ലാറ്റ്‌ഫോം ടാബ് സജീവമായിരിക്കുമ്പോൾ ഇവ പ്രവർത്തിക്കുന്നു, അതിനർത്ഥം നിങ്ങൾ ആദ്യം പ്ലാറ്റ്‌ഫോമിനായുള്ള ഓട്ടോ-സ്ക്രോൾ ഓണാക്കേണ്ടതുണ്ട് എന്നാണ്."
+   },
+   "shortcuts_page_header": {
+      "message": "പേജ് കുറുക്കുവഴികൾ"
+   },
+   "shortcuts_reset_all": {
+      "message": "എല്ലാം ഡിഫോൾട്ടായി റീസെറ്റ് ചെയ്യുക"
+   },
+   "shortcuts_subtitle": {
+      "message": "കീബോർഡ് ഷോർട്ട്‌കട്ടുകൾ വഴി വീഡിയോ പ്ലേബാക്ക് നിയന്ത്രിക്കുക"
+   },
+   "shortcuts_title": {
+      "message": "കുറുക്കുവഴികൾ"
+   },
+   "speed_control_subtitle": {
+      "message": "ഓട്ടോ-സ്ക്രോൾ വീഡിയോകളുടെ ഡിഫോൾട്ട് സ്പീഡ് ക്രമീകരിക്കുക"
+   },
+   "speed_control_title": {
+      "message": "വീഡിയോ സ്പീഡ് നിയന്ത്രണം"
+   },
+   "speed_label": {
+      "message": "സ്പീഡ്"
+   },
+   "speed_normal": {
+      "message": "1× (സാധാരണം)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "സ്പിൻ ചെയ്യാൻ എൻട്രികൾ ചേർക്കുക!"
+   },
+   "spinwheel_clear_history": {
+      "message": "ക്ലിയർ"
+   },
+   "spinwheel_default_1": {
+      "message": "ടിക് ടോക്ക്"
+   },
+   "spinwheel_default_2": {
+      "message": "ഇൻസ്റ്റാഗ്രാം റീൽ"
+   },
+   "spinwheel_default_3": {
+      "message": "ഫേസ്ബുക്ക് റീലുകൾ"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube ഷോർട്ട്സ്"
+   },
+   "spinwheel_default_5": {
+      "message": "ദ്രുത ഗൈഡ് വായിക്കുക"
+   },
+   "spinwheel_default_6": {
+      "message": "ബ്രേക്ക്"
+   },
+   "spinwheel_duration": {
+      "message": "ദൈർഘ്യം"
+   },
+   "spinwheel_duration_epic": {
+      "message": "ഇതിഹാസം"
+   },
+   "spinwheel_duration_long": {
+      "message": "നീണ്ട"
+   },
+   "spinwheel_duration_normal": {
+      "message": "സാധാരണ"
+   },
+   "spinwheel_duration_quick": {
+      "message": "വേഗം"
+   },
+   "spinwheel_entries_title": {
+      "message": "എൻട്രികൾ"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "പുതിയ എൻട്രി ചേർക്കുക."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. ലിസ്റ്റിൽ നിന്ന് എൻട്രികൾ ചേർക്കുക അല്ലെങ്കിൽ നീക്കം ചെയ്യുക - വീൽ തത്സമയം അപ്ഡേറ്റ് ചെയ്യുന്നു."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. <strong>SPIN</strong> അമർത്തി ക്രമരഹിതമായ എൻട്രിയിൽ ചക്രം നിർത്തുന്നത് വരെ കാത്തിരിക്കുക."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. വിജയിയെ ആഘോഷ ആനിമേഷനോടൊപ്പം പ്രദർശിപ്പിക്കുന്നു!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. ചക്രത്തിന് താഴെയുള്ള നിയന്ത്രണങ്ങൾ ഉപയോഗിച്ച് സ്പിൻ ദൈർഘ്യം ക്രമീകരിക്കുകയും ശബ്‌ദ ഇഫക്റ്റുകൾ ടോഗിൾ ചെയ്യുകയും ചെയ്യുക."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. നിങ്ങളുടെ എൻട്രികൾ, ക്രമീകരണങ്ങൾ, വിജയികളുടെ ചരിത്രം എന്നിവ സ്വയമേവ സംരക്ഷിക്കപ്പെടും."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>സ്പിൻ ദി വീൽ എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "ഇതുവരെ സ്പിന്നുകളൊന്നുമില്ല"
+   },
+   "spinwheel_history_title": {
+      "message": "വിജയി ചരിത്രം"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "എൻട്രി നീക്കം ചെയ്യുക"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "ഡിഫോൾട്ടിലേക്ക് പുനഃസജ്ജമാക്കുക"
+   },
+   "spinwheel_sound_effects": {
+      "message": "സൗണ്ട് ഇഫക്റ്റുകൾ"
+   },
+   "spinwheel_spin_btn": {
+      "message": "സ്പിൻ"
+   },
+   "spinwheel_subtitle": {
+      "message": "എന്താണ് കാണേണ്ടതെന്ന് തീരുമാനിക്കാൻ കഴിയുന്നില്ലേ? ചക്രം നിങ്ങൾക്കായി തീരുമാനിക്കട്ടെ!"
+   },
+   "spinwheel_title": {
+      "message": "ചക്രം കറക്കുക"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "ഗംഭീരം!"
+   },
+   "spinwheel_winner_label": {
+      "message": "വിജയി!"
+   },
+   "stats_export_btn": {
+      "message": "CSV എക്സ്പോർട്ട് ചെയ്യുക"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "ഡാറ്റ ഇംപോർട്ട് ചെയ്യുക"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "സ്ഥിതിവിവരക്കണക്കുകൾ റീസെറ്റ് ചെയ്യുക"
+   },
+   "stats_subtitle": {
+      "message": "സ്ക്രോൾ കൗണ്ടറുകളും ഡാറ്റാ മാനേജ്‌മെന്റും"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "സ്ഥിതിവിവരക്കണക്കുകൾ"
+   },
+   "stats_total_scrolls": {
+      "message": "ആകെ സ്ക്രോളുകൾ"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "ഓട്ടോ-സ്ക്രോൾ ഓഫാണ്"
+   },
+   "status_autoscroll_enabled": {
+      "message": "ഓട്ടോ-സ്ക്രോൾ ഓണാണ്"
+   },
+   "status_not_supported": {
+      "message": "ഈ പേജിൽ പിന്തുണയ്ക്കുന്നില്ല"
+   },
+   "status_pip_disabled": {
+      "message": "PiP ഓഫാണ്"
+   },
+   "status_pip_enabled": {
+      "message": "PiP ഓണാണ്"
+   },
+   "status_supported_autoscroll": {
+      "message": "ഇവിടെ പിന്തുണയ്ക്കുന്നു • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "ഇവിടെ പിന്തുണയ്ക്കുന്നു • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

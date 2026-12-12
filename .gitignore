@@ -1,0 +1,33 @@
+﻿# IDE и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Зависимости и сборка
+node_modules/
+dist/
+build/
+*.zip
+*.crx
+*.pem
+
+# Секреты и локальная конфигурация
+.env
+.env.*
+*.key
+service-account*.json
+
+# Логи
+*.log
+*.tmp
+*.bak
+npm-debug.log*
+yarn-error.log*
+
+# Внутренняя документация (не публикуется)
+docs/
+
+*.swp
+*~

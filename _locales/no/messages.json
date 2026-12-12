@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Blokker Reels-skjermen for å ta en pause etter et angitt tidsintervall."
+   },
+   "break_enable_title": {
+      "message": "Slå på pause-påminnelser"
+   },
+   "break_interval_label": {
+      "message": "Påminnelsesintervall (Minutter)"
+   },
+   "break_subtitle": {
+      "message": "Sett opp pause-påminnelser og videohastighet"
+   },
+   "break_title": {
+      "message": "Pauseinnstillinger"
+   },
+   "btn_cancel": {
+      "message": "Avbryt"
+   },
+   "btn_confirm": {
+      "message": "Bekreft"
+   },
+   "ext_description": {
+      "message": "Automatisk rulling på YouTube Shorts, TikTok, Instagram & Facebook Reels. Se i bilde-i-bilde (PiP), videohastighet og pausetimer."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Merk:</strong> Det finnes ingen reklamefri funksjon på Reels og Shorts for noen av plattformene, ettersom fjerning av native-annonser bryter med retningslinjene til YouTube, TikTok og Instagram, noe som kan fjerne verktøyet vårt. <br /> <strong>Tips:</strong> Bruk AdBlocker sammen med utvidelsen vår for den beste opplevelsen. Slik får du gleden av en sømløs rulleopplevelse!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Hvordan fungerer denne utvidelsen?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Personvern:</strong> Alle dataene dine forblir lokalt på enheten og lagres kun i din Chrome-profil. Ingen eksterne servere, ingen datainnsamling."
+   },
+   "guide_step_1": {
+      "message": "1. Åpne en støttet side/URL og slå på automatisk rulling for den plattformen."
+   },
+   "guide_step_2": {
+      "message": "2. Etter å ha slått den på, må du oppdatere siden en gang for å initiere funksjonen."
+   },
+   "guide_step_3": {
+      "message": "3. Forbedret videoseing (Valgfritt): Slå på Bilde-i-bilde (PiP) i Flytende Video-fanen, og nyt autoscroll i PiP-vinduet. Du kan dra eller endre størrelse på PiP-vinduet slik det passer deg."
+   },
+   "guide_subtitle": {
+      "message": "Kom i gang på under et minutt"
+   },
+   "guide_title": {
+      "message": "Hurtigveiledning"
+   },
+   "guide_trouble_1": {
+      "message": "1. Hvis automatisk rulling mislykkes, pass på at du er på riktig Shorts/Reels-URL/side og oppdater."
+   },
+   "guide_trouble_2": {
+      "message": "2. Hvis du ser blinkende ikoner på YT Shorts etter å ha returnert fra PiP-vinduet, oppdater siden for å fikse det. Dette er noe YouTube kontrollerer og er utenfor vårt skript."
+   },
+   "guide_trouble_3": {
+      "message": "3. For å aktivere PiP-modus på TikTok: Slå på funksjonen, lukk popup-grensesnittet, vent på en automatisk sideoppdatering, og åpne grensesnittet på nytt."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Feilsøking</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Pausetimer"
+   },
+   "nav_floating_vid": {
+      "message": "Flytende video"
+   },
+   "nav_platforms": {
+      "message": "Plattformer"
+   },
+   "nav_quick_guide": {
+      "message": "Hurtigveiledning"
+   },
+   "nav_shortcut_key": {
+      "message": "Hurtigtaster"
+   },
+   "nav_statistics": {
+      "message": "Min statistikk"
+   },
+   "pip_customize_chrome": {
+      "message": "Tilpass i Chrome-innstillinger"
+   },
+   "pip_guide_1": {
+      "message": "1. Sørg for at <strong>internett-hastigheten</strong> din er god nok til å bruke funksjonen Bilde-i-bilde uten etterslep (lag)."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Slik aktiverer du PiP-modus for YouTube Shorts eller Facebook Reels:</strong> <br /> Sørg først for at automatisk rulling er slått på i plattformen. Slå deretter på funksjonen og vent til siden oppdateres automatisk. Etter oppdateringen vil du se et PiP-ikon i øvre høyre hjørne; klikk på det for å åpne vinduet. Du kan deretter dra eller endre størrelsen på PiP-vinduet slik du ønsker. Nå kan du nyte automatisk rulling i PiP-modus!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Slik aktiverer du PiP-modus på TikTok:</strong> <br /> Slå på funksjonen, lukk popup-grensesnittet, oppdater siden, og åpne deretter grensesnittet på nytt for å fullføre oppsettet."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Kommer snart: Bilde-i-bilde-funksjon på Instagram.</strong> For øyeblikket ikke tilgjengelig på Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Hvis du ser at ikoner blinker/bugger etter å ha returnert fra PiP-vinduet, spesielt på YT Shorts, vennligst oppdater YouTube Shorts-siden.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Det er ingen reklamefri funksjon på Reels og Shorts for noen av plattformene:</strong> Å fjerne innebygde annonser vil bryte med retningslinjene til YouTube, TikTok og Instagram, noe som kan føre til at verktøyet vårt fjernes. Tips: Bruk AdBlocker sammen med utvidelsen vår for den beste opplevelsen. På den måten kan du nyte jevn automatisk rulling uten forstyrrelser!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Hvordan fungerer PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Dette er snarveier på nettlesernivå fra Chrome — de fungerer fra <strong>hvilken som helst fane</strong>, selv mens du er i PiP-vinduet. Du kan tilpasse dem i Chromes snarvei-innstillinger for utvidelser."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Kommer snart"
+   },
+   "pip_label_default": {
+      "message": "denne plattformen"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP for Instagram Reels er midlertidig utilgjengelig. Vi jobber med det."
+   },
+   "pip_maintenance_title": {
+      "message": "PiP for Instagram Reels kommer snart."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Slå på automatisk rulling for $PLATFORM$, og aktiver deretter PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Slå på automatisk rulling for denne plattformen, og aktiver deretter PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Slå PÅ automatisk rulling først"
+   },
+   "pip_ready_text": {
+      "message": "PiP er klar på denne siden, autooppdatering er aktivert!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Neste video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Spill av / Pause"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Forrige video"
+   },
+   "pip_shortcuts_header": {
+      "message": "Hurtigtaster form PiP-modus"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Disse fungerer fremdeles selv når PiP-vinduet er i fokus"
+   },
+   "pip_subtitle": {
+      "message": "Slå på automatisk rulling i Bilde-i-bilde-modus og nyt det!"
+   },
+   "pip_support_default": {
+      "message": "Åpne en video og slå deretter på PiP her"
+   },
+   "pip_support_facebook": {
+      "message": "Åpne en Reels-video og slå deretter på PiP her"
+   },
+   "pip_support_instagram": {
+      "message": "Åpne en Reels-video og slå deretter på PiP her"
+   },
+   "pip_support_youtube": {
+      "message": "Åpne en Shorts-video og slå deretter på PiP her"
+   },
+   "pip_title": {
+      "message": "PiP-modus"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Administrer innstillinger for automatisk rulling for de ulike plattformene"
+   },
+   "platforms_title": {
+      "message": "Plattformer"
+   },
+   "refresh_default": {
+      "message": "Auto-oppdaterer siden"
+   },
+   "refresh_instagram": {
+      "message": "Auto-oppdaterer Instagram Reels-siden"
+   },
+   "refresh_tiktok": {
+      "message": "Auto-oppdaterer TikTok-siden"
+   },
+   "refresh_youtube": {
+      "message": "Auto-oppdaterer YouTube Shorts-siden"
+   },
+   "reset_body": {
+      "message": "Dette vil ødelegge total- og daglige tellinger på alle plattformer fullstendig."
+   },
+   "reset_title": {
+      "message": "Tilbakestill statistikk?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Tilpass"
+   },
+   "shortcut_next_video": {
+      "message": "Neste video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Hopp til neste Reel eller Short i strømmen"
+   },
+   "shortcut_play_pause": {
+      "message": "Spill av / Pause"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Bytt mellom avspilling eller pause for gjeldende Reel eller Short"
+   },
+   "shortcut_press_key": {
+      "message": "Trykk en tast…"
+   },
+   "shortcut_prev_video": {
+      "message": "Forrige video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Gå til forrige Reel eller Short i strømmen"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Kontroller videoer via tastaturet på tvers av plattformer"
+   },
+   "shortcuts_enable_title": {
+      "message": "Slå på hurtigtaster"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Hurtigtastene fungerer på alle støttede plattformer — YouTube Shorts, TikTok, Instagram Reels og Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Hurtigtaster for siden</strong> (ovenfor) fungerer når fanen er aktiv."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP-hurtigtaster</strong> fungerer selv når PiP-vinduet er i fokus eller du befinner deg på en annen fane."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Klikk på hvilken som helst tasteboks ovenfor for å <strong>registrere en ny hurtigtast</strong>, og trykk deretter på ønsket tastekombinasjon."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Hurtigtaster deaktiveres mens du skriver i søkefelt, kommentarer eller andre inndatafelt."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Hvordan fungerer hurtigtastene?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Disse fungerer når plattformfanen er aktiv, noe som betyr at du må slå på automatisk rulling for den plattformen først."
+   },
+   "shortcuts_page_header": {
+      "message": "Hurtigtaster for siden"
+   },
+   "shortcuts_reset_all": {
+      "message": "Tilbakestill til standard"
+   },
+   "shortcuts_subtitle": {
+      "message": "Kontroller videoavspilling med tastatursnarveier"
+   },
+   "shortcuts_title": {
+      "message": "Hurtigtaster"
+   },
+   "speed_control_subtitle": {
+      "message": "Juster standardhastigheten for automatisk rullende videoer"
+   },
+   "speed_control_title": {
+      "message": "Videohastighet-kontroll"
+   },
+   "speed_label": {
+      "message": "Hastighet"
+   },
+   "speed_normal": {
+      "message": "1× (Normal)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Legg til oppføringer for å spinne!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Fjern"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook-hjul"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Les hurtigveiledning"
+   },
+   "spinwheel_default_6": {
+      "message": "Pause"
+   },
+   "spinwheel_duration": {
+      "message": "Varighet"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Episk"
+   },
+   "spinwheel_duration_long": {
+      "message": "Lang"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normal"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Rask"
+   },
+   "spinwheel_entries_title": {
+      "message": "Påmeldinger"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Legg til ny oppføring."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Legg til eller fjern oppføringer fra listen – hjulet oppdateres i sanntid."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Trykk <strong>SPINN</strong> og vent til hjulet stopper ved en tilfeldig oppføring."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Vinneren vises med en feiringsanimasjon!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Juster spinnvarigheten og veksle mellom lydeffekter ved å bruke kontrollene under hjulet."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Dine bidrag, innstillinger og vinnerhistorikk lagres automatisk."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Hvordan fungerer Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Ingen spinn ennå"
+   },
+   "spinwheel_history_title": {
+      "message": "Vinnerhistorie"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Fjern oppføring"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Tilbakestill til standarder"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Lydeffekter"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPINN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Kan du ikke bestemme deg for hva du skal se? La hjulet bestemme for deg!"
+   },
+   "spinwheel_title": {
+      "message": "Spin the Wheel"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Kjempebra!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Vinner!"
+   },
+   "stats_export_btn": {
+      "message": "Eksporter til CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Importer data"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Tilbakestill statistikk"
+   },
+   "stats_subtitle": {
+      "message": "Rulletellinger og dataadministrasjon"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistikk"
+   },
+   "stats_total_scrolls": {
+      "message": "Totalt antall rullinger"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Automatisk rulling er AV"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Automatisk rulling er PÅ"
+   },
+   "status_not_supported": {
+      "message": "Støttes ikke på denne siden"
+   },
+   "status_pip_disabled": {
+      "message": "PiP er AV"
+   },
+   "status_pip_enabled": {
+      "message": "PiP er PÅ"
+   },
+   "status_supported_autoscroll": {
+      "message": "Støttes her • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Støttes her • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

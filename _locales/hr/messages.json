@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Blokirajte Reels zaslon za pauzu nakon postavljenog intervala."
+   },
+   "break_enable_title": {
+      "message": "Uključi Podsjetnike za Pauzu"
+   },
+   "break_interval_label": {
+      "message": "Interval Podsjetnika (minute)"
+   },
+   "break_subtitle": {
+      "message": "Postavite podsjetnike za pauzu i kontrolu brzine videa"
+   },
+   "break_title": {
+      "message": "Postavke Pauze"
+   },
+   "btn_cancel": {
+      "message": "Odustani"
+   },
+   "btn_confirm": {
+      "message": "Potvrdi"
+   },
+   "ext_description": {
+      "message": "Automatsko pomicanje YouTube Shorts, TikTok, Instagram i Facebook Reels. Gledanje u PiP-u, brzina videa i timer za pauzu"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Napomena:</strong> Na nijednoj platformi nema značajke bez reklama za Reels i Shorts jer bi uklanjanje izvornih reklama kršilo pravila YouTubea, TikToka i Instagrama, što bi moglo rezultirati uklanjanjem našeg alata. <br /> <strong>Savjet:</strong> Za najbolje iskustvo koristite AdBlocker zajedno s našim proširenjem. Tako možete uživati u glatkom automatskom pomicanju bez prekida!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Kako ovo proširenje funkcionira?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privatnost:</strong> Svi vaši podaci ostaju lokalni i sinkroniziraju se samo s vašim Chrome računom. Nema vanjskih poslužitelja, nema prikupljanja podataka."
+   },
+   "guide_step_1": {
+      "message": "1. Otvorite podržanu stranicu/URL i uključite automatsko pomicanje za platforme."
+   },
+   "guide_step_2": {
+      "message": "2. Osvježite stranicu jednom nakon aktivacije za inicijalizaciju."
+   },
+   "guide_step_3": {
+      "message": "3. Poboljšajte Gledanje Videa (Neobavezno): Uključite Sliku u slici (PiP) u kartici Plutajući Video i uživajte u automatskom pomicanju unutar PiP prozora. Povucite ili promijenite veličinu PiP prozora prema želji."
+   },
+   "guide_subtitle": {
+      "message": "Započnite za manje od minute"
+   },
+   "guide_title": {
+      "message": "Brzi Vodič"
+   },
+   "guide_trouble_1": {
+      "message": "1. Ako automatsko pomicanje ne radi, provjerite jeste li na ispravnom Shorts/Reels URL-u/stranici i osvježite."
+   },
+   "guide_trouble_2": {
+      "message": "2. Ako primijetite trepćuće ikone nakon povratka iz PiP prozora na YT Shorts, osvježite stranicu. Ovo je kontrola s YouTubeove strane i izvan je kontrole naše skripte."
+   },
+   "guide_trouble_3": {
+      "message": "3. Za aktivaciju PiP načina na TikToku: uključite značajku, zatvorite skočni prozor, pričekajte automatsko osvježavanje stranice, a zatim ponovo otvorite sučelje da dovršite postavljanje."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Rješavanje Problema</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Timer za Pauzu"
+   },
+   "nav_floating_vid": {
+      "message": "Plutajući Video"
+   },
+   "nav_platforms": {
+      "message": "Platforme"
+   },
+   "nav_quick_guide": {
+      "message": "Brzi Vodič"
+   },
+   "nav_shortcut_key": {
+      "message": "Prečaci"
+   },
+   "nav_statistics": {
+      "message": "Moja Statistika"
+   },
+   "pip_customize_chrome": {
+      "message": "Prilagodi u Chrome Postavkama"
+   },
+   "pip_guide_1": {
+      "message": "1. Provjerite je li vaša <strong>brzina interneta</strong> dovoljno dobra za korištenje značajke Slika u slici bez zastoja."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Za aktivaciju PiP načina na YouTube Shorts ili Facebook Reels:</strong> <br /> Prvo provjerite je li automatsko pomicanje uključeno na platformi. Zatim uključite značajku i pričekajte da se stranica automatski osvježi. Nakon osvježavanja, vidjet ćete PiP ikonu u gornjem desnom kutu; kliknite na nju da otvorite prozor. Zatim možete povlačiti ili mijenjati veličinu PiP prozora prema želji. Sada uživajte u automatskom pomicanju u PiP načinu!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Za aktivaciju PiP načina na TikToku:</strong> <br /> Uključite značajku, zatvorite skočni prozor, osvježite stranicu, a zatim ponovo otvorite sučelje da dovršite postavljanje."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Uskoro dolazi značajka Slika u slici na Instagramu.</strong> Trenutno nije dostupna za Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Ako primijetite trepćuće ikone nakon povratka iz PiP prozora, posebno na YT Shorts, molimo osvježite YouTube Shorts stranicu.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Na nijednoj platformi nema značajke bez reklama za Reels i Shorts:</strong> Uklanjanje izvornih reklama kršilo bi pravila YouTubea, TikToka i Instagrama, što bi moglo rezultirati uklanjanjem našeg alata. Savjet: Za najbolje iskustvo koristite AdBlocker zajedno s našim proširenjem. Tako možete uživati u glatkom automatskom pomicanju bez prekida!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Kako PiP funkcionira?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Ovo su prečaci na razini preglednika putem Chromea — rade iz <strong>bilo koje kartice</strong>, čak i kada je PiP prozor u fokusu. Možete ih prilagoditi u postavkama prečaca proširenja Chromea."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Uskoro"
+   },
+   "pip_label_default": {
+      "message": "ovu platformu"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP za Instagram Reels trenutno nije dostupan. Radimo na tome."
+   },
+   "pip_maintenance_title": {
+      "message": "PiP za Instagram Reels uskoro dolazi."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Uključite $PLATFORM$ automatsko pomicanje, a zatim aktivirajte PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Uključite automatsko pomicanje za ovu platformu, a zatim aktivirajte PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Prvo uključite automatsko pomicanje"
+   },
+   "pip_ready_text": {
+      "message": "PiP je spreman na ovoj stranici, automatsko osvježavanje aktivirano!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Sljedeći Video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Reproduciraj / Pauziraj"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Prethodni Video"
+   },
+   "pip_shortcuts_header": {
+      "message": "Prečaci PiP Načina"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Rade čak i kada je PiP prozor u fokusu"
+   },
+   "pip_subtitle": {
+      "message": "Aktivirajte automatsko pomicanje u načinu Slika u slici, Uživajte!"
+   },
+   "pip_support_default": {
+      "message": "Otvorite video, a zatim uključite PiP ovdje"
+   },
+   "pip_support_facebook": {
+      "message": "Otvorite Reels video, a zatim uključite PiP ovdje"
+   },
+   "pip_support_instagram": {
+      "message": "Otvorite Reels video, a zatim uključite PiP ovdje"
+   },
+   "pip_support_youtube": {
+      "message": "Otvorite Shorts video, a zatim uključite PiP ovdje"
+   },
+   "pip_title": {
+      "message": "PiP Način"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Upravljajte postavkama automatskog pomicanja za različite platforme"
+   },
+   "platforms_title": {
+      "message": "Platforme"
+   },
+   "refresh_default": {
+      "message": "Automatsko osvježavanje stranice"
+   },
+   "refresh_instagram": {
+      "message": "Automatsko osvježavanje Instagram Reels stranice"
+   },
+   "refresh_tiktok": {
+      "message": "Automatsko osvježavanje TikTok stranice"
+   },
+   "refresh_youtube": {
+      "message": "Automatsko osvježavanje YouTube Shorts stranice"
+   },
+   "reset_body": {
+      "message": "Ovo će izbrisati ukupne i dnevne brojače za sve platforme."
+   },
+   "reset_title": {
+      "message": "Resetirati Statistiku?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Prilagodi"
+   },
+   "shortcut_next_video": {
+      "message": "Sljedeći Video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Preskočite na sljedeći reel ili short u feedu"
+   },
+   "shortcut_play_pause": {
+      "message": "Reproduciraj / Pauziraj"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Uključi/isključi reprodukciju trenutnog reela ili shorta"
+   },
+   "shortcut_press_key": {
+      "message": "Pritisnite tipku…"
+   },
+   "shortcut_prev_video": {
+      "message": "Prethodni Video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Navigirajte na prethodni reel ili short u feedu"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Upravljajte videozapisima tipkovnicom na svim platformama"
+   },
+   "shortcuts_enable_title": {
+      "message": "Uključi Tipkovničke Prečace"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Prečaci rade na svim podržanim platformama — YouTube Shorts, TikTok, Instagram Reels & Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Prečaci stranice</strong> (gore) rade kada je kartica u fokusu."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP prečaci</strong> rade čak i kada je PiP prozor u fokusu ili ste na drugoj kartici."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Kliknite bilo koji okvir tipke gore za <strong>snimanje novog prečaca</strong>, a zatim pritisnite željenu kombinaciju tipki."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Prečaci su onemogućeni kada tipkate u tražilicama, komentarima ili poljima za unos."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Kako Prečaci funkcioniraju?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Ovi rade kada je kartica platforme u fokusu, što znači da prvo morate uključiti automatsko pomicanje za platformu."
+   },
+   "shortcuts_page_header": {
+      "message": "Prečaci Stranice"
+   },
+   "shortcuts_reset_all": {
+      "message": "Resetiraj Sve na Zadano"
+   },
+   "shortcuts_subtitle": {
+      "message": "Upravljajte reprodukcijom videa tipkovničkim prečacima"
+   },
+   "shortcuts_title": {
+      "message": "Tipkovnički Prečaci"
+   },
+   "speed_control_subtitle": {
+      "message": "Prilagodite zadanu brzinu za automatski pomicane videozapise"
+   },
+   "speed_control_title": {
+      "message": "Kontrola Brzine Videa"
+   },
+   "speed_label": {
+      "message": "Brzina"
+   },
+   "speed_normal": {
+      "message": "1× (Normalna)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Dodajte unose za vrtnju!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Obriši"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram kolut"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook koluti"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Pročitajte brzi vodič"
+   },
+   "spinwheel_default_6": {
+      "message": "Prekid"
+   },
+   "spinwheel_duration": {
+      "message": "Trajanje"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epski"
+   },
+   "spinwheel_duration_long": {
+      "message": "Dugo"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normalno"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Brzo"
+   },
+   "spinwheel_entries_title": {
+      "message": "Prijave"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Dodaj novi unos…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Dodajte ili uklonite unose s popisa — kotačić se ažurira u stvarnom vremenu."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Pritisnite <strong>SPIN</strong> i pričekajte da se kotačić zaustavi na nasumičnom unosu."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Pobjednik se prikazuje uz slavljeničku animaciju!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Podesite trajanje vrtnje i prebacite zvučne efekte pomoću kontrola ispod kotačića."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Vaši unosi, postavke i povijest pobjednika spremaju se automatski."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Kako funkcionira Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Još nema okretaja"
+   },
+   "spinwheel_history_title": {
+      "message": "Povijest pobjednika"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Ukloni unos"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Vrati na zadane"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Zvučni efekti"
+   },
+   "spinwheel_spin_btn": {
+      "message": "ZAVRTI"
+   },
+   "spinwheel_subtitle": {
+      "message": "Ne možete odlučiti što gledati? Neka kotač odluči za vas!"
+   },
+   "spinwheel_title": {
+      "message": "Okreni kotač"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "super!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Pobjednik!"
+   },
+   "stats_export_btn": {
+      "message": "Izvezi CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Uvezi Podatke"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Resetiraj Statistiku"
+   },
+   "stats_subtitle": {
+      "message": "Brojači pomicanja i upravljanje podacima"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistika"
+   },
+   "stats_total_scrolls": {
+      "message": "Ukupno Pomicanja"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Automatsko pomicanje isključeno"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Automatsko pomicanje uključeno"
+   },
+   "status_not_supported": {
+      "message": "Nije podržano na ovoj stranici"
+   },
+   "status_pip_disabled": {
+      "message": "PiP isključen"
+   },
+   "status_pip_enabled": {
+      "message": "PiP uključen"
+   },
+   "status_supported_autoscroll": {
+      "message": "Podržano ovdje • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Podržano ovdje • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

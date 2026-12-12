@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Scroller &amp; PiP (Lite)</title>
+  <link rel="stylesheet" href="popup.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <img class="brand-icon" src="icons/icon128.png" alt="Auto Scroll" />
+        <div class="brand-text" data-i18n="brand_name">Auto Scroll</div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="platforms">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="13" rx="1.5"/><path d="M8 21.5h8"/></svg></span><span data-i18n="nav_platforms">Platforms</span>
+        </button>
+        <button class="nav-item" data-page="floating">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"/><rect x="12" y="11" width="7" height="5.5" rx="0.5"/></svg></span><span data-i18n="nav_floating_vid">Floating Vid</span>
+        </button>
+        <button class="nav-item" data-page="break">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 10v3.5l2.5 1.5"/><path d="M9.5 2.5h5"/><path d="M12 2.5v2.5"/></svg></span><span data-i18n="nav_break_timer">Break Timer</span>
+        </button>
+        <button class="nav-item" data-page="stats">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6.5 21v-6"/><path d="M11.5 21V8"/><path d="M16.5 21v-9"/></svg></span><span data-i18n="nav_statistics">Statistics</span>
+        </button>
+        <button class="nav-item" data-page="shortcuts">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><path d="M6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M19 10h.01M8 14h8"/></svg></span><span data-i18n="nav_shortcut_key">Shortcut Key</span>
+        </button>
+        <button class="nav-item" data-page="spinwheel">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/></svg></span><span data-i18n="nav_spin_wheel">Spin Wheels</span>
+        </button>
+        <button class="nav-item" data-page="guide">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h9l4 4v13h-13z"/><path d="M14.5 3.5v4h4"/><path d="M8.5 12.5h7M8.5 16.5h7"/></svg></span><span data-i18n="nav_quick_guide">Quick Guide</span>
+        </button>
+      </nav>
+
+    </aside>
+
+    <main class="main">
+
+      <!-- ═══════════════ PLATFORMS ═══════════════ -->
+      <section id="page-platforms" class="page active">
+        <header class="page-head">
+          <h1 data-i18n="platforms_title">Platforms</h1>
+          <p data-i18n="platforms_subtitle">Manage auto-scroll settings for different platforms</p>
+        </header>
+
+        <!-- YouTube Shorts -->
+        <div class="card platform-card" data-platform="youtube">
+          <div class="row">
+            <div class="left">
+              <div class="badge"><img class="badge-img" src="icons/youtube-shorts.png" alt="YouTube Shorts" />
+              </div>
+              <div class="title-group">
+                <div class="title" data-i18n="platform_youtube_shorts">YouTube Shorts</div>
+                <div class="subtitle"><code class="host">youtube.com/shorts</code></div>
+              </div>
+            </div>
+            <div class="right">
+              <label class="switch"><input type="checkbox" id="toggle-youtube"><span class="slider"></span></label>
+            </div>
+          </div>
+          <div class="status-pill" id="status-youtube" data-i18n="status_autoscroll_disabled">Auto-scroll disabled</div>
+          <div class="refresh-note hidden" id="refresh-youtube"></div>
+        </div>
+
+        <!-- TikTok -->
+        <div class="card platform-card" data-platform="tiktok">
+          <div class="row">
+            <div class="left">
+              <div class="badge"><img class="badge-img" src="icons/tiktok.png" alt="TikTok" /></div>
+              <div class="title-group">
+                <div class="title" data-i18n="platform_tiktok">TikTok</div>
+                <div class="subtitle"><code class="host">tiktok.com</code></div>
+              </div>
+            </div>
+            <div class="right">
+              <label class="switch"><input type="checkbox" id="toggle-tiktok"><span class="slider"></span></label>
+            </div>
+          </div>
+          <div class="status-pill" id="status-tiktok" data-i18n="status_autoscroll_disabled">Auto-scroll disabled</div>
+          <div class="refresh-note hidden" id="refresh-tiktok"></div>
+        </div>
+
+        <!-- Facebook -->
+        <div class="card platform-card" data-platform="facebook">
+          <div class="row">
+            <div class="left">
+              <div class="badge"><img class="badge-img" src="icons/facebook-reel.png" alt="Facebook Reels" />
+              </div>
+              <div class="title-group">
+                <div class="title" data-i18n="platform_facebook_reel">Facebook Reel</div>
+                <div class="subtitle"><code class="host">facebook.com/reel</code></div>
+              </div>
+            </div>
+            <div class="right">
+              <label class="switch"><input type="checkbox" id="toggle-facebook"><span class="slider"></span></label>
+            </div>
+          </div>
+          <div class="status-pill" id="status-facebook" data-i18n="status_autoscroll_disabled">Auto-scroll disabled
+          </div>
+          <div class="refresh-note hidden" id="refresh-facebook"></div>
+        </div>
+
+        <!-- Instagram Reels -->
+        <div class="card platform-card" data-platform="instagram">
+          <div class="row">
+            <div class="left">
+              <div class="badge"><img class="badge-img" src="icons/instagram-reels.png"
+                  alt="Instagram Reels" /></div>
+              <div class="title-group">
+                <div class="title" data-i18n="platform_instagram_reels">Instagram Reels</div>
+                <div class="subtitle"><code class="host">instagram.com/reels</code></div>
+              </div>
+            </div>
+            <div class="right">
+              <label class="switch"><input type="checkbox" id="toggle-instagram"><span class="slider"></span></label>
+            </div>
+          </div>
+          <div class="status-pill" id="status-instagram" data-i18n="status_autoscroll_disabled">Auto-scroll disabled
+          </div>
+          <div class="refresh-note hidden" id="refresh-instagram"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ FLOATING VIDEO (PiP) ═══════════════ -->
+      <section id="page-floating" class="page">
+        <header class="page-head">
+          <h1 data-i18n="pip_title">PiP Mode</h1>
+          <p data-i18n="pip_subtitle">Enable auto-scroll inside Picture-in-Picture mode.</p>
+        </header>
+
+        <div id="pip-notice" class="pip-notice hidden" role="status" aria-live="polite">
+          <div class="pip-notice-title" data-i18n="pip_notice_enable_first">Enable Auto-scroll first</div>
+          <div class="pip-notice-desc" data-i18n="pip_notice_enable_desc">Turn on Auto-scroll for this platform, then
+            enable PiP.</div>
+        </div>
+
+        <!-- YouTube PiP -->
+        <div class="card platform-card" data-platform="youtube">
+          <div class="row">
+            <div class="left">
+              <div class="badge"><img class="badge-img" src="icons/youtube-shorts.png" alt="YouTube Shorts" />
+              </div>
+              <div class="title-group">
+                <div class="title" data-i18n="platform_youtube_shorts">YouTube Shorts</div>
+                <div class="subtitle"><code class="host">youtube.com/shorts</code></div>
+              </div>
+            </div>
+            <div class="right">
+              <div class="pip-toggle-wrap">
+                <label class="switch"><input type="checkbox" id="toggle-pip-youtube"><span
+                    class="slider"></span></label>
+              </div>
+            </div>
+          </div>
+          <div class="status-pill" id="pip-status-youtube" data-i18n="status_pip_disabled">PiP disabled</div>
+          <div class="refresh-note hidden" id="pip-refresh-youtube"></div>
+        </div>
+
+        <!-- TikTok PiP -->
+        <div class="card platform-card" data-platform="tiktok">
+          <div class="row">
+            <div class="left">
+              <div class="badge"><img class="badge-img" src="icons/tiktok.png" alt="TikTok" /></div>
+              <div class="title-group">
+                <div class="title" data-i18n="platform_tiktok">TikTok</div>
+                <div class="subtitle"><code class="host">tiktok.com</code></div>
+              </div>
+            </div>
+            <div class="right">
+              <div class="pip-toggle-wrap">
+                <label class="switch"><input type="checkbox" id="toggle-pip-tiktok"><span class="slider"></span></label>
+              </div>
+            </div>
+          </div>
+          <div class="status-pill" id="pip-status-tiktok" data-i18n="status_pip_disabled">PiP disabled</div>
+          <div class="refresh-note hidden" id="pip-refresh-tiktok"></div>
+        </div>
+
+        <!-- Facebook PiP -->
+        <div class="card platform-card" data-platform="facebook">
+          <div class="row">
+            <div class="left">
+              <div class="badge"><img class="badge-img" src="icons/facebook-reel.png" alt="Facebook Reels" />
+              </div>
+              <div class="title-group">
+                <div class="title" data-i18n="platform_facebook_reel">Facebook Reel</div>
+                <div class="subtitle"><code class="host">facebook.com/reel</code></div>
+              </div>
+            </div>
+            <div class="right">
+              <div class="pip-toggle-wrap">
+                <label class="switch"><input type="checkbox" id="toggle-pip-facebook"><span
+                    class="slider"></span></label>
+              </div>
+            </div>
+          </div>
+          <div class="status-pill" id="pip-status-facebook" data-i18n="status_pip_disabled">PiP disabled</div>
+          <div class="refresh-note hidden" id="pip-refresh-facebook"></div>
+        </div>
+
+        <!-- Instagram PiP (maintenance) -->
+        <div class="card platform-card" data-platform="instagram">
+          <div class="row">
+            <div class="left">
+              <div class="badge"><img class="badge-img" src="icons/instagram-reels.png"
+                  alt="Instagram Reels" /></div>
+              <div class="title-group">
+                <div class="title" data-i18n="pip_instagram_coming_soon">Instagram Reels — Coming Soon</div>
+                <div class="subtitle"><code class="host">instagram.com/reels</code></div>
+              </div>
+            </div>
+            <div class="right">
+              <div class="pip-toggle-wrap">
+                <label class="switch"><input type="checkbox" id="toggle-pip-instagram"><span
+                    class="slider"></span></label>
+              </div>
+            </div>
+          </div>
+          <div class="status-pill" id="pip-status-instagram" data-i18n="status_pip_disabled">PiP disabled</div>
+          <div class="refresh-note hidden" id="pip-refresh-instagram"></div>
+        </div>
+
+        <div class="quick-guide">
+          <p data-i18n-html="pip_guide_title"><strong>How does PiP Works?</strong></p>
+          <p data-i18n-html="pip_guide_1">1. Make sure your <strong> Internet Speed </strong> is good enough to use
+            Picture-in-Picture feature without lagging.</p>
+          <p data-i18n-html="pip_guide_2">2. <strong>To activate PiP mode on YouTube Shorts or Facebook Reels: </strong>
+            <br /> First, ensure that auto-scroll is enabled on the platform. Next, toggle the feature on and wait for
+            the page to auto-refresh. Once refreshed, you will see a PiP icon in the top-right corner; simply click it
+            to open the window. You can then drag or resize the PiP window as needed. Now, enjoy auto-scroll inside PiP
+            mode!
+          </p>
+          <p data-i18n-html="pip_guide_3">3. <strong>To activate PiP mode on TikTok: </strong> <br /> Toggle the feature
+            on, exit the pop-up UI, refresh the page, and then
+            open the UI again to finalize the setup.</p>
+          <p data-i18n-html="pip_guide_4">4. <strong>Coming Soon, picture-in-picture feature on Instagram. </strong>
+            Currently not available on Instagram Reels.</p>
+          <p data-i18n-html="pip_guide_5">5. <strong>If you notice flickering icons after returning from the PiP window
+              especially on
+              YT Shorts, please refresh the YouTube Shorts page.</strong></p>
+          <p data-i18n-html="pip_guide_6">6. <strong> No ad-free feature for Reels and Shorts on any platforms:
+            </strong> it's because Removing native ads would violate
+            YouTube, TikTok, and Instagram policies, which could lead to our tool being removed. Tip: For the best
+            experience, use an AdBlocker alongside our extension. This way, you can enjoy seamless auto-scrolling
+            without interruptions!</p>
+        </div>
+      </section>
+
+      <!-- ═══════════════ BREAK TIMER ═══════════════ -->
+      <section id="page-break" class="page">
+        <header class="page-head">
+          <h1 data-i18n="break_title">Break Settings</h1>
+          <p data-i18n="break_subtitle">Configure break reminders and Video speed control</p>
+        </header>
+
+        <!-- Break settings — free for all users -->
+
+        <!-- Break toggle -->
+        <div class="card platform-card">
+          <div class="row">
+            <div class="left">
+              <div class="title-group">
+                <div class="title" data-i18n="break_enable_title">Enable Break Reminders</div>
+                <div class="subtitle" data-i18n="break_enable_subtitle">Block the Reels screen for a break after a set
+                  interval.</div>
+              </div>
+            </div>
+            <div class="right">
+              <div class="pip-toggle-wrap">
+                <label class="switch">
+                  <input type="checkbox" id="toggle-break-enabled">
+                  <span class="slider"></span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reminder interval -->
+        <div class="card platform-card">
+          <div class="row">
+            <label for="break-interval" class="left field-label" data-i18n="break_interval_label">Reminder
+              Interval (minutes)</label>
+            <div class="pip-toggle-wrap">
+              <input id="break-interval" type="number" min="5" max="120" step="5" class="input" value="20" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Video speed — free for all users -->
+
+        <div class="card platform-card">
+          <div class="title-group">
+            <div class="title" data-i18n="speed_control_title">Video Speed Control</div>
+            <div class="subtitle" data-i18n="speed_control_subtitle">Adjust default video speed for auto‑scrolled videos
+            </div>
+          </div>
+          <div class="row row-tight">
+            <label for="speed-select" class="field-label" data-i18n="speed_label">Speed</label>
+            <div class="pip-toggle-wrap">
+              <select id="speed-select" class="select">
+                <option value="0.5">0.5×</option>
+                <option value="0.75">0.75×</option>
+                <option value="1" data-i18n="speed_normal">1× (Normal)</option>
+                <option value="1.25">1.25×</option>
+                <option value="1.5">1.5×</option>
+                <option value="1.75">1.75×</option>
+                <option value="2">2×</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ STATISTICS ═══════════════ -->
+      <section id="page-stats" class="page">
+        <header class="page-head">
+          <h1 data-i18n="stats_title">Statistics</h1>
+          <p data-i18n="stats_subtitle">Scroll counts and data management</p>
+        </header>
+
+        <div class="stats-grid">
+          <div class="card platform-card stat-box stat-total">
+            <div class="title-group">
+              <div class="title" data-i18n="stats_total_scrolls">Total Scrolls</div>
+              <div id="stats-total" class="stat-value">0</div>
+            </div>
+          </div>
+          <div class="card platform-card stat-box">
+            <div class="title-group">
+              <div class="title" data-i18n="stats_youtube_label">YouTube</div>
+              <div id="stats-youtube" class="stat-value">0</div>
+            </div>
+          </div>
+          <div class="card platform-card stat-box">
+            <div class="title-group">
+              <div class="title" data-i18n="stats_instagram_label">Instagram</div>
+              <div id="stats-instagram" class="stat-value">0</div>
+            </div>
+          </div>
+          <div class="card platform-card stat-box">
+            <div class="title-group">
+              <div class="title" data-i18n="stats_tiktok_label">TikTok</div>
+              <div id="stats-tiktok" class="stat-value">0</div>
+            </div>
+          </div>
+          <div class="card platform-card stat-box">
+            <div class="title-group">
+              <div class="title" data-i18n="stats_facebook_label">Facebook</div>
+              <div id="stats-facebook" class="stat-value">0</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card platform-card">
+          <div class="row actions-row">
+            <button id="btn-reset-stats" class="btn" data-i18n="stats_reset_btn">Reset Statistics</button>
+            <div class="actions-group">
+              <button id="btn-export" class="btn" data-i18n="stats_export_btn">Export CSV</button>
+              <input id="import-file" type="file" accept="application/json" class="file-hidden" />
+              <button id="btn-import" class="btn" data-i18n="stats_import_btn">Import Data</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ SHORTCUT KEYS ═══════════════ -->
+      <section id="page-shortcuts" class="page">
+        <header class="page-head">
+          <h1 data-i18n="shortcuts_title">Shortcut Keys</h1>
+          <p data-i18n="shortcuts_subtitle">Control video playback with keyboard shortcuts</p>
+        </header>
+
+        <!-- Global enable toggle -->
+        <div class="card platform-card">
+          <div class="row">
+            <div class="left">
+              <div class="title-group">
+                <div class="title" data-i18n="shortcuts_enable_title">Enable Keyboard Shortcuts</div>
+                <div class="subtitle" data-i18n="shortcuts_enable_subtitle">Control videos with your keyboard across all
+                  platforms</div>
+              </div>
+            </div>
+            <div class="right">
+              <label class="switch"><input type="checkbox" id="toggle-shortcuts-enabled" checked><span
+                  class="slider"></span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Page Shortcuts Section Header -->
+        <div class="page-shortcuts-header">
+          <div class="pip-shortcuts-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><path d="M6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M19 10h.01M8 14h8"/></svg></div>
+          <div>
+            <div class="pip-shortcuts-title" data-i18n="shortcuts_page_header">Page Shortcuts</div>
+            <div class="pip-shortcuts-subtitle" data-i18n="shortcuts_page_desc">These work when the platform tab is
+              focused, meaning that you must
+              enable autoscroll for the platform first.</div>
+          </div>
+        </div>
+
+        <!-- Play / Pause -->
+        <div class="card platform-card shortcut-card">
+          <div class="row">
+            <div class="left">
+              <div class="shortcut-icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5.5v13M9.5 5.5v13"/><path d="M14 6.5l6 5.5-6 5.5z"/></svg></div>
+              <div class="title-group">
+                <div class="title" data-i18n="shortcut_play_pause">Play / Pause</div>
+                <div class="subtitle" data-i18n="shortcut_play_pause_desc">Toggle video playback on the current reel or
+                  short</div>
+              </div>
+            </div>
+            <div class="right shortcut-right">
+              <button class="key-recorder" id="rec-playPause" data-action="playPause" title="Click to change shortcut">
+                <span class="key-tag">Space</span>
+              </button>
+              <button class="shortcut-reset-btn" data-action="playPause" title="Reset to default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5v5.5H8"/><path d="M4.2 14.5a7.8 7.8 0 1 0 1.6-7.2L2.5 10"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Previous Video -->
+        <div class="card platform-card shortcut-card">
+          <div class="row">
+            <div class="left">
+              <div class="shortcut-icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5v14"/><path d="M19.5 5.5l-9 6.5 9 6.5z"/></svg></div>
+              <div class="title-group">
+                <div class="title" data-i18n="shortcut_prev_video">Previous Video</div>
+                <div class="subtitle" data-i18n="shortcut_prev_video_desc">Navigate to the previous reel or short in the
+                  feed</div>
+              </div>
+            </div>
+            <div class="right shortcut-right">
+              <button class="key-recorder" id="rec-prevVideo" data-action="prevVideo" title="Click to change shortcut">
+                <span class="key-tag">Shift</span><span class="key-plus">+</span><span class="key-tag">←</span>
+              </button>
+              <button class="shortcut-reset-btn" data-action="prevVideo" title="Reset to default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5v5.5H8"/><path d="M4.2 14.5a7.8 7.8 0 1 0 1.6-7.2L2.5 10"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Next Video -->
+        <div class="card platform-card shortcut-card">
+          <div class="row">
+            <div class="left">
+              <div class="shortcut-icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5v14"/><path d="M4.5 5.5l9 6.5-9 6.5z"/></svg></div>
+              <div class="title-group">
+                <div class="title" data-i18n="shortcut_next_video">Next Video</div>
+                <div class="subtitle" data-i18n="shortcut_next_video_desc">Skip to the next reel or short in the feed
+                </div>
+              </div>
+            </div>
+            <div class="right shortcut-right">
+              <button class="key-recorder" id="rec-nextVideo" data-action="nextVideo" title="Click to change shortcut">
+                <span class="key-tag">Shift</span><span class="key-plus">+</span><span class="key-tag">→</span>
+              </button>
+              <button class="shortcut-reset-btn" data-action="nextVideo" title="Reset to default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5v5.5H8"/><path d="M4.2 14.5a7.8 7.8 0 1 0 1.6-7.2L2.5 10"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reset All -->
+        <div class="card platform-card full-width">
+          <button id="btn-reset-all-shortcuts" class="btn" data-i18n="shortcuts_reset_all">Reset All
+            to Defaults</button>
+        </div>
+
+        <!-- PiP Mode Global Shortcuts -->
+        <div class="pip-shortcuts-section">
+          <div class="pip-shortcuts-header">
+            <div class="pip-shortcuts-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"/><path d="M12 12l5.5 3-5.5 3z"/></svg></div>
+            <div>
+              <div class="pip-shortcuts-title" data-i18n="pip_shortcuts_header">PiP Mode Shortcuts</div>
+              <div class="pip-shortcuts-subtitle" data-i18n="pip_shortcuts_subtitle">These work even when PiP window is
+                focused</div>
+            </div>
+          </div>
+
+          <div class="pip-shortcut-row">
+            <div class="pip-shortcut-label">
+              <span data-i18n="pip_shortcut_play_pause">Play / Pause</span>
+            </div>
+            <div class="pip-shortcut-keys" id="pip-keys-play-pause">
+              <span class="key-tag">Alt</span><span class="key-plus">+</span><span class="key-tag">Shift</span><span
+                class="key-plus">+</span><span class="key-tag">P</span>
+            </div>
+          </div>
+
+          <div class="pip-shortcut-row">
+            <div class="pip-shortcut-label">
+              <span data-i18n="pip_shortcut_prev_video">Previous Video</span>
+            </div>
+            <div class="pip-shortcut-keys" id="pip-keys-prev-video">
+              <span class="key-tag">Alt</span><span class="key-plus">+</span><span class="key-tag">Shift</span><span
+                class="key-plus">+</span><span class="key-tag">←</span>
+            </div>
+          </div>
+
+          <div class="pip-shortcut-row">
+            <div class="pip-shortcut-label">
+              <span data-i18n="pip_shortcut_next_video">Next Video</span>
+            </div>
+            <div class="pip-shortcut-keys" id="pip-keys-next-video">
+              <span class="key-tag">Alt</span><span class="key-plus">+</span><span class="key-tag">Shift</span><span
+                class="key-plus">+</span><span class="key-tag">→</span>
+            </div>
+          </div>
+
+          <button id="btn-open-chrome-shortcuts" class="pip-customize-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+            </svg>
+            <span data-i18n="pip_customize_chrome">Customize in Chrome Settings</span>
+          </button>
+
+          <div class="pip-info-note">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" />
+            </svg>
+            <span data-i18n-html="pip_info_note">These are browser-level shortcuts via Chrome — they work from
+              <strong>any tab</strong>, even when the
+              PiP window is in focus. You can customize them in Chrome's extension shortcuts settings.</span>
+          </div>
+        </div>
+
+        <div class="quick-guide">
+          <p data-i18n-html="shortcuts_guide_title"><strong>How Shortcuts Work?</strong></p>
+          <p data-i18n-html="shortcuts_guide_1">1. Shortcuts work on all supported platforms — YouTube Shorts, TikTok,
+            Instagram Reels &amp; Facebook
+            Reels.</p>
+          <p data-i18n-html="shortcuts_guide_2">2. <strong>Page shortcuts</strong> (above) work when the tab is focused.
+          </p>
+          <p data-i18n-html="shortcuts_guide_3">3. <strong>PiP shortcuts</strong> work even when the PiP window is
+            focused or you're on another tab.</p>
+          <p data-i18n-html="shortcuts_guide_4">4. Click any key box above to <strong>record a new shortcut</strong>,
+            then press your desired key
+            combination.</p>
+          <p data-i18n-html="shortcuts_guide_5">5. Shortcuts are disabled when you're typing in search bars, comments,
+            or input fields.</p>
+        </div>
+      </section>
+
+      <!-- ═══════════════ QUICK GUIDE ═══════════════ -->
+      <section id="page-guide" class="page">
+        <header class="page-head">
+          <h1 data-i18n="guide_title">Quick Guide</h1>
+          <p data-i18n="guide_subtitle">Get started in under a minute</p>
+        </header>
+        <div class="quick-guide">
+          <p data-i18n-html="guide_how_works"><strong>How does this extension work?</strong></p>
+          <p data-i18n-html="guide_step_1">1. Open a supported Page/URL &amp; enable Auto‑scroll for platforms.</p>
+          <p data-i18n-html="guide_step_2">2. Auto-Refresh the page once after enabling to initialize.</p>
+          <p data-i18n-html="guide_step_3">3. Enhance Watching Videos (Optional): Enable Picture-in-Picture (PiP) in the
+            Floating Vid tab, and enjoy
+            auto scroll inside the PiP window, Drag or Resize the PiP window to your preferred size.
+          </p>
+          <small data-i18n-html="guide_privacy"><strong>Privacy:</strong> All your data stays local and synced only to
+            your Chrome account. No external servers, no data
+            collection.</small> <br />
+          <small data-i18n-html="guide_ads_note"><strong>Note:</strong> No ad-free feature for Reels and Shorts on any
+            platforms, it's because Removing native ads would violate
+            YouTube, TikTok, and Instagram policies, which could lead to our tool being removed. <br />
+            <strong>Tip:</strong> For the best
+            experience, use an AdBlocker alongside our extension. This way, you can enjoy seamless auto-scrolling
+            without interruptions!</small>
+        </div>
+        <div class="quick-guide">
+          <p data-i18n-html="guide_troubleshooting_title"><strong>Troubleshooting</strong></p>
+          <p data-i18n-html="guide_trouble_1">1. If Auto Scroll fails, ensure you're on the exact Shorts/Reels URL/Page
+            and refresh.</p>
+          <p data-i18n-html="guide_trouble_2">2. If you notice flickering icons after returning from the PiP window on
+            YT Shorts, please make sure to refresh the
+            page to fix it. This is a YouTube-side control, & it's beyond our script's control.</p>
+          <p data-i18n-html="guide_trouble_3">3. To activate PiP mode on TikTok: toggle the feature on, exit the pop-up
+            UI, wait for auto-refresh the page, and then
+            open the UI again to finalize the setup.</p>
+        </div>
+      </section>
+
+      <!-- ═══════════════ SPIN THE WHEEL ═══════════════ -->
+      <section id="page-spinwheel" class="page">
+        <header class="page-head">
+          <h1 data-i18n="spinwheel_title">Spin the Wheel</h1>
+          <p data-i18n="spinwheel_subtitle">Can't decide what to watch? Let the wheel pick.</p>
+        </header>
+
+        <div class="wheel-layout">
+          <!-- Wheel Column -->
+          <div class="wheel-col-main">
+            <div class="wheel-canvas-wrap">
+              <canvas id="wheel-confetti-canvas" class="wheel-confetti"></canvas>
+              <canvas id="wheel-canvas"></canvas>
+              <button id="wheel-spin-btn" class="wheel-spin-btn" type="button">
+                <span class="wheel-spin-text" data-i18n="spinwheel_spin_btn">SPIN</span>
+                <svg class="wheel-spin-ring" viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="46" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="4"
+                    stroke-dasharray="8 6" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Settings row -->
+            <div class="wheel-settings-row">
+              <div class="wheel-setting-item">
+                <label class="wheel-setting-label">
+                  <span data-i18n="spinwheel_sound_effects">Sound Effects</span>
+                </label>
+                <label class="switch">
+                  <input type="checkbox" id="wheel-sound-toggle" checked>
+                  <span class="slider"></span>
+                </label>
+              </div>
+              <div class="wheel-setting-item">
+                <label class="wheel-setting-label">
+                  <span data-i18n="spinwheel_duration">Duration</span>
+                </label>
+                <div class="wheel-duration-wrap">
+                  <input type="range" id="wheel-duration-slider" min="0" max="3" value="1" step="1"
+                    class="wheel-duration-range">
+                  <span id="wheel-duration-label" class="wheel-duration-tag">Normal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Entries Column -->
+          <div class="wheel-col-side">
+            <div class="wheel-entries-card">
+              <div class="wheel-entries-header">
+                <span class="wheel-entries-title" data-i18n="spinwheel_entries_title">Entries</span>
+              </div>
+              <div class="wheel-add-row">
+                <input type="text" id="wheel-entries-input" class="wheel-entry-input"
+                  data-i18n-placeholder="spinwheel_entry_placeholder" placeholder="Add new entry…" maxlength="30"
+                  autocomplete="off" />
+                <button id="wheel-add-entry" class="wheel-add-btn" type="button">+</button>
+              </div>
+              <ul id="wheel-entries-list" class="wheel-entries-list"></ul>
+              <button id="wheel-reset-entries" class="wheel-reset-btn" type="button"
+                data-i18n="spinwheel_reset_defaults">Reset to Defaults</button>
+            </div>
+
+            <!-- History -->
+            <div class="wheel-history-card">
+              <div class="wheel-history-header">
+                <span class="wheel-history-title" data-i18n="spinwheel_history_title">Winner History</span>
+                <button id="wheel-clear-history" class="wheel-clear-btn" type="button"
+                  data-i18n="spinwheel_clear_history">Clear</button>
+              </div>
+              <ul id="wheel-history-list" class="wheel-history-list">
+                <li class="wheel-history-empty" data-i18n="spinwheel_history_empty">No spins yet</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Winner overlay -->
+        <div id="wheel-winner-overlay" class="wheel-winner-overlay hidden">
+          <div class="wheel-winner-modal">
+            <div class="wheel-winner-label" data-i18n="spinwheel_winner_label">Winner!</div>
+            <div id="wheel-winner-text" class="wheel-winner-name"></div>
+            <button id="wheel-winner-dismiss" class="wheel-winner-btn" type="button"
+              data-i18n="spinwheel_winner_dismiss">Close</button>
+          </div>
+        </div>
+
+        <div class="quick-guide">
+          <p data-i18n-html="spinwheel_guide_title"><strong>How does Spin the Wheel work?</strong></p>
+          <p data-i18n-html="spinwheel_guide_1">1. Add or remove entries from the list — the wheel updates in real time.
+          </p>
+          <p data-i18n-html="spinwheel_guide_2">2. Hit <strong>SPIN</strong> and wait for the wheel to stop on a random
+            entry.</p>
+          <p data-i18n-html="spinwheel_guide_3">3. The winner is shown in a dialog.</p>
+          <p data-i18n-html="spinwheel_guide_4">4. Adjust spin duration and toggle sound effects using the controls
+            below the wheel.</p>
+          <p data-i18n-html="spinwheel_guide_5">5. Your entries, settings, and winner history are saved automatically.
+          </p>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+
+  <!-- Confirm reset overlay -->
+  <div id="confirm-reset-overlay" class="fr-overlay fr-hidden" role="dialog" aria-modal="true"
+    aria-labelledby="cr-title" tabindex="-1">
+    <div class="fr-modal">
+      <div class="fr-header">
+        <span class="fr-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5 21 19.5H3z"/><path d="M12 10v4.5"/><path d="M12 17.3h.01"/></svg></span>
+        <span id="cr-title" class="fr-title" data-i18n="reset_title">Reset Statistics?</span>
+      </div>
+      <div class="fr-body" data-i18n="reset_body">This will clear total and per‑day counts for all platforms.</div>
+      <div class="fr-actions">
+        <button id="cancel-reset" class="btn" data-i18n="btn_cancel">Cancel</button>
+        <button id="confirm-reset" class="btn" data-i18n="btn_confirm">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="wheelofnames.js"></script>
+  <script src="popup.js"></script>
+</body>
+
+</html>

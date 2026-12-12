@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Экран блокируется (уходит на паузу), чтобы предотвратить залипание."
+   },
+   "break_enable_title": {
+      "message": "Напоминание о таймере"
+   },
+   "break_interval_label": {
+      "message": "Интервал (В минутах)"
+   },
+   "break_subtitle": {
+      "message": "Установите напоминание о перерыве и скорость видео"
+   },
+   "break_title": {
+      "message": "Настройки перерыва"
+   },
+   "btn_cancel": {
+      "message": "Назад и Отмена"
+   },
+   "btn_confirm": {
+      "message": "Подверждаю Очистку"
+   },
+   "ext_description": {
+      "message": "Автопрокрутка для YouTube Shorts, TikTok, Instagram и Facebook Reels. Смотрите видео в режиме PiP, управляйте скоростью и паузами."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Насчет навязчивой рекламы:</strong> Расширение умышленно не имеет вырезанного кода Адблока, потому что это прямые штрафы от корпораций TikTok/YT, и удаление расширения по их жалобе из маркета! <br /> <strong>Неочевидный трюк:</strong> Подгрузите к браузеру классический Адблок поверх нашей системы, и вуаля — идеальный чистый поток без прерываний!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Итак, как оно функционирует?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Политика сбора:</strong> Расширение ничего не сохраняет к себе. Встроенный сервер не ведет запись ваших паролей, историй, почт. Вся история статистики переходов живет строго на вашем PC."
+   },
+   "guide_step_1": {
+      "message": "1. Заходите на сайт (Shorts, Tiktok). Открываете нашу панель в правом верхнем углу. Ставите на «Вкл»."
+   },
+   "guide_step_2": {
+      "message": "2. Внимание! После активации кнопки сбросьте кэш или просто нажмите клавишу (F5), чтобы алгоритм загрузился на страницу!"
+   },
+   "guide_step_3": {
+      "message": "3. Нажмите кнопку PiP — ролик сам отсоединится от страницы и будет плавать миниатюрой на рабочем столе, а вы в этот момент сможете работать дальше на другом экране!"
+   },
+   "guide_subtitle": {
+      "message": "Познакомьтесь с нами за 15 секунд"
+   },
+   "guide_title": {
+      "message": "Краткая инструкция"
+   },
+   "guide_trouble_1": {
+      "message": "1. Прокрутка замерла? Удостоверьтесь, что находитесь на странице Shorts. Сделайте базовый (F5) рефреш."
+   },
+   "guide_trouble_2": {
+      "message": "2. Возвращение на Youtube-страницу из плавающего (PiP) ролика ломает элементы интерфейса сайта (кнопки Лайков)? К нам претензий быть не может — это родные баги алгоритмов Youtube. Лечится одним нажатием обновления хрома (F5)!"
+   },
+   "guide_trouble_3": {
+      "message": "3. Активатор окна PiP на площадках TikTok: Кликнул — Закрыл меню расширения — Дал странице перезагрузку — Снова Вызвал расширение."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Устранение проблем</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Таймер перерыва"
+   },
+   "nav_floating_vid": {
+      "message": "Плавающее видео"
+   },
+   "nav_platforms": {
+      "message": "Платформы"
+   },
+   "nav_quick_guide": {
+      "message": "Справочник"
+   },
+   "nav_shortcut_key": {
+      "message": "Горячие клавиши"
+   },
+   "nav_statistics": {
+      "message": "Моя статистика"
+   },
+   "pip_customize_chrome": {
+      "message": "Изменить в настройках Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Убедитесь, что <strong>скорость интернета</strong> позволяет смотреть миниатюру (PiP) без задержек."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Активация режима PiP в YouTube Shorts или Facebook Reels:</strong> <br /> Сначала убедитесь, что автопрокрутка активирована. Затем включите этот режим PiP и подождите, пока страница сама не перезагрузится. После перезагрузки вы увидите значок PiP в правом верхнем углу — просто кликните, чтобы открыть плавающее окно. Вы можете перемещать или изменять размер этого окна. Наслаждайтесь автопрокруткой!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Активация на TikTok:</strong> <br /> Включите функцию, временно закройте это приложение, дождитесь обновления TikTok, и затем вновь откройте окошко нашего расширения."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Внимание: Окно «Картинка в картинке» для Instagram.</strong> Сейчас временно недоступно на Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Если заметите странные искажения визуальных кнопок (Лайк и пр.) на возвращенной вкладке YT Shorts, просто обновите первоначальную страницу (F5).</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>В нашей функции нет удаления рекламы в Reels и Shorts:</strong> Выдаление нативных роликов напрямую нарушает условия пользования TikTok и Youtube. Нас бы удалили из Google Chrome Store. Лайфхак: Просто установите расширение-блокировщик рекламы! В комбинации с нашей автопрокруткой — это просто идеально!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Как работает видео PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Это системные комбинации клавиш самого Google Chrome — они работают на <strong>любой открытой вкладке</strong> браузера, даже если вы работаете в другом месте дисплея, а ролик запущен в уголке. Их можно менять напрямую в системном меню расширений Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Скоро"
+   },
+   "pip_label_default": {
+      "message": "на этой платформе"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Функция недоступна для Instagram Reels. Мы работаем над этим."
+   },
+   "pip_maintenance_title": {
+      "message": "PiP для Instagram Reels скоро появится."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Сначала включите автопрокрутку на $PLATFORM$, затем активируйте PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Запустите автопрокрутку для платформы, а затем активируйте PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Сначала включите автопрокрутку"
+   },
+   "pip_ready_text": {
+      "message": "PiP готов на этой странице, автообновление включено!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Следующее видео (PiP)"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Воспроизведение / Пауза"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Предыдущее видео (PiP)"
+   },
+   "pip_shortcuts_header": {
+      "message": "Навигация в режиме окна (PiP)"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Навигация работает, даже если внимание не сфокусировано на текущем окне."
+   },
+   "pip_subtitle": {
+      "message": "Включите автопрокрутку в режиме плавающего окна!"
+   },
+   "pip_support_default": {
+      "message": "Откройте видео и включите PiP здесь"
+   },
+   "pip_support_facebook": {
+      "message": "Откройте Reels и включите PiP здесь"
+   },
+   "pip_support_instagram": {
+      "message": "Откройте Reels и включите PiP здесь"
+   },
+   "pip_support_youtube": {
+      "message": "Откройте видео Shorts и включите PiP здесь"
+   },
+   "pip_title": {
+      "message": "Режим PiP (Картинка в картинке)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Управляйте включением автопрокрутки по платформам"
+   },
+   "platforms_title": {
+      "message": "Платформы"
+   },
+   "refresh_default": {
+      "message": "Мгновенное обнуление активной сессии!"
+   },
+   "refresh_instagram": {
+      "message": "Ожидаем Авто-обновления от Instagram Reels."
+   },
+   "refresh_tiktok": {
+      "message": "Вызывается обновление на сервисе из-под TikTok"
+   },
+   "refresh_youtube": {
+      "message": "Авто-Перезагрузка YouTube Shorts."
+   },
+   "reset_body": {
+      "message": "Вся цифровая выкладка платформы просмотренных вами клипов будет удалена без возврата."
+   },
+   "reset_title": {
+      "message": "Стирание Базы Данных"
+   },
+   "shortcut_customize_btn": {
+      "message": "Настроить"
+   },
+   "shortcut_next_video": {
+      "message": "Следующее видео"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Резкий скачок к следующему ролику вручную"
+   },
+   "shortcut_play_pause": {
+      "message": "Воспроизведение / Пауза"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Запускает или останавливает видеоряд."
+   },
+   "shortcut_press_key": {
+      "message": "Ожидаем вашего клика по кнопке."
+   },
+   "shortcut_prev_video": {
+      "message": "Предыдущее видео"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Перемотать назад к пропущенному ролику"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Полноэкранное управление видео через клавиатуру"
+   },
+   "shortcuts_enable_title": {
+      "message": "Включить горячие клавиши"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Сочетания полностью унифицированы по YouTube Shorts, TikTok, Instagram Reels и Facebook."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Кнопки вкладки</strong> (указаны выше) активны, только когда вы смотрите ролик, и фокус окна направлен именно туда."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Кнопки PiP</strong> (Глобальные) считывают команду, даже если плавающее видео играет свернутым или вы находитесь на другой странице."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Просто кликните по какому-либо полю и <strong>нажмите свою желаемую комбинацию</strong> кнопок. Система ее запомнит."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Умное отключение: комбинации замораживаются во время ввода текста в поисковые строки или поле с комментариями."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Как же работают горячие клавиши?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Работают только тогда, когда активна конкретная поддерживаемая вкладка."
+   },
+   "shortcuts_page_header": {
+      "message": "Клавиши по умолчанию (Вкладка)"
+   },
+   "shortcuts_reset_all": {
+      "message": "Сбросить по умолчанию"
+   },
+   "shortcuts_subtitle": {
+      "message": "Управление воспроизведением при помощи клавиатуры"
+   },
+   "shortcuts_title": {
+      "message": "Горячие клавиши"
+   },
+   "speed_control_subtitle": {
+      "message": "Настройте стандартную скорость воспроизведения видео"
+   },
+   "speed_control_title": {
+      "message": "Контроллер скорости видео"
+   },
+   "speed_label": {
+      "message": "Скор. Воспр."
+   },
+   "speed_normal": {
+      "message": "1× (Обычная)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Добавляйте записи для вращения!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Очистить"
+   },
+   "spinwheel_default_1": {
+      "message": "ТикТок"
+   },
+   "spinwheel_default_2": {
+      "message": "Ролик из Инстаграма"
+   },
+   "spinwheel_default_3": {
+      "message": "Ролики Facebook"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube шорты"
+   },
+   "spinwheel_default_5": {
+      "message": "Прочтите краткое руководство"
+   },
+   "spinwheel_default_6": {
+      "message": "Перерыв"
+   },
+   "spinwheel_duration": {
+      "message": "Продолжительность"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Эпический"
+   },
+   "spinwheel_duration_long": {
+      "message": "Длинный"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Нормальный"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Быстро"
+   },
+   "spinwheel_entries_title": {
+      "message": "Записи"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Добавить новую запись…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Добавляйте или удаляйте записи из списка — колесо обновляется в режиме реального времени."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Нажмите <strong>SPIN</strong> и подождите, пока колесо остановится на случайном знаке."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Победитель отображается с помощью праздничной анимации!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Отрегулируйте продолжительность вращения и включите звуковые эффек��ы с помощью элементов управления под колесом."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Ваши записи, настройки и история победителей сохраняются автоматически."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Как работает колесо вращения?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Еще нет вращений"
+   },
+   "spinwheel_history_title": {
+      "message": "История победителей"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Удалить запись"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Сброс к настройкам по умолчанию"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Звуковые эффекты"
+   },
+   "spinwheel_spin_btn": {
+      "message": "ВРАЩЕНИЕ"
+   },
+   "spinwheel_subtitle": {
+      "message": "Не можете решить, что посмотреть? Пусть колесо решит за вас!"
+   },
+   "spinwheel_title": {
+      "message": "Вращай колесо"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Потрясающий!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Победитель!"
+   },
+   "stats_export_btn": {
+      "message": "Экспорт в CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Импорт данных"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Сбросить статистику"
+   },
+   "stats_subtitle": {
+      "message": "Количество просмотренных роликов и управление данными"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Статистика"
+   },
+   "stats_total_scrolls": {
+      "message": "Всего прокруток"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Автопрокрутка ВЫКЛЮЧЕНА"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Автопрокрутка ВКЛЮЧЕНА"
+   },
+   "status_not_supported": {
+      "message": "Страница не поддерживается"
+   },
+   "status_pip_disabled": {
+      "message": "PiP ВЫКЛЮЧЕН"
+   },
+   "status_pip_enabled": {
+      "message": "PiP ВКЛЮЧЕН"
+   },
+   "status_supported_autoscroll": {
+      "message": "Поддерживается • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Поддерживается • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

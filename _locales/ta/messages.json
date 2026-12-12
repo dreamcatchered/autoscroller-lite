@@ -1,0 +1,353 @@
+{
+   "brand_name": {
+      "message": "ஆட்டோ ஸ்க்ரோல்"
+   },
+   "break_enable_subtitle": {
+      "message": "குறிப்பிட்ட நேரம் முடிவடைந்தவுடன் உங்களுடைய வீடியோ ஸ்க்ரீன் பூட்டப்பட்டு ஓய்வு எடுக்கப்படும்படி செய்யும்."
+   },
+   "break_enable_title": {
+      "message": "இடைவேளையை இயக்கு"
+   },
+   "break_interval_label": {
+      "message": "நேர இடைவெளி (நிமிடங்களில்)"
+   },
+   "break_subtitle": {
+      "message": "அதிக நேரம் தொலைபேசியைப் பார்ப்பதைத் தவிர்க்கவும்"
+   },
+   "break_title": {
+      "message": "இடைவேளை நினைவூட்டல்"
+   },
+   "btn_cancel": {
+      "message": "ரத்துசெய்"
+   },
+   "btn_confirm": {
+      "message": "அழிக்கவும்"
+   },
+   "ext_description": {
+      "message": "YouTube Shorts, TikTok, Instagram மற்றும் Facebook Reels-க்கான தானியங்கு ஸ்க்ரோலிங். படச்சட்டத்தில் படம் (PiP), வேகம், இடைவெளிகள் ஆகியவற்றை நிர்வகிக்கவும்."
+   },
+   "guide_ads_note": {
+      "message": "<strong>விளம்பரங்களைப் பற்றி:</strong> இந்த நீட்டிப்பு வீடியோக்களில் காட்டப்படும் விளம்பரங்களை மறைக்காது, ஏனெனில் அது அத்தளங்களின் விதிகளுக்கு எதிரானது. <br /> <strong>சிறந்த தீர்வு:</strong> விளம்பரங்களை மறைக்க, பிரபலமான AdBlocker-களை நீங்கள் தனியாக நிறுவிக்கொள்ளலாம். இது எங்களுடைய ஆட்டோ-ஸ்க்ரோலுடன் எந்தவிதப் பிரச்சனையும் இல்லாமல் அருமையாக வேலை செய்யும்!"
+   },
+   "guide_how_works": {
+      "message": "<strong>இது எதற்காக, எப்படி வேலை செய்கிறது?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>தனியுரிமை:</strong> நீட்டிப்பு உங்கள் தனிப்பட்ட தகவல்களை எந்தவொரு புற சேவையகத்துக்கும் அனுப்புவதில்லை. உங்களுடைய பழைய கணக்குத் தரவுகள் உங்கள் கணினியிலேயே பாதுகாப்பாகத் தங்குகின்றன."
+   },
+   "guide_step_1": {
+      "message": "1. YouTube Shorts, Facebook, அல்லது TikTok பக்கங்களைத் திறந்து எங்களுடைய நீட்டிப்பைக் கிளிக் செய்து, பொத்தானை ஆன் செய்யவும்."
+   },
+   "guide_step_2": {
+      "message": "2. முக்கிய குறிப்பு: நீங்கள் இப்போது தான் இன்ஸ்டால் (install) செய்திருக்கிறீர்கள் என்றால், நீங்கள் பார்க்கும் வீடியோ பக்கத்தை ரீப்ரெஷ் (Refresh / F5) செய்ய வேண்டும்!"
+   },
+   "guide_subtitle": {
+      "message": "இதை எப்படிப் பயன்படுத்துவது?"
+   },
+   "guide_title": {
+      "message": "1 நிமிட வழிகாட்டி"
+   },
+   "guide_trouble_1": {
+      "message": "1. ஆட்டோ ஸ்க்ரோல் வேலை செய்யவில்லையா? நீங்கள் சரியான வீடியோ பக்கத்தில் (Shorts / Reels) தான் இருக்கிறீர்களா என்பதைத் தெரிந்துகொள்ளவும். பக்கத்தைப் புதுப்பிக்க F5 ஐ பயன்படுத்தவும்."
+   },
+   "guide_trouble_2": {
+      "message": "2. நீங்கள் மிதக்கும் வீடியோவான PiP இலிருந்து இயல்பான YouTube வலைப்பக்கத்திற்கு மாறும்போது, சில நேரங்களில் 'லைக் பொத்தான்கள்' விகாரமாகக் காட்சித்தரும். இதைச் சரிசெய்ய, பக்கத்தைப் புதுப்பிக்க (F5) பொத்தானை அழுத்தினால் போதும்!"
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTok-க்கான PiP பயன்முறையை இயக்கிய பின், உடனே நீட்டிப்புச் சாளரத்தை (Extension popup) மூடிவிடவும். அது தானாகவே இணையதளத்தைப் புதுப்பித்து PiP ஐ செயல்பட வைக்கும்."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>சில பிழைகளும் அவற்றிற்கான தீர்வுகளும்</strong>"
+   },
+   "nav_break_timer": {
+      "message": "இடைவேளை நினைவூட்டல்"
+   },
+   "nav_floating_vid": {
+      "message": "மிதக்கும் வீடியோ"
+   },
+   "nav_platforms": {
+      "message": "தளங்கள்"
+   },
+   "nav_quick_guide": {
+      "message": "விரைவு வழிகாட்டி"
+   },
+   "nav_shortcut_key": {
+      "message": "குறுக்குவழிகள்"
+   },
+   "nav_statistics": {
+      "message": "என் புள்ளிவிவரங்கள்"
+   },
+   "pip_customize_chrome": {
+      "message": "Chrome அமைப்புகளின் மூலம் மாற்றவும்"
+   },
+   "pip_guide_1": {
+      "message": "1. தடங்கலற்ற அனுபவத்திற்கு உங்கள் <strong>இணையத்தின் வேகம்</strong> (Internet Speed) நன்றாக இருக்கும்படி பார்த்துக்கொள்ளவும்."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>YouTube Shorts / Facebook Reels க்கான PiP ஐ ஆன் செய்தல்:</strong> <br /> முதலில் 'ஆட்டோ ஸ்க்ரோல்' இயக்கப்பட்டுள்ளதா என்பதை உறுதிசெய்யவும். பின்பு இந்த PiP பொத்தானைக் கிளிக் செய்யவும்; பிறகு இணையதளம் தானாகப் புதுப்பிக்கப்படுவதற்காக காத்திருக்கவும். வெற்றிகரமாக புதுப்பிக்கப்பட்டவுடன், வலது பக்க மூலையில் ஒரு சிறிய PiP ஐகான் காட்சியளிக்கும் — அதைக் க்ளிக் செய்தால், வீடியோ ஒரு மிதக்கும் ஜன்னலாகத் திரையில் தோன்றும். அந்த ஜன்னலை நீங்கள் எங்கு வேண்டுமானாலும் நகர்த்தலாம்."
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>TikTok க்கான PiP அமைப்பு:</strong> <br /> பொத்தானை இயக்கிய பிறகு, நீட்டிப்பிலிருந்து (Extension) வெளியேறவும். TikTok தளம் தன்னைத் தானே புதுப்பித்துக்கொள்ளும்."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>முக்கிய குறிப்பு (Instagram):</strong> தற்போது Instagram Reels க்கான PiP வேலை நடக்கின்றது."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>YouTube தளத்தில் நீங்கள் PiP யிலிருந்து பழைய திரைக்கு வந்தவுடன் லைக் பொத்தான்கள் மற்றும் லேஅவுட்கள் (layout) சரியாக இல்லையென்றால், வெறுமனே (F5) என்பதை அழுத்திப் பக்கத்தைப் புதுப்பிக்கவும்!</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>இது விளம்பரங்களைத் (Ads) தடை செய்யாது:</strong> விளம்பரங்களை நாங்களே தடை செய்வது Chrome கடையின் விதிமுறைகளுக்கு எதிரானது. <br /> சிறந்த யோசனை: வீடியோக்களில் வரும் விளம்பரங்களை நிறுத்த, பிரபலமான 'Ad-block' நீட்டிப்புகளை உங்கள் கணினியில் பயன்படுத்துங்கள்!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>மிதக்கும் வீடியோ (PiP) என்பதை எப்படி உபயோகிப்பது?</strong>"
+   },
+   "pip_info_note": {
+      "message": "இவை Chrome இன் உலகளாவிய குறுக்குவழிகள் — நீங்கள் <strong>எந்தத் தாவலில் (Tab) வேலை செய்துகொண்டிருந்தாலும்</strong> வீடியோவை இயக்குவதற்கோ அல்லது மாற்றவோ முடியும். இவற்றை, உங்கள் Chrome இன் நீட்டிப்பு அமைப்புகள் (Extension Settings) பக்கத்தில் நேரடியாக மாற்றிக்கொள்ளலாம்."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — விரைவில்"
+   },
+   "pip_label_default": {
+      "message": "இந்தத் தளத்தில்"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "தற்போது இது முழுமையாக ஆதரிக்கப்படவில்லை. இதற்கான தீர்வு விரைவில் வரும்!"
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram-க்கான PiP பயன்முறை தயாராகி வருகிறது."
+   },
+   "pip_notice_desc_platform": {
+      "message": "$PLATFORM$ தளத்தில் ஆட்டோ-ஸ்க்ரோலை ஆன் செய்து, பின்பு PiP-ஐ ஆன் செய்யவும்.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "இந்த தளத்தின் ஆட்டோ ஸ்க்ரோலை இயக்கிய பிறகு PiPஐ இயக்கவும்."
+   },
+   "pip_notice_enable_first": {
+      "message": "முதலில் ஆட்டோ ஸ்க்ரோலை இயக்கவும்"
+   },
+   "pip_ready_text": {
+      "message": "PiP தயாராக உள்ளது, பக்கம் வெற்றிகரமாக புதுப்பிக்கப்பட்டது!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "அடுத்த வீடியோ (PiP)"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "இயக்க / நிறுத்த (PiP)"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "முந்தைய வீடியோ (PiP)"
+   },
+   "pip_shortcuts_header": {
+      "message": "பிக்சர்-இன்-பிக்சர் (PiP) குறுக்குவழிகள்"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "இவை மற்ற ஏதேனும் வேலையைச் செய்யும்போதும்கூட பின்னணியில் இருந்து வேலை செய்யும்."
+   },
+   "pip_subtitle": {
+      "message": "மிதக்கும் வீடியோவில் ஆட்டோ ஸ்க்ரோலுடன் காணுங்கள்!"
+   },
+   "pip_support_default": {
+      "message": "வீடியோக்களை PiP திரைக்கு மாற்றலாம்"
+   },
+   "pip_support_facebook": {
+      "message": "Facebook Reels-ல் PiP ஐ இயக்கவும்"
+   },
+   "pip_support_instagram": {
+      "message": "Instagram Reels-ல் PiP ஐ இயக்கவும்"
+   },
+   "pip_support_youtube": {
+      "message": "Shorts பக்கத்தில் PiP ஐ இங்கு இயக்கலாம்"
+   },
+   "pip_title": {
+      "message": "பிக்சர்-இன்-பிக்சர் (PiP) பயன்முறை"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "நீங்கள் ஸ்க்ரோல் செய்ய வேண்டிய தளங்களை நிர்வகிக்கவும்"
+   },
+   "platforms_title": {
+      "message": "சமூக தளங்கள்"
+   },
+   "refresh_default": {
+      "message": "பக்கத்தைப் புதுப்பிக்கிறது."
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels-ஐப் புதுப்பிக்கிறது."
+   },
+   "refresh_tiktok": {
+      "message": "TikTok தளத்தைப் புதுப்பிக்கிறது."
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shorts ஐப் புதுப்பிக்கிறது."
+   },
+   "reset_body": {
+      "message": "இதைச் செய்வதன்மூலம், உங்களுடைய இதுவரை நீங்கள் பார்த்த வீடியோவுகளின் எண்ணிக்கை முற்றிலுமாக அழிக்கப்பட்டுவிடும்."
+   },
+   "reset_title": {
+      "message": "உங்கள் தரவுகளை அழிப்பது"
+   },
+   "shortcut_customize_btn": {
+      "message": "திருத்துக"
+   },
+   "shortcut_next_video": {
+      "message": "அடுத்த வீடியோ"
+   },
+   "shortcut_next_video_desc": {
+      "message": "உடனடியாக அடுத்த வீடியோவுக்குத் தாவிச் செல்லலாம்"
+   },
+   "shortcut_play_pause": {
+      "message": "இயக்க / நிறுத்த (Play / Pause)"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "தற்போதைய வீடியோவை இயக்குகிறது அல்லது நிறுத்துகிறது."
+   },
+   "shortcut_press_key": {
+      "message": "இப்போது, கீபோர்டில் உங்களின் விருப்பமான பொத்தானை அழுத்தவும்."
+   },
+   "shortcut_prev_video": {
+      "message": "முந்தைய வீடியோ"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "நீங்கள் இதற்குமுன் பார்த்த வீடியோவிற்குச் செல்லலாம்"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "பொத்தான்களைப் பயன்படுத்தி வீடியோவை இயக்கவோ, நிறுத்தவோ முடியும்."
+   },
+   "shortcuts_enable_title": {
+      "message": "குறுக்குவழிகளை இயக்குக"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. YouTube Shorts, TikTok மற்றும் Facebook ஆகிய அனைத்துத் தளங்களிலும் இக்குறுக்குவழிகள் ஒரே மாதிரியாகச் செயல்படும்."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>பக்கம் சார்ந்த பொத்தான்கள்</strong> நீங்கள் அந்தத் தளத்தில் மட்டுமே முழுமையாகச் செயல்படும்."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP குறுக்குவழிகள்:</strong> வீடியோ ஒரு மிதக்கும் ஜன்னலில் ஓடும்போது, நீங்கள் வேறொரு இணையப்பக்கத்தில் செய்தித்தாள்களை வாசித்துக்கொண்டிருந்தாலும்கூட இது வேலை செய்யும்."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. உங்களுக்கு விருப்பமான பொத்தானை அமைக்க, கொடுக்கப்பட்ட பெட்டிக்குள் கிளிக் செய்து, பின்பு <strong>உங்கள் கீபோர்டில் ஏதேனும் ஒரு பொத்தானை அழுத்தவும்!</strong>"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. அறிவார்ந்த அமைப்பு: நீங்கள் கருத்துகளைத் (comments) தட்டச்சு செய்யும்போது அல்லது தேடலில் (Search bar) ஏதேனும் எழுதும்போது, குறுக்குவழிகள் தொந்தரவு தராமல் தானாகவே நிறுத்தப்படும்."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>குறுக்குவழிப் பொத்தான்கள் எப்படி வேலை செய்கின்றன?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "இணையதளத்தை உபயோகிக்கும்போது, இக்குறுக்குவழிகள் நேரடியாக வேலை செய்யும்."
+   },
+   "shortcuts_page_header": {
+      "message": "பக்கம் சார்ந்த பொத்தான்கள்"
+   },
+   "shortcuts_reset_all": {
+      "message": "இயல்பான நிலைக்குக் கொண்டுவா"
+   },
+   "shortcuts_subtitle": {
+      "message": "எளிதாக கீபோர்டைப் பயன்படுத்தி வீடியோக்களைக் கட்டுப்படுத்தவும்"
+   },
+   "shortcuts_title": {
+      "message": "கீபோர்டு குறுக்குவழிகள் (Shortcuts)"
+   },
+   "speed_control_subtitle": {
+      "message": "உங்களுக்குப் பிடித்த வீடியோக்களின் வேகத்தை மாற்றவும்"
+   },
+   "speed_control_title": {
+      "message": "வேகக் கட்டுப்படுத்தி"
+   },
+   "speed_label": {
+      "message": "வேகம்"
+   },
+   "speed_normal": {
+      "message": "இயல்பான வேகம் (1×)"
+   },
+   "stats_export_btn": {
+      "message": "CSV வடிவத்தில் பதிவிறக்கவும்"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "பழைய தரவுகளைப் பதிவேற்றவும்"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "அனைத்தையும் அழிக்கவும்"
+   },
+   "stats_subtitle": {
+      "message": "ஒவ்வொரு தளத்திலும் செலவிடப்படும் நேரம்"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "உங்களுடைய தகவல்கள்"
+   },
+   "stats_total_scrolls": {
+      "message": "மொத்த வீடியோக்கள்"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "தானாக உருட்டுதல்: OFF"
+   },
+   "status_autoscroll_enabled": {
+      "message": "தானாக உருட்டுதல்: ON"
+   },
+   "status_not_supported": {
+      "message": "இப்பக்கம் ஆதரிக்கப்படவில்லை"
+   },
+   "status_pip_disabled": {
+      "message": "PiP செயல்நிறுத்தப்பட்டது"
+   },
+   "status_pip_enabled": {
+      "message": "PiP செயல்படுத்தப்பட்டது"
+   },
+   "status_supported_autoscroll": {
+      "message": "இப்பக்கத்தில் • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "இங்கு • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

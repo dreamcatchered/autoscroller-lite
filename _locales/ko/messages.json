@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "설정된 시간 이후 휴식을 위해 Reels 화면을 차단합니다."
+   },
+   "break_enable_title": {
+      "message": "휴식 알림 켜기"
+   },
+   "break_interval_label": {
+      "message": "알림 간격 (분)"
+   },
+   "break_subtitle": {
+      "message": "휴식 알림 및 비디오 속도 조절 설정"
+   },
+   "break_title": {
+      "message": "휴식 설정"
+   },
+   "btn_cancel": {
+      "message": "취소"
+   },
+   "btn_confirm": {
+      "message": "확인"
+   },
+   "ext_description": {
+      "message": "YouTube 쇼츠, 틱톡, 인스타그램 및 페이스북 릴스를 자동 스크롤합니다. PiP 시청, 비디오 속도 조절 및 휴식 타이머 포함"
+   },
+   "guide_ads_note": {
+      "message": "<strong>참고:</strong> 기본 광고를 제거하면 유투브, 틱톡 및 인스타그램 정책을 위반하게 되어 도구가 삭제될 수 있기 때문에 어느 플랫폼에서도 Reels 및 Shorts용 광고 없는 기능을 사용할 수 없습니다. <br /> <strong>팁:</strong> 최고의 경험을 위해 저희 확장 프로그램과 함께 AdBlocker를 사용하세요. 그렇게 매끄러운 자동 스크롤링의 행복을 경험할 수 있습니다!"
+   },
+   "guide_how_works": {
+      "message": "<strong>이 확장 프로그램은 어떻게 작동하나요?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>개인정보 보호:</strong> 모든 데이터는 사용자 기기에 로컬로 보관되며 크롬 계정과만 동기화됩니다. 외부 서버도 없고, 데이터 수집도 없습니다."
+   },
+   "guide_step_1": {
+      "message": "1. 지원되는 페이지/URL을 열고 플랫폼의 자동 스크롤을 켭니다."
+   },
+   "guide_step_2": {
+      "message": "2. 기능을 켠 후 페이지를 한 번 새로 고침하여 초기화합니다."
+   },
+   "guide_step_3": {
+      "message": "3. 비디오 시청 향상 (선택 사항): 플로팅 비디오 탭에서 화면 속 화면(PiP)을 켜고 PiP 창 내에서 자동 스크롤을 즐기세요. PiP 창은 원하는 대로 드래그하거나 크기를 조절할 수 있습니다."
+   },
+   "guide_subtitle": {
+      "message": "1분 이내에 시작하세요"
+   },
+   "guide_title": {
+      "message": "빠른 가이드"
+   },
+   "guide_trouble_1": {
+      "message": "1. 자동 스크롤이 작동하지 않으면 올바른 Shorts/Reels URL/페이지에 있는지 확인하고 새로 고침하십시오."
+   },
+   "guide_trouble_2": {
+      "message": "2. PiP 창에서 돌아온 후 YT Shorts에서 깜박이는 아이콘이 보이면 페이지를 새로고침 하여 문제를 해결하십시오. 이는 YouTube의 통제이며 당사 스크립트 범위를 벗어납니다."
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTok에서 PiP 모드를 활성화하려면: 기능을 켜고 팝업 인터페이스를 닫고 페이지 자동 새로고침을 기다린 후, 설정을 완료하기 위해 인터페이스를 다시 실행합니다."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>문제 해결</strong>"
+   },
+   "nav_break_timer": {
+      "message": "휴식 타이머"
+   },
+   "nav_floating_vid": {
+      "message": "플로팅 비디오"
+   },
+   "nav_platforms": {
+      "message": "플랫폼"
+   },
+   "nav_quick_guide": {
+      "message": "빠른 가이드"
+   },
+   "nav_shortcut_key": {
+      "message": "단축키"
+   },
+   "nav_statistics": {
+      "message": "내 통계"
+   },
+   "pip_customize_chrome": {
+      "message": "Chrome 설정에서 맞춤 설정"
+   },
+   "pip_guide_1": {
+      "message": "1. 버퍼링 없이 화면 속 화면 기능을 사용할 수 있도록 <strong>인터넷 속도</strong>가 충분한지 확인하세요."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>YouTube Shorts 또는 Facebook Reels에서 PiP 모드를 활성화하려면:</strong> <br /> 먼저 해당 플랫폼에서 자동 스크롤이 켜져 있는지 확인하세요. 그런 다음 기능을 켜고 페이지가 자동으로 새로 고쳐질 때까지 기다립니다. 새로 고침 후 우측 상단에 PiP 아이콘이 표시되며, 클릭하여 창을 엽니다. 원하는 대로 PiP 창을 드래그하거나 크기를 조정할 수 있습니다. 이제 PiP 모드에서 자동 스크롤을 즐기세요!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>TikTok에서 PiP 모드를 활성화하려면:</strong> <br /> 기능을 켜고, 팝업 인터페이스를 닫고, 페이지를 새로 고친 다음, 설정을 완료하기 위해 인터페이스를 다시 엽니다."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>곧 추가됨: 인스타그램에서의 화면 속 화면 기능.</strong> 현재 Instagram Reels에는 제공되지 않습니다."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>PiP 창에서 돌아온 후, 특히 YT Shorts에서 깜박이는 아이콘이 보인다면 YouTube Shorts 페이지를 새로고침 하세요.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>어느 플랫폼에서도 Reels 및 Shorts용 광고 없는 기능은 제공되지 않습니다:</strong> 기본 광고를 제거하면 유투브, 틱톡 및 인스타그램 정책을 위반하게 되어 당사 도구가 삭제될 수 있습니다. 팁: 최상의 경험을 위해 저희 확장 프로그램과 함께 AdBlocker를 사용하세요. 그렇게 중단 없이 매끄러운 자동 스크롤을 즐길 수 있습니다!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>PiP는 어떻게 작동하나요?</strong>"
+   },
+   "pip_info_note": {
+      "message": "이 단축키는 크롬 브라우저 수준 인터페이스입니다 — PiP 창이 활성화되어 있을 때도, <strong>모든 탭</strong>에서 작동하게 됩니다. 크롬의 확장 프로그램 단축키 설정에서 맞춤 설정하실 수 있습니다."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — 곧 지원 예정"
+   },
+   "pip_label_default": {
+      "message": "현재 플랫폼"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reels용 PiP를 일시적으로 사용할 수 없습니다. 현재 작업 중입니다."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP 기능은 곧 지원될 예정입니다."
+   },
+   "pip_notice_desc_platform": {
+      "message": "$PLATFORM$ 자동 스크롤을 켠 다음 PiP를 활성화하세요.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "이 플랫폼에서 자동 스크롤을 켠 다음 PiP를 활성화하세요."
+   },
+   "pip_notice_enable_first": {
+      "message": "먼저 자동 스크롤을 켜세요"
+   },
+   "pip_ready_text": {
+      "message": "이 페이지에서 PiP 준비 완료, 자동 새로 고침이 켜졌습니다!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "다음 비디오"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "재생 / 일시정지"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "이전 비디오"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP 모드 단축키"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "PiP 창이 활성화되어 있을 때도 작동합니다"
+   },
+   "pip_subtitle": {
+      "message": "화면 속 화면 모드에서 자동 스크롤을 켜고 즐기세요!"
+   },
+   "pip_support_default": {
+      "message": "비디오를 열고 여기서 PiP를 켜세요"
+   },
+   "pip_support_facebook": {
+      "message": "Reels 비디오를 열고 여기서 PiP를 켜세요"
+   },
+   "pip_support_instagram": {
+      "message": "Reels 비디오를 열고 여기서 PiP를 켜세요"
+   },
+   "pip_support_youtube": {
+      "message": "Shorts 비디오를 열고 여기서 PiP를 켜세요"
+   },
+   "pip_title": {
+      "message": "PiP 모드"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "각 플랫폼의 자동 스크롤 설정을 관리하세요"
+   },
+   "platforms_title": {
+      "message": "플랫폼"
+   },
+   "refresh_default": {
+      "message": "페이지가 자동 새로 고침됨"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels 페이지가 자동 새로 고침됨"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok 페이지가 자동 새로 고침됨"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shorts 페이지가 자동 새로 고침됨"
+   },
+   "reset_body": {
+      "message": "이 작업은 모든 플랫폼의 누적 및 일일 데이터 수를 영구적으로 삭제합니다."
+   },
+   "reset_title": {
+      "message": "통계를 초기화하시겠습니까?"
+   },
+   "shortcut_customize_btn": {
+      "message": "맞춤 설정"
+   },
+   "shortcut_next_video": {
+      "message": "다음 비디오"
+   },
+   "shortcut_next_video_desc": {
+      "message": "피드에서 다음 릴스 또는 쇼츠로 스킵"
+   },
+   "shortcut_play_pause": {
+      "message": "재생 / 일시정지"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "현재 릴스 또는 쇼츠 재생 토글"
+   },
+   "shortcut_press_key": {
+      "message": "키를 누르세요…"
+   },
+   "shortcut_prev_video": {
+      "message": "이전 비디오"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "피드에서 이전 릴스 또는 쇼츠로 이동"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "모든 플랫폼에서 키보드로 비디오 제어"
+   },
+   "shortcuts_enable_title": {
+      "message": "단축키 켜기"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. 지원되는 모든 플랫폼(YouTube Shorts, TikTok, Instagram Reels 및 Facebook Reels)에서 단축키가 작동합니다."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>페이지 단축키</strong> (상단)는 탭이 활성화되어 있을 때 작동합니다."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP 단축키</strong>는 PiP 창이 초점을 맞추거나 다른 탭에 있을 때도 작동합니다."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. 위의 빈 키 박스를 클릭하여 <strong>새 단축키를 기록</strong>하고 원하는 키 조합을 누르십시오."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. 검색 창, 댓글 창 또는 텍스트 입력 영역에 입력할 때는 단축키가 비활성화됩니다."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>단축키는 어떻게 작동하나요?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "플랫폼 탭이 활성화되어 있을 때 작동하며, 즉 플랫폼에 대한 자동 스크롤을 먼저 켜야 합니다."
+   },
+   "shortcuts_page_header": {
+      "message": "페이지 단축키"
+   },
+   "shortcuts_reset_all": {
+      "message": "모두 기본값으로 초기화"
+   },
+   "shortcuts_subtitle": {
+      "message": "키보드 단축키로 비디오 재생 제어"
+   },
+   "shortcuts_title": {
+      "message": "단축키"
+   },
+   "speed_control_subtitle": {
+      "message": "자동 스크롤되는 비디오의 기본 속도 조절"
+   },
+   "speed_control_title": {
+      "message": "비디오 속도 제어"
+   },
+   "speed_label": {
+      "message": "속도"
+   },
+   "speed_normal": {
+      "message": "1× (보통)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "회전할 항목을 추가하세요!"
+   },
+   "spinwheel_clear_history": {
+      "message": "지우기"
+   },
+   "spinwheel_default_1": {
+      "message": "틱톡"
+   },
+   "spinwheel_default_2": {
+      "message": "인스타그램 릴"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook 릴"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube 반바지"
+   },
+   "spinwheel_default_5": {
+      "message": "빠른 가이드 읽기"
+   },
+   "spinwheel_default_6": {
+      "message": "휴식"
+   },
+   "spinwheel_duration": {
+      "message": "기간"
+   },
+   "spinwheel_duration_epic": {
+      "message": "에픽"
+   },
+   "spinwheel_duration_long": {
+      "message": "긴"
+   },
+   "spinwheel_duration_normal": {
+      "message": "보통"
+   },
+   "spinwheel_duration_quick": {
+      "message": "빨리"
+   },
+   "spinwheel_entries_title": {
+      "message": "참가작"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "새 항목 추가."
+   },
+   "spinwheel_guide_1": {
+      "message": "1. 목록에서 항목을 추가하거나 제거합니다. 휠은 실시간으로 업데이트됩니다."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. <strong>SPIN</strong>을 누르고 무작위 진입 시 바퀴가 멈출 때까지 기다립니다."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. 우승자는 축하 애니메이션으로 표시됩니다!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. 휠 아래 컨트롤을 사용하여 회전 시간을 조정하고 사운드 효과를 전환합니다."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. 귀하의 응모, 설정 및 당첨 내역이 자동으로 저장됩니다."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>휠 돌리기 기능은 어떻게 작동하나요?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "아직 스핀이 없습니다"
+   },
+   "spinwheel_history_title": {
+      "message": "우승자 기록"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "항목 제거"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "기본값으로 재설정"
+   },
+   "spinwheel_sound_effects": {
+      "message": "음향 효과"
+   },
+   "spinwheel_spin_btn": {
+      "message": "스핀"
+   },
+   "spinwheel_subtitle": {
+      "message": "무엇을 볼지 결정할 수 없나요? 바퀴가 당신을 위해 결정하게 해주세요!"
+   },
+   "spinwheel_title": {
+      "message": "룰렛 돌리기"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "엄청난!"
+   },
+   "spinwheel_winner_label": {
+      "message": "우승자!"
+   },
+   "stats_export_btn": {
+      "message": "CSV 내보내기"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "데이터 가져오기"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "통계 초기화"
+   },
+   "stats_subtitle": {
+      "message": "스크롤 수 및 데이터 관리"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "통계"
+   },
+   "stats_total_scrolls": {
+      "message": "총 스크롤 수"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "자동 스크롤 꺼짐"
+   },
+   "status_autoscroll_enabled": {
+      "message": "자동 스크롤 켜짐"
+   },
+   "status_not_supported": {
+      "message": "이 페이지에서는 지원되지 않습니다"
+   },
+   "status_pip_disabled": {
+      "message": "PiP 꺼짐"
+   },
+   "status_pip_enabled": {
+      "message": "PiP 켜짐"
+   },
+   "status_supported_autoscroll": {
+      "message": "여기서 지원됨 • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "여기서 지원됨 • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

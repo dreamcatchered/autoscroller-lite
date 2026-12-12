@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Užblokuoti Reels ekraną pertraukai po nustatyto laiko tarpo."
+   },
+   "break_enable_title": {
+      "message": "Įjungti pertraukų priminimus"
+   },
+   "break_interval_label": {
+      "message": "Priminimo intervalas (minutėmis)"
+   },
+   "break_subtitle": {
+      "message": "Nustatykite pertraukų priminimus ir vaizdo greičio kontrolę"
+   },
+   "break_title": {
+      "message": "Pertraukų nustatymai"
+   },
+   "btn_cancel": {
+      "message": "Atšaukti"
+   },
+   "btn_confirm": {
+      "message": "Patvirtinti"
+   },
+   "ext_description": {
+      "message": "Automatinis slinkimas per YouTube Shorts, TikTok, Instagram ir Facebook Reels. Žiūrėkite per PiP, valdykite greitį ir pertraukų laikmatį"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Pastaba:</strong> Nėra jokios funkcijos be skelbimų Reels ir Shorts nė vienoje platformoje, nes gimtųjų skelbimų pašalinimas pažeistų bendrovių YouTube, TikTok ir Instagram taisykles, dėl ko mūsų įrankis galėtų būti pašalintas. <br /> <strong>Patarimas:</strong> Geriausiai patirčiai kartu su mūsų plėtiniu naudokite AdBlocker. Taip galėsite džiaugtis sklandžiu ir nepertraukiamu slinkimu!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Kaip veikia šis plėtinys?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privatumas:</strong> Visi jūsų duomenys lieka lokaliai jūsų įrenginyje ir sinchronizuojami tik su jūsų Chrome paskyra. Jokių išorinių serverių, jokio duomenų rinkimo."
+   },
+   "guide_step_1": {
+      "message": "1. Atidarykite palaikomą puslapį/URL ir įjunkite automatinį slinkimą toms platformoms."
+   },
+   "guide_step_2": {
+      "message": "2. Aktyvavus, vieną kartą atnaujinkite puslapį, kad jis būtų inicijuotas."
+   },
+   "guide_step_3": {
+      "message": "3. Vaizdo įrašų žiūrėjimo patobulinimas (pasirenkama): Slankaus vaizdo įrašo skirtuke įjunkite Vaizdas vaizde režimą (PiP) ir mėgaukitės automatiniu slinkimu PiP lange. PiP langą galite vilkti arba keisti jo dydį pagal savo pageidavimus."
+   },
+   "guide_subtitle": {
+      "message": "Pradėkite greičiau nei per minutę"
+   },
+   "guide_title": {
+      "message": "Trumpas vadovas"
+   },
+   "guide_trouble_1": {
+      "message": "1. Jei automatinis slinkimas neveikia, įsitikinkite, kad esate teisingame Shorts/Reels puslapyje ir atnaujinkite naršyklę."
+   },
+   "guide_trouble_2": {
+      "message": "2. Jei grįžę iš PiP lango matote mirksinčias piktogramas YT Shorts svetainėje, atnaujinkite puslapį. Tai priklauso nuo YouTube ir nepriklauso nuo mūsų kodo kontrolės."
+   },
+   "guide_trouble_3": {
+      "message": "3. Norėdami įjungti PiP režimą TikTok svetainėje: įjunkite funkciją, uždarykite iššokantįjį langą, palaukite, kol puslapis automatiškai atsinaujins, tada atidarykite sąsają iš naujo, kad užbaigtumėte sąranką."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Sutrikimų šalinimas</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Pertraukos laikmatis"
+   },
+   "nav_floating_vid": {
+      "message": "Slankusis vaizdo įrašas"
+   },
+   "nav_platforms": {
+      "message": "Platformos"
+   },
+   "nav_quick_guide": {
+      "message": "Trumpas vadovas"
+   },
+   "nav_shortcut_key": {
+      "message": "Spartieji klavišai"
+   },
+   "nav_statistics": {
+      "message": "Mano statistika"
+   },
+   "pip_customize_chrome": {
+      "message": "Pritaikykite Chrome nustatymuose"
+   },
+   "pip_guide_1": {
+      "message": "1. Įsitikinkite, kad jūsų <strong>interneto greitis</strong> yra pakankamas, kad galėtumėte naudotis Vaizdas vaizde funkcija be strigimų."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Norėdami įjungti PiP režimą YouTube Shorts ar Facebook Reels:</strong> <br /> Pirmiausia įsitikinkite, kad automatiniu slinkimas būtų įjungtas toje platformoje. Tada įjunkite šią funkciją ir palaukite, kol puslapis automatiškai atsinaujins. Po atnaujinimo viršutiniame dešiniajame kampe pamatysite PiP piktogramą; spustelėkite ją, kad atidarytumėte langą. Tuomet galėsite vilkti arba keisti PiP lango dydį, kaip jums patinka. Dabar mėgaukitės automatiniu slinkimu PiP režime!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Norėdami įjungti PiP režimą TikTok:</strong> <br /> Įjunkite funkciją, uždarykite iššokantįjį langą, atnaujinkite puslapį, o tada vėl atidarykite sąsają, kad užbaigtumėte sąranką."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Jau greitai pasirodys: Vaizdas vaizde funkcija Instagram platformoje.</strong> Šiuo metu nepasiekiama Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Jei grįžę iš PiP lango pastebėsite mirksinčias piktogramas, ypač YT Shorts, atnaujinkite YouTube Shorts puslapį.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Nėra jokios funkcijos be skelbimų Reels ir Shorts nė vienoje platformoje:</strong> Gimtųjų skelbimų pašalinimas pažeistų YouTube, TikTok ir Instagram taisykles, dėl ko mūsų įrankis galėtų būti pašalintas. Patarimas: Noredami geriausios patirties, kartu su mūsų plėtiniu naudokite AdBlocker. Taip galėsite džiaugtis sklandžiu slinkimu be pertraukų!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Kaip veikia PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Tai yra naršyklės lygio spartieji klavišai, veikiantys per Chrome — jie veikia iš <strong>bet kurio skirtuko</strong>, net kai rodomas PiP langas. Juos galite pritaikyti Chrome plėtinių sparčiųjų klavišų nustatymuose."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Jau greitai"
+   },
+   "pip_label_default": {
+      "message": "šioje platformoje"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reels PiP laikinai nepasiekiamas. Mes ties tuo dirbame."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP pasirodys greitai."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Įjunkite $PLATFORM$ automatinį slinkimą, tada aktyvuokite PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Įjunkite šios platformos automatinį slinkimą, tada aktyvuokite PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Pirmiausia įjunkite automatinį slinkimą"
+   },
+   "pip_ready_text": {
+      "message": "PiP paruoštas šiame puslapyje, automatinis atnaujinimas įjungtas!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Kitas vaizdo įrašas"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Paleisti / Sustabdyti"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Ankstesnis vaizdo įrašas"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP režimo spartieji klavišai"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Jie veikia net ir tada, kai PiP langas yra aktyvus"
+   },
+   "pip_subtitle": {
+      "message": "Įjunkite automatinį slinkimą vaizdo vaizde režime ir mėgaukitės!"
+   },
+   "pip_support_default": {
+      "message": "Atidarykite vaizdo įrašą ir įjunkite PiP čia"
+   },
+   "pip_support_facebook": {
+      "message": "Atidarykite Reels vaizdo įrašą ir įjunkite PiP čia"
+   },
+   "pip_support_instagram": {
+      "message": "Atidarykite Reels vaizdo įrašą ir įjunkite PiP čia"
+   },
+   "pip_support_youtube": {
+      "message": "Atidarykite Shorts vaizdo įrašą ir įjunkite PiP čia"
+   },
+   "pip_title": {
+      "message": "PiP režimas"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Tvarkykite automatinio slinkimo nustatymus skirtingoms platformoms"
+   },
+   "platforms_title": {
+      "message": "Platformos"
+   },
+   "refresh_default": {
+      "message": "Atsinaujina puslapis"
+   },
+   "refresh_instagram": {
+      "message": "Atsinaujina Instagram Reels puslapis"
+   },
+   "refresh_tiktok": {
+      "message": "Atsinaujina TikTok puslapis"
+   },
+   "refresh_youtube": {
+      "message": "Atsinaujina YouTube Shorts puslapis"
+   },
+   "reset_body": {
+      "message": "Tai ištrins bendrąjį ir kasdienį slinkimų skaičių visoms platformoms."
+   },
+   "reset_title": {
+      "message": "Išvalyti statistiką?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Pritaikyti"
+   },
+   "shortcut_next_video": {
+      "message": "Kitas vaizdo įrašas"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Pereiti prie kito vaizdo įrašo sraute"
+   },
+   "shortcut_play_pause": {
+      "message": "Paleisti / Sustabdyti"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Perjungti dabartinio Reel ar Short atkūrimą"
+   },
+   "shortcut_press_key": {
+      "message": "Paspauskite klavišą…"
+   },
+   "shortcut_prev_video": {
+      "message": "Ankstesnis vaizdo įrašas"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Pereiti prie ankstesnio vaizdo įrašo"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Valdykite vaizdo įrašus klaviatūra visose platformose"
+   },
+   "shortcuts_enable_title": {
+      "message": "Įjungti sparčiuosius klavišus"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Spartieji klavišai veikia visose palaikomose platformose — YouTube Shorts, TikTok, Instagram Reels ir Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Puslapio spartieji klavišai</strong> (viršuje) veikia, kai skirtukas yra aktyvintas."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP spartieji klavišai</strong> veikia net tada, kai PiP langas yra aktyvus arba kai esate kitame skirtuke."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Spustelėkite bet kurį aukščiau esantį klavišų laukelį, kad <strong>užfiksuotumėte naują spartųjį klavišą</strong>, tada paspauskite norimą klavišų kombinaciją."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Spartieji klavišai neveikia, kai vedate tekstą į paieškos juostas, komentarus ar kitus įvedimo laukus."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Kaip veikia spartieji klavišai?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Jie veikia, kai platformos skirtukas yra aktyvus, o tai reiškia, kad pirmiausia turite įjungti tos platformos automatinį slinkimą."
+   },
+   "shortcuts_page_header": {
+      "message": "Puslapio spartieji klavišai"
+   },
+   "shortcuts_reset_all": {
+      "message": "Atstatyti numatytuosius"
+   },
+   "shortcuts_subtitle": {
+      "message": "Valdykite vaizdo įrašų atkūrimą klaviatūra"
+   },
+   "shortcuts_title": {
+      "message": "Spartieji klavišai"
+   },
+   "speed_control_subtitle": {
+      "message": "Sureguliuokite numatytąjį automatiškai slenkamų vaizdo įrašų greitį"
+   },
+   "speed_control_title": {
+      "message": "Vaizdo greičio valdymas"
+   },
+   "speed_label": {
+      "message": "Greitis"
+   },
+   "speed_normal": {
+      "message": "1× (Normalus)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Pridėkite įrašų, kad suktumėte!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Išvalyti"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "„Facebook“ ritės"
+   },
+   "spinwheel_default_4": {
+      "message": "„YouTube“ šortai"
+   },
+   "spinwheel_default_5": {
+      "message": "Skaitykite trumpąjį vadovą"
+   },
+   "spinwheel_default_6": {
+      "message": "Pertrauka"
+   },
+   "spinwheel_duration": {
+      "message": "Trukmė"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epas"
+   },
+   "spinwheel_duration_long": {
+      "message": "Ilgas"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normalus"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Greitai"
+   },
+   "spinwheel_entries_title": {
+      "message": "Įrašai"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Pridėti naują įrašą…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Pridėkite arba pašalinkite įrašus iš sąrašo – ratas atnaujinamas realiuoju laiku."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Paspauskite <strong>SPIN</strong> ir palaukite, kol ratas sustos atsitiktinai įvedus."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Laimėtojas rodomas su šventės animacija!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Sureguliuokite sukimosi trukmę ir perjunkite garso efektus naudodami valdiklius po ratuku."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Jūsų įrašai, nustatymai ir nugalėtojų istorija išsaugomi automatiškai."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Kaip veikia „Spin the Wheel“?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Dar nėra sukimų"
+   },
+   "spinwheel_history_title": {
+      "message": "Nugalėtojų istorija"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Pašalinti įrašą"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Atstatyti į numatytuosius nustatymus"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Garso efektai"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SUKIMAS"
+   },
+   "spinwheel_subtitle": {
+      "message": "Negalite nuspręsti, ką žiūrėti? Leiskite ratui nuspręsti už jus!"
+   },
+   "spinwheel_title": {
+      "message": "Sukite ratą"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Nuostabu!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Nugalėtojas!"
+   },
+   "stats_export_btn": {
+      "message": "Eksportuoti į CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Importuoti duomenis"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Išvalyti statistiką"
+   },
+   "stats_subtitle": {
+      "message": "Slinkimų skaičius ir duomenų tvarkymas"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistika"
+   },
+   "stats_total_scrolls": {
+      "message": "Iš viso slinkimų"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Automatinis slinkimas išjungtas"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Automatinis slinkimas įjungtas"
+   },
+   "status_not_supported": {
+      "message": "Nepalaikoma šiame puslapyje"
+   },
+   "status_pip_disabled": {
+      "message": "PiP išjungtas"
+   },
+   "status_pip_enabled": {
+      "message": "PiP įjungtas"
+   },
+   "status_supported_autoscroll": {
+      "message": "Palaikoma čia • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Palaikoma čia • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

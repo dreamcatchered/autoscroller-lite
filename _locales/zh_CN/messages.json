@@ -1,0 +1,356 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "达到设定的时间间隔后，锁定 Reels 屏幕强制休息。"
+   },
+   "break_enable_title": {
+      "message": "开启休息提醒"
+   },
+   "break_interval_label": {
+      "message": "提醒间隔（分钟）"
+   },
+   "break_subtitle": {
+      "message": "设置休息提醒并控制视频速度"
+   },
+   "break_title": {
+      "message": "休息设置"
+   },
+   "btn_cancel": {
+      "message": "取消"
+   },
+   "btn_confirm": {
+      "message": "确认"
+   },
+   "ext_description": {
+      "message": "在 YouTube Shorts、TikTok、Instagram 和 Facebook Reels 上自动滚动。支持画中画 (PiP) 观看、视频速度控制和休息提醒定时器。"
+   },
+   "guide_ads_note": {
+      "message": "<strong>请注意：</strong> 出于不违背服务条款的立场此插件不会移除原生的那些内置广告，否则会被平台警告下架。 <br /> <strong>使用诀窍：</strong> 最聪明的做法就是给浏览器同时装一个正规的广告过滤扩展插件 (AdBlocker)。双重合作让您拥有干净顺滑的全自动刷片体验！"
+   },
+   "guide_how_works": {
+      "message": "<strong>这个扩展程序是怎么工作的？</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>隐私说明：</strong> 扩展不会采集数据，所有日常配置仅通过您自己的 Chrome 账户安全同步存在本地。"
+   },
+   "guide_step_1": {
+      "message": "1. 开启一个视频平台（例如 Shorts 或 TikTok）然后打上自动滚动。"
+   },
+   "guide_step_2": {
+      "message": "2. 当扩展开启后，顺手刷新一下您所在的视频页面以便让代码生效。"
+   },
+   "guide_step_3": {
+      "message": "3. 获得更好的多任务体验（可选）：在悬浮视频分类中点一下触发画中画，然后一边做其他事一边享受小窗视频播放与自动切换！"
+   },
+   "guide_subtitle": {
+      "message": "只需不到一分钟即可完成配置"
+   },
+   "guide_title": {
+      "message": "快速上手指南"
+   },
+   "guide_trouble_1": {
+      "message": "1. 自动滚动没有触发吗？先确定浏览器网址是不是真在 Shorts/Reels里头，并且按 F5 刷新页面。"
+   },
+   "guide_trouble_2": {
+      "message": "2. 关闭画中画回到网页（YouTube尤为明显）发现心形点赞图标变形？请立马利用浏览器的刷新能力复原它，这是视频官方自带的小毛病。"
+   },
+   "guide_trouble_3": {
+      "message": "3. 在 TikTok 使用画中画：先触发按扭，关掉扩展界面，等待页面刷新，刷新完再点界面进入配置。"
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>故障排查</strong>"
+   },
+   "nav_break_timer": {
+      "message": "休息提醒"
+   },
+   "nav_floating_vid": {
+      "message": "悬浮视频"
+   },
+   "nav_platforms": {
+      "message": "支持平台"
+   },
+   "nav_quick_guide": {
+      "message": "快速指南"
+   },
+   "nav_shortcut_key": {
+      "message": "快捷键"
+   },
+   "nav_statistics": {
+      "message": "我的统计"
+   },
+   "pip_customize_chrome": {
+      "message": "在 Chrome 设置中自定义"
+   },
+   "pip_guide_1": {
+      "message": "1. 确保您的<strong>网速</strong>足够快，以便无卡顿地使用画中画功能。"
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>要在 YouTube Shorts 或 Facebook Reels 激活画中画模式：</strong><br /> 首先确保该平台的自动滚动功能已开启。然后打开此功能并等待页面自动刷新。刷新后，您将在右上角看到画中画图标；点击它以打开窗口。您可以随后随意拖动或调整画中画窗口的大小。现在尽情享受画中画模式下的自动滚动吧！"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>要在 TikTok 上激活画中画模式：</strong><br /> 开启功能，关闭弹窗界面，等待页面刷新，然后重新打开弹窗以完成设置。"
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>即将推出：Instagram 的画中画功能。</strong> 目前不支持 Instagram Reels。"
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>如果您从画中画窗口返回后发现明显的错误图标，尤其是在 YouTube Shorts 上，请刷新页面。</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>任何平台都没有针对 Reels 和 Shorts 的去广告功能：</strong> 去除原生广告会违反 YouTube、TikTok 和 Instagram 的政策，可能导致我们的工具被下架。提示：为了获得最佳体验，请使用广告拦截器 (AdBlocker) 配合我们的扩展使用。这样您就能享受不被打断的顺畅自动滚动了！"
+   },
+   "pip_guide_title": {
+      "message": "<strong>画中画 (PiP) 是如何工作的？</strong>"
+   },
+   "pip_info_note": {
+      "message": "这些是来自 Chrome 浏览器级别的快捷键 — 它们可在<strong>任意标签页</strong>中工作，即使打开了画中画。您可以在 Chrome 扩展程序的快捷键设置里进行自定义调整。"
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — 即将推出"
+   },
+   "pip_label_default": {
+      "message": "该平台"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Instagram Reels 的画中画功能暂时不可用。我们正在努力开发中。"
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels 的画中画功能即将推出。"
+   },
+   "pip_notice_desc_platform": {
+      "message": "请先开启 $PLATFORM$ 自动滚动，再激活画中画。",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "先为该平台开启自动滚动，然后再激活画中画。"
+   },
+   "pip_notice_enable_first": {
+      "message": "请先开启自动滚动"
+   },
+   "pip_ready_text": {
+      "message": "本页面的画中画已准备就绪，自动刷新已启用！"
+   },
+   "pip_shortcut_next_video": {
+      "message": "下一个视频"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "播放 / 暂停"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "上一个视频"
+   },
+   "pip_shortcuts_header": {
+      "message": "画中画模式快捷键"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "即使在画中画窗口激活时也能生效"
+   },
+   "pip_subtitle": {
+      "message": "开启画中画模式下的自动滚动并享受！"
+   },
+   "pip_support_default": {
+      "message": "打开视频然后在此处开启画中画"
+   },
+   "pip_support_facebook": {
+      "message": "打开一个 Reels 视频，然后在此处开启画中画"
+   },
+   "pip_support_instagram": {
+      "message": "打开一个 Reels 视频，然后在此处开启画中画"
+   },
+   "pip_support_youtube": {
+      "message": "打开一个 Shorts 视频，然后在此处开启画中画"
+   },
+   "pip_title": {
+      "message": "画中画 (PiP) 模式"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "管理各平台的自动滚动设置"
+   },
+   "platforms_title": {
+      "message": "支持平台"
+   },
+   "refresh_default": {
+      "message": "视频源页面激活自启动流程"
+   },
+   "refresh_instagram": {
+      "message": "正准备重载 Instagram Reels 以运行"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok 内容区自主触发更新工作"
+   },
+   "refresh_youtube": {
+      "message": "正对 YouTube Shorts 完成画面自启动"
+   },
+   "reset_body": {
+      "message": "此操作将会不可逆地清除所有平台上累积的总数字与今日数字。"
+   },
+   "reset_title": {
+      "message": "确定要重置数据吗？"
+   },
+   "shortcut_customize_btn": {
+      "message": "点此自定义"
+   },
+   "shortcut_next_video": {
+      "message": "下一个视频"
+   },
+   "shortcut_next_video_desc": {
+      "message": "跳至列表中的下一个视频"
+   },
+   "shortcut_play_pause": {
+      "message": "播放 / 暂停"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "切换当前 Reel 或 Short 视频的播放状态"
+   },
+   "shortcut_press_key": {
+      "message": "此时按下相应键盘键."
+   },
+   "shortcut_prev_video": {
+      "message": "上一个视频"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "退回列表中的上一个视频"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "在各个平台通过键盘控制视频"
+   },
+   "shortcuts_enable_title": {
+      "message": "开启扩展快捷键"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. 快捷键支持所有的有效平台 — YouTube Shorts、TikTok、Instagram Reels 和 Facebook Reels。"
+   },
+   "shortcuts_guide_2": {
+      "message": "2. 当视频页面窗口处于激活时，<strong>页面快捷键</strong>（位于上方）生效。"
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>画中画快捷键</strong>即使在画中画窗口获取焦点，或者在浏览其他标签页时也能起效。"
+   },
+   "shortcuts_guide_4": {
+      "message": "4. 点击上方任何一个按键框即可<strong>录制新快捷键</strong>，然后按下您想要的键盘组合。"
+   },
+   "shortcuts_guide_5": {
+      "message": "5. 在搜索栏、评论框或其它输入框中打字时，快捷键将自动失效以防止冲突。"
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>快捷键是如何工作的？</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "当平台标签页处于活动状态时，这些快捷键才会起作用，这意味着您需要先开启该平台的自动滚动。"
+   },
+   "shortcuts_page_header": {
+      "message": "页面快捷键"
+   },
+   "shortcuts_reset_all": {
+      "message": "重置全部默认值"
+   },
+   "shortcuts_subtitle": {
+      "message": "使用键盘快捷键控制视频播放"
+   },
+   "shortcuts_title": {
+      "message": "快捷键"
+   },
+   "speed_control_subtitle": {
+      "message": "调整自动滚动视频的默认播放速度"
+   },
+   "speed_control_title": {
+      "message": "视频速度控制"
+   },
+   "speed_label": {
+      "message": "速度"
+   },
+   "speed_normal": {
+      "message": "1× (正常)"
+   },
+   "stats_export_btn": {
+      "message": "导出至 CSV 文件"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "导入数据"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "重置统计数据"
+   },
+   "stats_subtitle": {
+      "message": "滚动计数与数据管理"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "统计数据"
+   },
+   "stats_total_scrolls": {
+      "message": "总滚动数"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "自动滚动已关闭"
+   },
+   "status_autoscroll_enabled": {
+      "message": "自动滚动已开启"
+   },
+   "status_not_supported": {
+      "message": "此页面不支持"
+   },
+   "status_pip_disabled": {
+      "message": "画中画已关闭"
+   },
+   "status_pip_enabled": {
+      "message": "画中画已开启"
+   },
+   "status_supported_autoscroll": {
+      "message": "此处支持 • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "此处支持 • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

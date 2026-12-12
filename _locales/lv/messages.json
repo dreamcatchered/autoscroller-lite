@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Pēc iestatītā intervāla bloķēt Reels ekrānu, lai ieturētu pārtraukumu."
+   },
+   "break_enable_title": {
+      "message": "Ieslēgt pārtraukumu atgādinājumus"
+   },
+   "break_interval_label": {
+      "message": "Atgādinājumu intervāls (minūtēs)"
+   },
+   "break_subtitle": {
+      "message": "Iestatiet pārtraukumu atgādinājumus un video ātruma kontroli"
+   },
+   "break_title": {
+      "message": "Pārtraukumu iestatījumi"
+   },
+   "btn_cancel": {
+      "message": "Atcelt"
+   },
+   "btn_confirm": {
+      "message": "Apstiprināt"
+   },
+   "ext_description": {
+      "message": "Automātiski ritiniet YouTube Shorts, TikTok, Instagram un Facebook Reels. Skatieties PiP, video ātrums un pārtraukumu taimeris"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Piezīme:</strong> Nevienā platformā Reels un Shorts nav funkcijas bez reklāmām, jo vietējo reklāmu noņemšana pārkāptu YouTube, TikTok un Instagram politikas, kā rezultātā mūsu rīks varētu tikt noņemts.<br /> <strong>Padoms.</strong> Lai iegūtu vislabāko pieredzi, izmantojiet AdBlocker kopā ar mūsu paplašinājumu. Tādējādi, varēsiet izbaudīt vienmērīgu automātisko ritināšanu bez pārtraukumiem!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Kā šis paplašinājums darbojas?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Konfidencialitāte:</strong> Visi jūsu dati tiek saglabāti lokāli un tiek sinhronizēti tikai ar jūsu Chrome kontu. Nav ārēju serveru, nav datu vākšanas."
+   },
+   "guide_step_1": {
+      "message": "1. Atveriet atbalstītu lapu/URL platformu un ieslēdziet platformām automātisko ritināšanu."
+   },
+   "guide_step_2": {
+      "message": "2. Pēc ieslēgšanas, atsvaidziniet lapu vienu reizi paplašinājuma iniciālizācijai."
+   },
+   "guide_step_3": {
+      "message": "3. Uzlabojiet video skatīšanos (neobligāti): Peldošā video cilnē ieslēdziet opciju Attēls attēlā (PiP) un izbaudiet automātisko ritināšanu PiP logā. Jūs varat vilkt un mainīt PiP loga izmēru atbilstoši savām vēlmēm."
+   },
+   "guide_subtitle": {
+      "message": "Sāciet nepilnas minūtes laikā"
+   },
+   "guide_title": {
+      "message": "Īsā pamācība"
+   },
+   "guide_trouble_1": {
+      "message": "1. Ja automātiskā ritināšana nedarbojas, pārliecinieties, vai atrodaties pareizajā Shorts/Reels URL/lapā un atsvaidziniet to."
+   },
+   "guide_trouble_2": {
+      "message": "2. Ja, atgriežoties no PiP loga pakalpojumā YT Shorts, redzat kļūdainas ikonas, atsvaidziniet lapu, lai to labotu. Tas ir no YouTube puses, kas atrodas ārpus mūsu skripta kontroles."
+   },
+   "guide_trouble_3": {
+      "message": "3. Lai aktivizētu PiP režīmu pakalpojumā TikTok: ieslēdziet funkciju, aizveriet uznirstošo interfeisu, uzgaidiet, līdz atjauninās lapa, pēc tam atkārtoti atveriet interfeisu, lai pabeigtu iestatīšanu."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Problēmu novēršana</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Pārtraukumu taimeris"
+   },
+   "nav_floating_vid": {
+      "message": "Peldošais video"
+   },
+   "nav_platforms": {
+      "message": "Platformas"
+   },
+   "nav_quick_guide": {
+      "message": "Īsā pamācība"
+   },
+   "nav_shortcut_key": {
+      "message": "Īsinājumtaustiņi"
+   },
+   "nav_statistics": {
+      "message": "Mana statistika"
+   },
+   "pip_customize_chrome": {
+      "message": "Pielāgot Chrome iestatījumos"
+   },
+   "pip_guide_1": {
+      "message": "1. Pārliecinieties, vai jūsu <strong>interneta ātrums</strong> ir pietiekami liels, lai izmantotu funkciju Attēls attēlā (PiP) bez aizkaves."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Lai aktivizētu PiP režīmu YouTube Shorts vai Facebook Reels:</strong> <br /> Vispirms pārliecinieties, vai platformā ir ieslēgta automātiskā ritināšana. Pēc tam ieslēdziet funkciju un uzgaidiet, līdz lapa automātiski atsvaidzinās. Pēc atsvaidzināšanas augšējā labajā stūrī redzēsiet PiP ikonu; noklikšķiniet uz tās, lai atvērtu logu. Pēc vēlēšanās varat vilkt vai mainīt PiP loga izmērus. Tālāk izbaudiet automātisko ritināšanu PiP režīmā!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Lai aktivizētu PiP režīmu pakalpojumā TikTok:</strong> <br /> Ieslēdziet funkciju, aizveriet uznirstošo interfeisu, atsvaidziniet lapu un pēc tam vēlreiz atveriet interfeisu, lai pabeigtu iestatīšanu."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Drīzumā: Attēls attēlā funkcija pakalpojumā Instagram.</strong> Pašlaik nav pieejams pakalpojumā Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Ja pēc atgriešanās no PiP loga pamanāt kļūdainas ikonas, īpaši YouTube Shorts, lūdzu, atsvaidziniet YouTube Shorts lapu.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Nevienā platformā Reels un Shorts nav funkcijas bez reklāmām:</strong> Vietējo reklāmu noņemšana pārkāptu YouTube, TikTok un Instagram politikas, kā rezultātā mūsu rīks varētu tikt noņemts. Padoms. Lai iegūtu vislabāko pieredzi, izmantojiet AdBlocker kopā ar mūsu paplašinājumu. Tādējādi, varēsiet izbaudīt vienmērīgu automātisko ritināšanu bez pārtraukumiem!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Kā darbojas PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Tie ir pārlūkprogrammas līmeņa īsinājumtaustiņi caur pārlūku Chrome — tie darbojas no <strong>jebkuras cilnes</strong>, pat esot pakalpojumā PiP. Jūs varat tos pielāgot pārlūka Chrome paplašinājumu īsinājumtaustiņu iestatījumos."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Drīzumā"
+   },
+   "pip_label_default": {
+      "message": "šī platforma"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP priekš Instagram Reels īslaicīgi nav pieejams. Mēs pie tā strādājam."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP būs pieejams drīzumā."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Ieslēdziet $PLATFORM$ automātisko ritināšanu, pēc tam aktivizējiet PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Ieslēdziet automātisko ritināšanu šai platformai, pēc tam aktivizējiet PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Vispirms ieslēdziet automātisko ritināšanu"
+   },
+   "pip_ready_text": {
+      "message": "PiP ir gatavs šajā lapā, automātiskā atsvaidzināšana ir ieslēgta!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Nākamais video"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Atskaņot / Pauzēt"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Iepriekšējais video"
+   },
+   "pip_shortcuts_header": {
+      "message": "PiP režīma īsinājumtaustiņi"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Tie darbojas pat tad, ja PiP logs ir aktīvs"
+   },
+   "pip_subtitle": {
+      "message": "Ieslēdziet automātisko ritināšanu attēls attēlā (PiP) režīmā un izbaudiet!"
+   },
+   "pip_support_default": {
+      "message": "Atveriet video un pēc tam ieslēdziet PiP šeit"
+   },
+   "pip_support_facebook": {
+      "message": "Atveriet Reels video un pēc tam ieslēdziet PiP šeit"
+   },
+   "pip_support_instagram": {
+      "message": "Atveriet Reels video un pēc tam ieslēdziet PiP šeit"
+   },
+   "pip_support_youtube": {
+      "message": "Atveriet Shorts video un pēc tam ieslēdziet PiP šeit"
+   },
+   "pip_title": {
+      "message": "PiP režīms"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Pārvaldiet automātiskās ritināšanas iestatījumus dažādām platformām"
+   },
+   "platforms_title": {
+      "message": "Platformas"
+   },
+   "refresh_default": {
+      "message": "Laukuma automātiskā atsvaidzināšana"
+   },
+   "refresh_instagram": {
+      "message": "Instagram Reels laukuma automātiskā atsvaidzināšana"
+   },
+   "refresh_tiktok": {
+      "message": "TikTok laukuma automātiskā atsvaidzināšana"
+   },
+   "refresh_youtube": {
+      "message": "YouTube Shorts laukuma automātiskā atsvaidzināšana"
+   },
+   "reset_body": {
+      "message": "Tādējādi tiks iznīcināts kopējais un ikdienas skaits visās platformās."
+   },
+   "reset_title": {
+      "message": "Atiestatīt statistiku?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Pielāgot"
+   },
+   "shortcut_next_video": {
+      "message": "Nākamais video"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Pārejiet uz mērķplūsmas nākamo Reel vai Short"
+   },
+   "shortcut_play_pause": {
+      "message": "Atskaņot / Pauzēt"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Pārslēdziet pašreizējā Reel vai Short atskaņošanu"
+   },
+   "shortcut_press_key": {
+      "message": "Nospiediet taustiņu…"
+   },
+   "shortcut_prev_video": {
+      "message": "Iepriekšējais video"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Pārejiet uz mērķplūsmas iepriekšējo Reel vai Short"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Kontrolējiet video ar tastatūru visās platformās"
+   },
+   "shortcuts_enable_title": {
+      "message": "Ieslēgt īsinājumtaustiņus"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Īsinājumtaustiņi darbojas visās atbalstītajās platformās — YouTube Shorts, TikTok, Instagram Reels un Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Lapas īsinājumtaustiņi</strong> (augstāk minētie) darbojas, kad cilne ir aktīva."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP īsinājumtaustiņi</strong> darbojas pat tad, ja PiP logs ir fokusēts, vai atrodaties citā cilnē."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Noklikšķiniet uz jebkura taustiņu loga iepriekš, lai <strong>reģistrētu jaunu īsinājumtaustiņu</strong>, pēc tam nospiediet vēlamo taustiņu kombināciju."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Īsinājumtaustiņi tiek atspējoti, ierakstot meklēšanas joslās, komentāros vai ievades laukos."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Kā darbojas īsinājumtaustiņi?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Tie darbojas, kad platformas cilne ir aktīva, kas nozīmē, ka vispirms jums ir jāieslēdz automātiskā ritināšana šai platformai."
+   },
+   "shortcuts_page_header": {
+      "message": "Lapas īsinājumtaustiņi"
+   },
+   "shortcuts_reset_all": {
+      "message": "Atiestatīt visu uz noklusējumu"
+   },
+   "shortcuts_subtitle": {
+      "message": "Kontrolējiet video atskaņošanu ar tastatūras īsinājumtaustiņiem"
+   },
+   "shortcuts_title": {
+      "message": "Īsinājumtaustiņi"
+   },
+   "speed_control_subtitle": {
+      "message": "Pielāgojiet automātiski ritināmo video noklusējuma ātrumu"
+   },
+   "speed_control_title": {
+      "message": "Video ātruma kontrole"
+   },
+   "speed_label": {
+      "message": "Ātrums"
+   },
+   "speed_normal": {
+      "message": "1× (Normāls)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Pievienojiet ierakstus, lai grieztu!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Skaidrs"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram spole"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook ruļļi"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube īsie videoklipi"
+   },
+   "spinwheel_default_5": {
+      "message": "Izlasiet īso rokasgrāmatu"
+   },
+   "spinwheel_default_6": {
+      "message": "Pārtraukums"
+   },
+   "spinwheel_duration": {
+      "message": "Ilgums"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Episks"
+   },
+   "spinwheel_duration_long": {
+      "message": "Gari"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normāls"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Ātri"
+   },
+   "spinwheel_entries_title": {
+      "message": "Ieraksti"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Pievienot jaunu ierakstu…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Pievienojiet vai noņemiet ierakstus no saraksta — ritenis tiek atjaunināts reāllaikā."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Nospiediet <strong>IZGRIEZT</strong> un pagaidiet, līdz ritenis apstājas pēc nejaušas ievades."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Uzvarētājs tiek parādīts ar svētku animāciju!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Pielāgojiet centrifūgas ilgumu un pārslēdziet skaņas efektus, izmantojot vadības pogas zem riteņa."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Jūsu ieraksti, iestatījumi un uzvarētāju vēsture tiek saglabāti automātiski."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Kā darbojas Spin Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Vēl nav griezienu"
+   },
+   "spinwheel_history_title": {
+      "message": "Uzvarētāja vēsture"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Noņemt ierakstu"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Atiestatīt uz noklusējuma iestatījumiem"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Skaņas efekti"
+   },
+   "spinwheel_spin_btn": {
+      "message": "SPIN"
+   },
+   "spinwheel_subtitle": {
+      "message": "Nevari izlemt, ko skatīties? Ļaujiet ritenim izlemt jūsu vietā!"
+   },
+   "spinwheel_title": {
+      "message": "Pagrieziet ratu"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Lieliski!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Uzvarētājs!"
+   },
+   "stats_export_btn": {
+      "message": "Eksportēt uz CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Importēt datus"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Atiestatīt statistiku"
+   },
+   "stats_subtitle": {
+      "message": "Ritinājumu skaitītāji un datu pārvaldība"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistika"
+   },
+   "stats_total_scrolls": {
+      "message": "Kopējais ritinājumu skaits"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Automātiskā ritināšana izslēgta"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Automātiskā ritināšana ieslēgta"
+   },
+   "status_not_supported": {
+      "message": "Nav atbalstīts šajā lapā"
+   },
+   "status_pip_disabled": {
+      "message": "PiP izslēgts"
+   },
+   "status_pip_enabled": {
+      "message": "PiP ieslēgts"
+   },
+   "status_supported_autoscroll": {
+      "message": "Atbalstīts šeit • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Atbalstīts šeit • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

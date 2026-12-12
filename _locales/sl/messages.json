@@ -1,0 +1,446 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Ustvarja obvestila pod oknom da opozori oči!"
+   },
+   "break_enable_title": {
+      "message": "Aktivacija alarma"
+   },
+   "break_interval_label": {
+      "message": "Nastavi alarm (Minute)"
+   },
+   "break_subtitle": {
+      "message": "Kontrolirajte drsenje zaslona in zakasnitvije videjev!"
+   },
+   "break_title": {
+      "message": "Zaslon opozoril in počitek"
+   },
+   "btn_cancel": {
+      "message": "Pustimo pr Tems!"
+   },
+   "btn_confirm": {
+      "message": "Dokler V Izbris Da!"
+   },
+   "ext_description": {
+      "message": "Samodejno drsenje za YouTube Shorts, TikTok, Instagram in Facebook Reels. Glejte v načinu Slika v sliki, nadzirajte hitrost in opomnike."
+   },
+   "guide_ads_note": {
+      "message": "<strong>Spreten nasvet na reklamerjev oglasko u videje!:</strong> Pod podrobnosti u TikTok/Facebooku so ti programci preprečil Ad bloke! Z preprekou mi nismo mogli ker dobili izgon! <br /> <strong>Brezčasovnen uigravan nasprot:</strong> Odličite pa uporaben inštalat od zunan od Chromev k blok! Tako združi v obeh orodja super in npreknjeno vizualni pogled preko valjev na mrež!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Glavni vzrok k preprost avtomatizem iz ozadju programs?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Zapriseženi Na Molk do Povezanost - V Zasebnosti:</strong> Shranek prejšnjih list ne vleku ven k na o server v Googl! Priključno le vaši domači tablice v oknou do pomnil. Vaša podati so samo po vaš dom."
+   },
+   "guide_step_1": {
+      "message": "1. Odpri izbrano za ogled omrežij v Shorts,Tiktok ali kolut iz Meta. Poskok s tik na obarvalo razširca pod ON aktiv."
+   },
+   "guide_step_2": {
+      "message": "2. Preobrati osvežitveno kodo za zavih s ukaza gumbna v f5 k osvežu zaviha po prvo inštala k odklopu napak."
+   },
+   "guide_subtitle": {
+      "message": "Hitršja Vpad Od Razumevaj pod minutkami"
+   },
+   "guide_title": {
+      "message": "Postopkovnost V Smernici Od Štart"
+   },
+   "guide_trouble_1": {
+      "message": "1. Okvara? Drsenja je obtičela pod ledom? Ukažite nase poglede v zgornjih adreso od internetov! Vpišen naj bo Reels,Shorts, nako od osvež pre f5."
+   },
+   "guide_trouble_2": {
+      "message": "2. Po odnašaš PiP Oken a pol na ogledi u glavnijem zavihom v youtube najdem porušane znaki pr gumbu v like od slike? Ta zmeden algoritem You Tuba stvara napak prikazu. F5 od osnove reset o zbris reš izgledu natanko ko nova pre preobrt!"
+   },
+   "guide_trouble_3": {
+      "message": "3. TikTok ob vizionarstovih ob oknu u plavajo PiPa. Akcije- prsti menu proč, po odšveži se ob stran a po znova prsti nad razšircam na on !"
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Pritek u pomoč k težavek in odprave rešev!</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Opomnik za odmor"
+   },
+   "nav_floating_vid": {
+      "message": "Plavajoči video"
+   },
+   "nav_platforms": {
+      "message": "Platforme"
+   },
+   "nav_quick_guide": {
+      "message": "Hitri vodnik"
+   },
+   "nav_shortcut_key": {
+      "message": "Bližnjice"
+   },
+   "nav_statistics": {
+      "message": "Statistika"
+   },
+   "pip_customize_chrome": {
+      "message": "Odpre Chromova naravna možnost od zavihkov pod konfiguracije!"
+   },
+   "pip_guide_1": {
+      "message": "1. Poskrbite da, je vaša <strong>povezava brskalnika na web</strong> brez prekinitev za gladko prelivanje prikaza oken z mediji."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Vključi zavihek na Shorts prek YouTube:</strong> <br /> Aktiviranje plavajočega polja je trivialno. Poskrbite, da vaša primarna izbira leži na drsniku ON. Ko sprožite ukaz PiP, počakajte na samodejno osvežitev F5 na zavihku vašega brskalnika. Mali grafični del pa pritisnite kar na vrhu za vizualno potrdilo posameznih video slik in velikosti spremeni z roko povsod!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Nastavitve iz TikTok omrežij:</strong> <br /> Ko gumb za premik obarvate, preprosto izstopite in pojdite naravnost na prenovljeni zavihek. Pokaže ti osvežitev z gumbom za PIP okno vizualnih postopkov."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Ni Združljivo (Zenkrat) s sistemom IG Meta.</strong> Razvijamo dostop k oknu podjetja z novih osnov."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Pokvarjene grafike všečkov na zavihu ob vračanju nazaj - kako do rešitve? Ob preklopu grafike Youtube na občasno napako s starim spominom rešimo kar pritisk na znak F5 (refresh).</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Mi nismo zavrnjeni in izbrisani Adblocker iz Googla Store Web:</strong> Mi se izogibamo tveganim sankcijam - in ohranimo pravice dostopenja zato vas ohranjamo ob naši ekstenziji prosile, naj za oglase poskrbi neodvisen Add block dodatek, takrat dobite resnični gladki samodejno tok pod videe."
+   },
+   "pip_guide_title": {
+      "message": "<strong>Glavna uporaba za Sliko v Sliki (PiP)?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Globalen ključi, posun Chrome platform, omogočajo tekoče korenite presenečenja do konca! Izbirajte vse prosto nad vsako opcijo z globalnih pripisov v Chromovem meniju za razširitve. Slednji zaznavo dajo neglede če plava po robovih zaslonček in vi kucate v datoteke iz <strong>drugih prijav na Chromu.</strong>"
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Kmalu"
+   },
+   "pip_label_default": {
+      "message": "to omrežje"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Slika v sliki trenutno ni združljiva s to platformo. Na tem pospešeno delamo."
+   },
+   "pip_maintenance_title": {
+      "message": "Video PiP bo kmalu na voljo za platformo Instagram."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Vklopite posun pre $PLATFORM$, a nato vklopite PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Za to platformo omogočite drsenje, preden aktivirate PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Najprej vklopite drsenje"
+   },
+   "pip_ready_text": {
+      "message": "Orodje je naloženo in osveževanje je bilo izvedeno!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Naslednjih na vidnem od seznama"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Tok in Zamrz na PiP viziji."
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Preskok nazad v pretekli vizije"
+   },
+   "pip_shortcuts_header": {
+      "message": "Slika-V-Sliki Osebni Okniški Bližnjici"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Ohranimo delujoče pri vaši odtujenost od pogleda pod PiP."
+   },
+   "pip_subtitle": {
+      "message": "Omogočite samodejno drsenje v plavajočem oknu!"
+   },
+   "pip_support_default": {
+      "message": "Vključita PiP na videu ob vaši izbiri"
+   },
+   "pip_support_facebook": {
+      "message": "Vsebina in video te čakata po kliku na ikono"
+   },
+   "pip_support_instagram": {
+      "message": "Začnite gledati in odprite podrobnosti preko PiP"
+   },
+   "pip_support_youtube": {
+      "message": "Odprite in kliknite na zavihek PiP"
+   },
+   "pip_title": {
+      "message": "Način Slika v sliki (PiP)"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reels"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Upravljajte samodejno drsenje za posamezna spletna mesta"
+   },
+   "platforms_title": {
+      "message": "Platforme"
+   },
+   "refresh_default": {
+      "message": "Navrat po stran pod na prv u ob osvežitv do ponovn.!"
+   },
+   "refresh_instagram": {
+      "message": "Iz od ozadi do Instagra pre od reels s na pre včit.!"
+   },
+   "refresh_tiktok": {
+      "message": "Obdelava po ustreza v z osvežev pod tiktoki stranu v ob ogledi.!"
+   },
+   "refresh_youtube": {
+      "message": "Posadka z nov po re osvežev pre youtube pod šortov."
+   },
+   "reset_body": {
+      "message": "Pogoje, ne umiku pr povratek! Odpisane po zgodovinski do statistikov s vseh mreže!"
+   },
+   "reset_title": {
+      "message": "Na Odštevek Na Nula v Podatku do Trda Zbriso?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Oprij ob do premen s gumbi!"
+   },
+   "shortcut_next_video": {
+      "message": "Presok s preskok nad nižj. video na dol"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Zaleti močaj z hitri let posune na spodnje filmček."
+   },
+   "shortcut_play_pause": {
+      "message": "Ustavi / Vrži znova filmče"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Omogoči da zažene ali stopira video tok trenutno pred vami"
+   },
+   "shortcut_press_key": {
+      "message": "Klik ob tu pre u vnos a in tipk z stikal."
+   },
+   "shortcut_prev_video": {
+      "message": "Za video v skoku gor"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Upaš in skok s povrnitvijo spet starejš vide"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Postavi vse hitrosti pritiskanju pod tipke računalnika"
+   },
+   "shortcuts_enable_title": {
+      "message": "Aktiviraj Bližnjice po Mrežah"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Delujoča shema se prilagaja v posredniškem oknu za medije pri Youtube in Facebookov. Instagram ne izstaja od navadne platforma Tiktok okenskih vpisov."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Največ poudarek gre s pritrditvijo vaši prisotnosti u okna z mrežo da gumbi reagirajo na vaše tipke v okvirov zavihu."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Okenski PIP ključ za bližnice deluje</strong> neglede v to, na čem in o kom bratski vaša Chrome sosedska postaja.!"
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Konfiguriranje prejeto na dotik v temno oknih po tipke. in odtipkaj vaši <strong>želeni izbor v stikalo</strong> nad tvojo računalniško orodje s črke."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Osebna zaščite napake prek zapise iskanju ali pismo spletnimi prijatelj pod gumbi vas zakrije blokiran dotok!"
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Glavne navodila glede na pritiskih po bližnjic?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Ti programi na vaših naprav delujejo in čakajo pred vašim zavihkom samo!"
+   },
+   "shortcuts_page_header": {
+      "message": "Omejeno odprti ukazi preko omrežja"
+   },
+   "shortcuts_reset_all": {
+      "message": "Povratak na privzete vloge za vse tipke."
+   },
+   "shortcuts_subtitle": {
+      "message": "Vse imate pod dotikom z vašo tipkovnico od začetka!"
+   },
+   "shortcuts_title": {
+      "message": "Priraščene in poenostavljene bližnjice"
+   },
+   "speed_control_subtitle": {
+      "message": "Regulacija predvajane osnove"
+   },
+   "speed_control_title": {
+      "message": "Zavihek s hitrostjom po oknih"
+   },
+   "speed_label": {
+      "message": "Hitrosti Množenje"
+   },
+   "speed_normal": {
+      "message": "Osnova Ena (1×)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Dodajte vnose za vrtenje!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Počisti"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram kolut"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook koluti"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Preberite hitri vodnik"
+   },
+   "spinwheel_default_6": {
+      "message": "Zlom"
+   },
+   "spinwheel_duration": {
+      "message": "Trajanje"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epsko"
+   },
+   "spinwheel_duration_long": {
+      "message": "Dolgo"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Normalno"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Hitro"
+   },
+   "spinwheel_entries_title": {
+      "message": "Prijave"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Dodaj nov vnos…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Dodajte ali odstranite vnose s seznama — kolesce se posodablja v realnem času."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Pritisnite <strong>ZAVRTI</strong> in počakajte, da se kolesce ustavi ob naključnem vnosu."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Zmagovalec je prikazan z animacijo praznovanja!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Prilagodite trajanje vrtenja in preklapljajte zvočne učinke s kontrolniki pod kolescem."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Vaši vnosi, nastavitve in zgodovina zmagovalcev se samodejno shranijo."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Kako deluje Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Ni vrtljajev še"
+   },
+   "spinwheel_history_title": {
+      "message": "Zgodovina zmagovalcev"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Odstrani vnos"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Ponastavi na privzete"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Zvočni učinki"
+   },
+   "spinwheel_spin_btn": {
+      "message": "ZAVRTI"
+   },
+   "spinwheel_subtitle": {
+      "message": "Se ne morete odločiti, kaj bi gledali? Naj se kolo odloči namesto vas!"
+   },
+   "spinwheel_title": {
+      "message": "Zavrtite kolo"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "super!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Zmagovalec!"
+   },
+   "stats_export_btn": {
+      "message": "Export prenose podatke v (CSV)"
+   },
+   "stats_facebook_label": {
+      "message": "Števec zunanjih Meta Face b."
+   },
+   "stats_import_btn": {
+      "message": "Prinesi uvoženo zgodovino nazaj"
+   },
+   "stats_instagram_label": {
+      "message": "Statistika z IG"
+   },
+   "stats_reset_btn": {
+      "message": "Počisti do ničte točke"
+   },
+   "stats_subtitle": {
+      "message": "Informacijo z vseh mrežnih zasukov."
+   },
+   "stats_tiktok_label": {
+      "message": "Drsenje povsod omrežen od TikTok"
+   },
+   "stats_title": {
+      "message": "Meritve od dnevne številčnice"
+   },
+   "stats_total_scrolls": {
+      "message": "Obračunana drsenja skupaj"
+   },
+   "stats_youtube_label": {
+      "message": "Številčnik na YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Samodejno drsenje: IZKLOPLJENO"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Samodejno drsenje: VKLOPLJENO"
+   },
+   "status_not_supported": {
+      "message": "Stran ni podprta"
+   },
+   "status_pip_disabled": {
+      "message": "PiP je IZKLOPLJEN"
+   },
+   "status_pip_enabled": {
+      "message": "PiP je VKLOPLJEN"
+   },
+   "status_supported_autoscroll": {
+      "message": "Podprto tukaj • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Podprto tukaj • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Αποκλεισμός οθόνης Reels για διάλειμμα μετά από ένα καθορισμένο χρονικό διάστημα."
+   },
+   "break_enable_title": {
+      "message": "Ενεργοποίηση Υπενθυμίσεων Διαλείμματος"
+   },
+   "break_interval_label": {
+      "message": "Διάστημα Υπενθύμισης (λεπτά)"
+   },
+   "break_subtitle": {
+      "message": "Ρυθμίστε υπενθυμίσεις διαλείμματος και έλεγχο ταχύτητας βίντεο"
+   },
+   "break_title": {
+      "message": "Ρυθμίσεις Διαλείμματος"
+   },
+   "btn_cancel": {
+      "message": "Ακύρωση"
+   },
+   "btn_confirm": {
+      "message": "Επιβεβαίωση"
+   },
+   "ext_description": {
+      "message": "Αυτόματη κύλιση YouTube Shorts, TikTok, Instagram & Facebook Reels. Προβολή σε PiP, ταχύτητα βίντεο & χρονοδιακόπτης"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Σημείωση:</strong> Καμία λειτουργία χωρίς διαφημίσεις για Reels και Shorts σε καμία πλατφόρμα, καθώς η αφαίρεση εγγενών διαφημίσεων θα παραβίαζε τις πολιτικές του YouTube, TikTok και Instagram, κάτι που θα μπορούσε να οδηγήσει στην αφαίρεση του εργαλείου μας. <br /> <strong>Συμβουλή:</strong> Για την καλύτερη εμπειρία, χρησιμοποιήστε ένα AdBlocker μαζί με την επέκτασή μας. Έτσι μπορείτε να απολαύσετε απρόσκοπτη αυτόματη κύλιση χωρίς διακοπές!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Πώς λειτουργεί αυτή η επέκταση;</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Απόρρητο:</strong> Όλα τα δεδομένα σας παραμένουν τοπικά και συγχρονίζονται μόνο με τον λογαριασμό Chrome σας. Κανένας εξωτερικός διακομιστής, καμία συλλογή δεδομένων."
+   },
+   "guide_step_1": {
+      "message": "1. Ανοίξτε μια υποστηριζόμενη σελίδα/URL και ενεργοποιήστε την αυτόματη κύλιση για τις πλατφόρμες."
+   },
+   "guide_step_2": {
+      "message": "2. Ανανεώστε τη σελίδα μία φορά μετά την ενεργοποίηση για αρχικοποίηση."
+   },
+   "guide_step_3": {
+      "message": "3. Βελτιώστε τη Θέαση Βίντεο (Προαιρετικό): Ενεργοποιήστε Εικόνα σε εικόνα (PiP) στην καρτέλα Αιωρούμενο Βίντεο, και απολαύστε αυτόματη κύλιση μέσα στο παράθυρο PiP. Σύρετε ή αλλάξτε το μέγεθος του παραθύρου PiP στο μέγεθος που προτιμάτε."
+   },
+   "guide_subtitle": {
+      "message": "Ξεκινήστε σε λιγότερο από ένα λεπτό"
+   },
+   "guide_title": {
+      "message": "Γρήγορος Οδηγός"
+   },
+   "guide_trouble_1": {
+      "message": "1. Αν η αυτόματη κύλιση αποτύχει, βεβαιωθείτε ότι βρίσκεστε στη σωστή URL/σελίδα Shorts/Reels και ανανεώστε."
+   },
+   "guide_trouble_2": {
+      "message": "2. Αν παρατηρήσετε εικονίδια που αναβοσβήνουν μετά την επιστροφή από το παράθυρο PiP στα YT Shorts, ανανεώστε τη σελίδα. Αυτό είναι έλεγχος από πλευράς YouTube και είναι εκτός ελέγχου του σεναρίου μας."
+   },
+   "guide_trouble_3": {
+      "message": "3. Για να ενεργοποιήσετε τη λειτουργία PiP στο TikTok: ενεργοποιήστε τη λειτουργία, κλείστε την αναδυόμενη διεπαφή, περιμένετε την αυτόματη ανανέωση της σελίδας και μετά ανοίξτε ξανά τη διεπαφή για να ολοκληρώσετε τη ρύθμιση."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Αντιμετώπιση Προβλημάτων</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Χρονοδιακόπτης Διαλ."
+   },
+   "nav_floating_vid": {
+      "message": "Αιωρούμενο Βίντεο"
+   },
+   "nav_platforms": {
+      "message": "Πλατφόρμες"
+   },
+   "nav_quick_guide": {
+      "message": "Γρήγορος Οδηγός"
+   },
+   "nav_shortcut_key": {
+      "message": "Συντομεύσεις"
+   },
+   "nav_statistics": {
+      "message": "Τα Στατιστικά Μου"
+   },
+   "pip_customize_chrome": {
+      "message": "Προσαρμογή στις Ρυθμίσεις Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Βεβαιωθείτε ότι η <strong>ταχύτητα διαδικτύου</strong> σας είναι αρκετά καλή για να χρησιμοποιήσετε τη λειτουργία Εικόνα σε εικόνα χωρίς καθυστέρηση."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Για να ενεργοποιήσετε τη λειτουργία PiP στο YouTube Shorts ή στο Facebook Reels:</strong> <br /> Πρώτα βεβαιωθείτε ότι η αυτόματη κύλιση είναι ενεργοποιημένη στην πλατφόρμα. Στη συνέχεια, ενεργοποιήστε τη λειτουργία και περιμένετε να ανανεωθεί αυτόματα η σελίδα. Μετά την ανανέωση, θα δείτε ένα εικονίδιο PiP στην επάνω δεξιά γωνία· απλά κάντε κλικ σε αυτό για να ανοίξετε το παράθυρο. Μπορείτε στη συνέχεια να σύρετε ή να αλλάξετε το μέγεθος του παραθύρου PiP όπως θέλετε. Τώρα απολαύστε την αυτόματη κύλιση σε λειτουργία PiP!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Για να ενεργοποιήσετε τη λειτουργία PiP στο TikTok:</strong> <br /> Ενεργοποιήστε τη λειτουργία, κλείστε την αναδυόμενη διεπαφή, ανανεώστε τη σελίδα και μετά ανοίξτε ξανά τη διεπαφή για να ολοκληρώσετε τη ρύθμιση."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Σύντομα διαθέσιμη, η λειτουργία Εικόνα σε εικόνα στο Instagram.</strong> Δεν είναι διαθέσιμη αυτή τη στιγμή στο Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Αν παρατηρήσετε εικονίδια που αναβοσβήνουν μετά την επιστροφή από το παράθυρο PiP, ειδικά στα YT Shorts, παρακαλώ ανανεώστε τη σελίδα YouTube Shorts.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Καμία λειτουργία χωρίς διαφημίσεις για Reels και Shorts σε καμία πλατφόρμα:</strong> Η αφαίρεση εγγενών διαφημίσεων θα παραβίαζε τις πολιτικές του YouTube, TikTok και Instagram, κάτι που θα μπορούσε να οδηγήσει στην αφαίρεση του εργαλείου μας. Συμβουλή: Για την καλύτερη εμπειρία, χρησιμοποιήστε ένα AdBlocker μαζί με την επέκτασή μας. Έτσι μπορείτε να απολαύσετε απρόσκοπτη αυτόματη κύλιση χωρίς διακοπές!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Πώς λειτουργεί το PiP;</strong>"
+   },
+   "pip_info_note": {
+      "message": "Αυτές είναι συντομεύσεις σε επίπεδο προγράμματος περιήγησης μέσω Chrome — λειτουργούν από <strong>οποιαδήποτε καρτέλα</strong>, ακόμα κι όταν το παράθυρο PiP είναι σε εστίαση. Μπορείτε να τις προσαρμόσετε στις ρυθμίσεις συντομεύσεων επεκτάσεων του Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Σύντομα Διαθέσιμο"
+   },
+   "pip_label_default": {
+      "message": "αυτήν την πλατφόρμα"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "Το PiP για Instagram Reels δεν είναι προσωρινά διαθέσιμο. Εργαζόμαστε πάνω σε αυτό."
+   },
+   "pip_maintenance_title": {
+      "message": "Το PiP για Instagram Reels έρχεται σύντομα."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Ενεργοποιήστε την αυτόματη κύλιση του $PLATFORM$ και μετά ενεργοποιήστε το PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Ενεργοποιήστε την αυτόματη κύλιση για αυτήν την πλατφόρμα και μετά ενεργοποιήστε το PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Πρώτα ενεργοποιήστε την αυτόματη κύλιση"
+   },
+   "pip_ready_text": {
+      "message": "Το PiP είναι έτοιμο σε αυτή τη σελίδα, η αυτόματη ανανέωση ενεργοποιήθηκε!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Επόμενο Βίντεο"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Αναπαραγωγή / Παύση"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Προηγούμενο Βίντεο"
+   },
+   "pip_shortcuts_header": {
+      "message": "Συντομεύσεις Λειτουργίας PiP"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Λειτουργούν ακόμα κι όταν το παράθυρο PiP είναι σε εστίαση"
+   },
+   "pip_subtitle": {
+      "message": "Ενεργοποιήστε την αυτόματη κύλιση σε λειτουργία Εικόνα σε εικόνα, Απολαύστε!"
+   },
+   "pip_support_default": {
+      "message": "Ανοίξτε ένα βίντεο και μετά ενεργοποιήστε το PiP εδώ"
+   },
+   "pip_support_facebook": {
+      "message": "Ανοίξτε ένα βίντεο Reels και μετά ενεργοποιήστε το PiP εδώ"
+   },
+   "pip_support_instagram": {
+      "message": "Ανοίξτε ένα βίντεο Reels και μετά ενεργοποιήστε το PiP εδώ"
+   },
+   "pip_support_youtube": {
+      "message": "Ανοίξτε ένα βίντεο Shorts και μετά ενεργοποιήστε το PiP εδώ"
+   },
+   "pip_title": {
+      "message": "Λειτουργία PiP"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Διαχείριση ρυθμίσεων αυτόματης κύλισης για διαφορετικές πλατφόρμες"
+   },
+   "platforms_title": {
+      "message": "Πλατφόρμες"
+   },
+   "refresh_default": {
+      "message": "Αυτόματη ανανέωση σελίδας"
+   },
+   "refresh_instagram": {
+      "message": "Αυτόματη ανανέωση σελίδας Instagram Reels"
+   },
+   "refresh_tiktok": {
+      "message": "Αυτόματη ανανέωση σελίδας TikTok"
+   },
+   "refresh_youtube": {
+      "message": "Αυτόματη ανανέωση σελίδας YouTube Shorts"
+   },
+   "reset_body": {
+      "message": "Αυτό θα διαγράψει τα συνολικά και ημερήσια μετρητικά για όλες τις πλατφόρμες."
+   },
+   "reset_title": {
+      "message": "Επαναφορά Στατιστικών;"
+   },
+   "shortcut_customize_btn": {
+      "message": "Προσαρμογή"
+   },
+   "shortcut_next_video": {
+      "message": "Επόμενο Βίντεο"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Μετάβαση στο επόμενο reel ή short στη ροή"
+   },
+   "shortcut_play_pause": {
+      "message": "Αναπαραγωγή / Παύση"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Εναλλαγή αναπαραγωγής του τρέχοντος reel ή short"
+   },
+   "shortcut_press_key": {
+      "message": "Πατήστε ένα πλήκτρο…"
+   },
+   "shortcut_prev_video": {
+      "message": "Προηγούμενο Βίντεο"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Πλοήγηση στο προηγούμενο reel ή short στη ροή"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Ελέγξτε τα βίντεο με το πληκτρολόγιό σας σε όλες τις πλατφόρμες"
+   },
+   "shortcuts_enable_title": {
+      "message": "Ενεργοποίηση Συντομεύσεων"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Οι συντομεύσεις λειτουργούν σε όλες τις υποστηριζόμενες πλατφόρμες — YouTube Shorts, TikTok, Instagram Reels & Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. Οι <strong>συντομεύσεις σελίδας</strong> (παραπάνω) λειτουργούν όταν η καρτέλα είναι σε εστίαση."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. Οι <strong>συντομεύσεις PiP</strong> λειτουργούν ακόμα κι όταν το παράθυρο PiP είναι σε εστίαση ή βρίσκεστε σε άλλη καρτέλα."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Κάντε κλικ σε οποιοδήποτε πλαίσιο πλήκτρου παραπάνω για να <strong>καταγράψετε μια νέα συντόμευση</strong>, και μετά πατήστε τον επιθυμητό συνδυασμό πλήκτρων."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Οι συντομεύσεις απενεργοποιούνται όταν πληκτρολογείτε σε γραμμές αναζήτησης, σχόλια ή πεδία εισαγωγής."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Πώς λειτουργούν οι Συντομεύσεις;</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Λειτουργούν όταν η καρτέλα της πλατφόρμας είναι σε εστίαση, δηλαδή πρέπει πρώτα να ενεργοποιήσετε την αυτόματη κύλιση για την πλατφόρμα."
+   },
+   "shortcuts_page_header": {
+      "message": "Συντομεύσεις Σελίδας"
+   },
+   "shortcuts_reset_all": {
+      "message": "Επαναφορά Όλων στις Προεπιλογές"
+   },
+   "shortcuts_subtitle": {
+      "message": "Ελέγξτε την αναπαραγωγή βίντεο με συντομεύσεις πληκτρολογίου"
+   },
+   "shortcuts_title": {
+      "message": "Συντομεύσεις Πληκτρολογίου"
+   },
+   "speed_control_subtitle": {
+      "message": "Ρύθμιση της προεπιλεγμένης ταχύτητας για βίντεο αυτόματης κύλισης"
+   },
+   "speed_control_title": {
+      "message": "Έλεγχος Ταχύτητας Βίντεο"
+   },
+   "speed_label": {
+      "message": "Ταχύτητα"
+   },
+   "speed_normal": {
+      "message": "1× (Κανονική)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Προσθέστε καταχωρήσεις για περιστροφή!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Καθαρός"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Καρούλι Instagram"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook Reels"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Διαβάστε τον Γρήγορο Οδηγό"
+   },
+   "spinwheel_default_6": {
+      "message": "Διάλειμμα"
+   },
+   "spinwheel_duration": {
+      "message": "Διάρκεια"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Έπος"
+   },
+   "spinwheel_duration_long": {
+      "message": "Μακρύ"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Κανονικό"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Γρήγορη"
+   },
+   "spinwheel_entries_title": {
+      "message": "Συμμετοχές"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Προσθήκη νέας καταχώρισης…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Προσθέστε ή αφαιρέστε καταχωρήσεις από τη λίστα — ο τροχός ενημερώνεται σε πραγματικό χρόνο."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Πατήστε <strong>SPIN</strong> και περιμένετε να σταματήσει ο τροχός σε μια τυχαία καταχώριση."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Ο νικητής εμφανίζεται με ένα κινούμενο σχέδιο γιορτής!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Προσαρμόστε τη διάρκεια στυψίματος και αλλάξτε τα ηχητικά εφέ χρησιμοποιώντας τα χειριστήρια κάτω από τον τροχό."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Οι καταχωρίσεις, οι ρυθμίσεις και το ιστορικό νικητών αποθηκεύονται αυτόματα."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Πώς λειτουργεί το Spin the Wheel;</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Δεν υπάρχουν ακόμη περιστροφές"
+   },
+   "spinwheel_history_title": {
+      "message": "Ιστορία νικητών"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Αφαίρεση καταχώρισης"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Επαναφορά στις προεπιλογές"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Ηχητικά εφέ"
+   },
+   "spinwheel_spin_btn": {
+      "message": "ΠΕΡΙΣΤΡΟΦΗ"
+   },
+   "spinwheel_subtitle": {
+      "message": "Δεν μπορείτε να αποφασίσετε τι να παρακολουθήσετε; Αφήστε τον τροχό να αποφασίσει για εσάς!"
+   },
+   "spinwheel_title": {
+      "message": "Spin the Wheel"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Φοβερός!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Νικητής!"
+   },
+   "stats_export_btn": {
+      "message": "Εξαγωγή CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Εισαγωγή Δεδομένων"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Επαναφορά Στατιστικών"
+   },
+   "stats_subtitle": {
+      "message": "Μετρητές κυλίσεων και διαχείριση δεδομένων"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Στατιστικά"
+   },
+   "stats_total_scrolls": {
+      "message": "Συνολικές Κυλίσεις"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Αυτόματη κύλιση απενεργοποιημένη"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Αυτόματη κύλιση ενεργοποιημένη"
+   },
+   "status_not_supported": {
+      "message": "Δεν υποστηρίζεται σε αυτή τη σελίδα"
+   },
+   "status_pip_disabled": {
+      "message": "PiP απενεργοποιημένο"
+   },
+   "status_pip_enabled": {
+      "message": "PiP ενεργοποιημένο"
+   },
+   "status_supported_autoscroll": {
+      "message": "Υποστηρίζεται εδώ • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Υποστηρίζεται εδώ • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

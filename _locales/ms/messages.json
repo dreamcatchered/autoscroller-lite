@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Sekat skrin Reels untuk berehat setelah selang masa yang ditetapkan."
+   },
+   "break_enable_title": {
+      "message": "Hidupkan perlindungan rehat"
+   },
+   "break_interval_label": {
+      "message": "Selang Peringatan (Minit)"
+   },
+   "break_subtitle": {
+      "message": "Tetapkan peringatan rehat dan kawalan kelajuan video"
+   },
+   "break_title": {
+      "message": "Tetapan Rehat"
+   },
+   "btn_cancel": {
+      "message": "Batal"
+   },
+   "btn_confirm": {
+      "message": "Sahkan"
+   },
+   "ext_description": {
+      "message": "Tatal auto YouTube Shorts, TikTok, Instagram, dan Facebook Reels. Tonton dalam PiP, kawalan kelajuan video & pemasa rehat"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Nota Penting:</strong> Tiadanya aplikasi bebas iklan atas Reels & Shorts mana-manapun platform tertentu semata-mata kerana sebaliknya melanggar dasar peribadi YouTube, TikTok dan juga Instagram yang bisa menyebabkan alat sokongan kami ditamatkan kelak. <br /> <strong>Petua:</strong> Jadikan sambungan Adblocker demi pengalaman tontonan terbaik di samping menikmati penatalan automatik tanpa gangguan!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Bagaimanakah sambungan (extension) ini berfungsi?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privasi:</strong> Setiap data anda kekal secara setempat dan hanya disegerakkan bersama akaun Google Chrome anda. Tiada pelayan pihak ketiga, dan juga tiada pengumpulan data diri."
+   },
+   "guide_step_1": {
+      "message": "1. Buka halaman/URL yang disokong dan hidupkan Tatal Auto untuk platform tersebut."
+   },
+   "guide_step_2": {
+      "message": "2. Setelah dihidupkan, muat semula halaman sekali untuk memulakannya kelak."
+   },
+   "guide_step_3": {
+      "message": "3. Tingkatkan tontonan video (Pilihan): Hidupkan Gambar-dalam-Gambar (PiP) dalam tab Video Terapung dan nikmati ciri tatal auto dalam tetingkap Gambar-dalam-Gambar. Anda boleh menyeret atau mengubah saiz tetingkap PiP mengikut cara yang anda inginkan."
+   },
+   "guide_subtitle": {
+      "message": "Mulakan dalam masa satu minit"
+   },
+   "guide_title": {
+      "message": "Panduan Pantas"
+   },
+   "guide_trouble_1": {
+      "message": "1. Jika Tatal Auto gagal untuk berfungsi, pastikan anda log tontonan di URL/halaman Shorts/Reels yang betul."
+   },
+   "guide_trouble_2": {
+      "message": "2. Sekiranya anda mendapati ikon kerosakan selepas kembali dari tetingkap PiP bagi YT Shorts, cuma muat semula halaman anda untuk membetulkan gangguan yang selaras dengan sistem kawalan algoritma YouTube, bukannya skrip kami yang dibinakan."
+   },
+   "guide_trouble_3": {
+      "message": "3. Bagi mengaktifkan Mod Gambar-dalam-Gambar untuk platform Tiktok: Hidupkan ciri berkenaan, abaikan tetingkap tetimbul, biar tab halaman baharukan dan kemudiannya buka antaramuka tersebut kelak."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Selesaikan masalah</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Pemasa Rehat"
+   },
+   "nav_floating_vid": {
+      "message": "Video Terapung"
+   },
+   "nav_platforms": {
+      "message": "Platform"
+   },
+   "nav_quick_guide": {
+      "message": "Panduan Pantas"
+   },
+   "nav_shortcut_key": {
+      "message": "Kekunci Pintas"
+   },
+   "nav_statistics": {
+      "message": "Statistik Saya"
+   },
+   "pip_customize_chrome": {
+      "message": "Suaikan di Tetapan Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Pastikan <strong>kelajuan internet</strong> anda cukup bagus untuk menggunakan ciri Gambar-dalam-Gambar tanpa lag."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Untuk mengaktifkan Mod PiP untuk YouTube Shorts atau Facebook Reels:</strong> <br /> Mula-mula, pastikan Tatal Auto dihidupkan pada platform tersebut. Kemudian hidupkan ciri dan tunggu halaman dimuat semula secara automatik. Setelah dimuat semula, anda akan melihat ikon PiP di penjuru kanan sebelah atas; klik padanya untuk membuka tetingkap. Anda kemudian boleh menyeret atau mengubah saiz tetingkap PiP walau apa pun yang anda suka. Sekarang nikmati tatal auto dalam mod PiP!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Untuk mengaktifkan Mod PiP pada TikTok:</strong> <br /> Hidupkan ciri, tutup antara muka timbul, muat semula halaman, dan kemudian buka semula antara muka itu untuk melengkapkan persediaan."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Akan Datang: Ciri Gambar-dalam-Gambar pada Instagram.</strong> Pada masa ini tidak tersedia pada Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Sekiranya anda melihat ikon kerosakan selepas kembali dari tetingkap PiP, terutamanya di YT Shorts, sila muat semula halaman YouTube Shorts.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Tiada ciri bebas iklan pada Reels & Shorts untuk mana-mana platform:</strong> Mengalih keluar iklan natif akan melanggar dasar YouTube, TikTok dan Instagram padahal alat kami mungkin dialih keluar. Petua: Gunakan AdBlocker bersama dengan sambungan kami untuk pengalaman terbaik. Dengannya, anda dapat menikmati penatalan automatik tanpa gangguan!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Bagaimana PiP berfungsi?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Ini ialah pintasan tahap penyemak imbas dari Chrome — Ia berfungsi dari <strong>mana-mana tab</strong>, walaupun semasa dalam tetingkap PiP. Anda boleh menyuaikannya dari tetapan pintasan sambungan Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Akan Datang"
+   },
+   "pip_label_default": {
+      "message": "platform ini"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP untuk Instagram Reels sementara ini tidak tersedia. Kami sedang mengusahakannya."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP akan datang tidak lama lagi."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Hidupkan Tatal Auto $PLATFORM$, kemudian aktifkan PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Hidupkan tatal auto untuk platform ini, kemudian aktifkan PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Hidupkan Tatal Auto dahulu"
+   },
+   "pip_ready_text": {
+      "message": "PiP sedia pada halaman ini, muat semula automatik diaktifkan!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Video Seterusnya"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Main / Jeda"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Video Sebelumnya"
+   },
+   "pip_shortcuts_header": {
+      "message": "Pintasan Mod PiP"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Ini masih berfungsi walaupun ketika tingkap PiP aktif"
+   },
+   "pip_subtitle": {
+      "message": "Hidupkan layaran automatik dalam mod Gambar-dalam-Gambar dan nikmati!"
+   },
+   "pip_support_default": {
+      "message": "Buka video kemudian hidupkan PiP di sini"
+   },
+   "pip_support_facebook": {
+      "message": "Buka video Reels kemudian hidupkan PiP di sini"
+   },
+   "pip_support_instagram": {
+      "message": "Buka video Reels kemudian hidupkan PiP di sini"
+   },
+   "pip_support_youtube": {
+      "message": "Buka video Shorts kemudian hidupkan PiP di sini"
+   },
+   "pip_title": {
+      "message": "Mod PiP"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Urus tetapan tatal auto untuk platform yang berbeza"
+   },
+   "platforms_title": {
+      "message": "Platform"
+   },
+   "refresh_default": {
+      "message": "Halaman secara automatik dibaharui selaras dengan perangkuman sistem"
+   },
+   "refresh_instagram": {
+      "message": "Muat semula Halaman Instagram Reels"
+   },
+   "refresh_tiktok": {
+      "message": "Muat semula Halaman TikTok"
+   },
+   "refresh_youtube": {
+      "message": "Muat semula Halaman YouTube Shorts"
+   },
+   "reset_body": {
+      "message": "Ini akan memusnahkan jumlah tatalan harian dan merentasi semua platform."
+   },
+   "reset_title": {
+      "message": "Penetapan Semula Statistik?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Suaikan di sini"
+   },
+   "shortcut_next_video": {
+      "message": "Video Seterusnya"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Langkau ke Reel atau Short pada suapan seterusnya"
+   },
+   "shortcut_play_pause": {
+      "message": "Main / Jeda"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Togol main balik Reel atau Short semasa"
+   },
+   "shortcut_press_key": {
+      "message": "Tekan sebarang kekunci…"
+   },
+   "shortcut_prev_video": {
+      "message": "Video Sebelumnya"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Teruskan ke Reel atau Short pada suapan sebelumnya"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Kawal video melalui papan kekunci anda di seluruh platform"
+   },
+   "shortcuts_enable_title": {
+      "message": "Hidupkan Kekunci Pintas"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Pintasan berfungsi pada semua format yang disokong — YouTube Shorts, TikTok, Instagram Reels dan Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Pintasan halaman</strong> (perihal atas) berfungsi apabila tab aktif."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Pintasan PiP</strong> berfungsi walaupun pada masa tetingkap PiP tidak fokus atau anda berada pada tab lain."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Klik mana-mana kotak utama di atas untuk <strong>merakam kekunci pintas</strong> baharu, kemudian tekan kombinasi kekunci pilihan anda."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Pintasan dilumpuhkan semasa mengetaip ke dalam bar carian, ulasan atau medan input."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Bagaimana kekunci pintas berfungsi?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Ini berfungsi apabila tab platform aktif, bermakna anda perlu menghidupkan tatal auto untuk platform ini pada mulanya."
+   },
+   "shortcuts_page_header": {
+      "message": "Pintasan Halaman"
+   },
+   "shortcuts_reset_all": {
+      "message": "Tetapkan semula semua ke asal"
+   },
+   "shortcuts_subtitle": {
+      "message": "Kawal main balik video dengan pintasan papan kekunci"
+   },
+   "shortcuts_title": {
+      "message": "Kekunci Pintas"
+   },
+   "speed_control_subtitle": {
+      "message": "Laras kelajuan lalai video agar menatal secara automatik"
+   },
+   "speed_control_title": {
+      "message": "Kawalan Kelajuan Video"
+   },
+   "speed_label": {
+      "message": "Kelajuan"
+   },
+   "speed_normal": {
+      "message": "1× (Biasa)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Tambahkan entri untuk berputar!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Kosong"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Kekili Instagram"
+   },
+   "spinwheel_default_3": {
+      "message": "Gulungan Facebook"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Baca Panduan Pantas"
+   },
+   "spinwheel_default_6": {
+      "message": "Rehat"
+   },
+   "spinwheel_duration": {
+      "message": "Tempoh"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epik"
+   },
+   "spinwheel_duration_long": {
+      "message": "Panjang"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Biasa"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Cepat"
+   },
+   "spinwheel_entries_title": {
+      "message": "Penyertaan"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Tambahkan entri baharu…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Tambah atau alih keluar masukan daripada senarai — roda mengemas kini dalam masa nyata."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Tekan <strong>PUTAR</strong> dan tunggu sehingga roda berhenti pada entri rawak."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Pemenang dipaparkan dengan animasi sambutan!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Laraskan tempoh putaran dan togol kesan bunyi menggunakan kawalan di bawah roda."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Entri, tetapan dan sejarah pemenang anda disimpan secara automatik."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Bagaimanakah Putar Roda berfungsi?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Belum ada putaran"
+   },
+   "spinwheel_history_title": {
+      "message": "Sejarah Pemenang"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Alih keluar masukan"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Tetapkan Semula kepada Lalai"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Kesan Bunyi"
+   },
+   "spinwheel_spin_btn": {
+      "message": "PUTAR"
+   },
+   "spinwheel_subtitle": {
+      "message": "Tidak boleh memutuskan apa yang hendak ditonton? Biarkan roda membuat keputusan untuk anda!"
+   },
+   "spinwheel_title": {
+      "message": "Putar Roda"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Hebat!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Pemenang!"
+   },
+   "stats_export_btn": {
+      "message": "Eksport ke CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Import Data"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Tetapkan Semula Statistik"
+   },
+   "stats_subtitle": {
+      "message": "Kiraan tatalan dan pengurusan data"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistik"
+   },
+   "stats_total_scrolls": {
+      "message": "Jumlah Tatalan"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Tatal Auto dimatikan"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Tatal Auto dihidupkan"
+   },
+   "status_not_supported": {
+      "message": "Tidak disokong pada halaman ini"
+   },
+   "status_pip_disabled": {
+      "message": "PiP dimatikan"
+   },
+   "status_pip_enabled": {
+      "message": "PiP dihidupkan"
+   },
+   "status_supported_autoscroll": {
+      "message": "Disokong di sini • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Disokong di sini • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

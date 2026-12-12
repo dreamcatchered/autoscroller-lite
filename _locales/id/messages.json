@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Blokir layar Reels untuk istirahat setelah interval yang ditetapkan."
+   },
+   "break_enable_title": {
+      "message": "Aktifkan Pengingat Istirahat"
+   },
+   "break_interval_label": {
+      "message": "Interval Pengingat (menit)"
+   },
+   "break_subtitle": {
+      "message": "Atur pengingat istirahat dan kontrol kecepatan video"
+   },
+   "break_title": {
+      "message": "Pengaturan Istirahat"
+   },
+   "btn_cancel": {
+      "message": "Batal"
+   },
+   "btn_confirm": {
+      "message": "Konfirmasi"
+   },
+   "ext_description": {
+      "message": "Auto scroll YouTube Shorts, TikTok, Instagram & Facebook Reels. Tonton di PiP, kecepatan video & timer istirahat"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Catatan:</strong> Tidak ada fitur bebas iklan untuk Reels dan Shorts di platform mana pun karena menghapus iklan native akan melanggar kebijakan YouTube, TikTok dan Instagram, yang dapat mengakibatkan penghapusan alat kami. <br /> <strong>Tips:</strong> Untuk pengalaman terbaik, gunakan AdBlocker bersama ekstensi kami. Dengan begitu, Anda bisa menikmati auto-scrolling yang lancar tanpa gangguan!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Bagaimana cara kerja ekstensi ini?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Privasi:</strong> Semua data Anda tetap lokal dan hanya disinkronkan dengan akun Chrome Anda. Tidak ada server eksternal, tidak ada pengumpulan data."
+   },
+   "guide_step_1": {
+      "message": "1. Buka halaman/URL yang didukung dan aktifkan auto-scroll untuk platform."
+   },
+   "guide_step_2": {
+      "message": "2. Refresh halaman sekali setelah mengaktifkan untuk inisialisasi."
+   },
+   "guide_step_3": {
+      "message": "3. Tingkatkan Pengalaman Menonton Video (Opsional): Aktifkan Picture-in-Picture (PiP) di tab Video Mengambang, dan nikmati auto-scroll dalam jendela PiP. Seret atau ubah ukuran jendela PiP sesuai preferensi Anda."
+   },
+   "guide_subtitle": {
+      "message": "Mulai dalam kurang dari satu menit"
+   },
+   "guide_title": {
+      "message": "Panduan Cepat"
+   },
+   "guide_trouble_1": {
+      "message": "1. Jika auto-scroll gagal, pastikan Anda berada di URL/halaman Shorts/Reels yang benar dan refresh."
+   },
+   "guide_trouble_2": {
+      "message": "2. Jika Anda melihat ikon berkedip setelah kembali dari jendela PiP di YT Shorts, refresh halaman untuk memperbaikinya. Ini adalah kontrol dari sisi YouTube dan di luar kendali skrip kami."
+   },
+   "guide_trouble_3": {
+      "message": "3. Untuk mengaktifkan mode PiP di TikTok: aktifkan fitur, tutup antarmuka popup, tunggu halaman di-refresh otomatis, lalu buka kembali antarmuka untuk menyelesaikan pengaturan."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Pemecahan Masalah</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Timer Istirahat"
+   },
+   "nav_floating_vid": {
+      "message": "Video Mengambang"
+   },
+   "nav_platforms": {
+      "message": "Platform"
+   },
+   "nav_quick_guide": {
+      "message": "Panduan Cepat"
+   },
+   "nav_shortcut_key": {
+      "message": "Tombol Pintasan"
+   },
+   "nav_statistics": {
+      "message": "Statistik Saya"
+   },
+   "pip_customize_chrome": {
+      "message": "Sesuaikan di Pengaturan Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Pastikan <strong>kecepatan internet</strong> Anda cukup baik untuk menggunakan fitur Picture-in-Picture tanpa lag."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>Untuk mengaktifkan mode PiP di YouTube Shorts atau Facebook Reels:</strong> <br /> Pertama, pastikan auto-scroll sudah aktif di platform. Lalu aktifkan fitur dan tunggu halaman di-refresh otomatis. Setelah refresh, Anda akan melihat ikon PiP di pojok kanan atas; klik untuk membuka jendela. Anda kemudian dapat menyeret atau mengubah ukuran jendela PiP sesuai keinginan. Sekarang nikmati auto-scroll dalam mode PiP!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>Untuk mengaktifkan mode PiP di TikTok:</strong> <br /> Aktifkan fitur, tutup antarmuka popup, refresh halaman, lalu buka kembali antarmuka untuk menyelesaikan pengaturan."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Segera hadir, fitur Picture-in-Picture di Instagram.</strong> Belum tersedia untuk Instagram Reels saat ini."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Jika Anda melihat ikon berkedip setelah kembali dari jendela PiP, terutama di YT Shorts, silakan refresh halaman YouTube Shorts.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Tidak ada fitur bebas iklan untuk Reels dan Shorts di platform mana pun:</strong> Menghapus iklan native akan melanggar kebijakan YouTube, TikTok dan Instagram, yang dapat mengakibatkan penghapusan alat kami. Tips: Untuk pengalaman terbaik, gunakan AdBlocker bersama ekstensi kami. Dengan begitu, Anda bisa menikmati auto-scrolling yang lancar tanpa gangguan!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Bagaimana cara kerja PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Ini adalah pintasan tingkat browser melalui Chrome — berfungsi dari <strong>tab mana pun</strong>, bahkan saat jendela PiP sedang aktif. Anda dapat menyesuaikannya di pengaturan pintasan ekstensi Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Segera Hadir"
+   },
+   "pip_label_default": {
+      "message": "platform ini"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP untuk Instagram Reels sementara tidak tersedia. Kami sedang mengerjakannya."
+   },
+   "pip_maintenance_title": {
+      "message": "PiP untuk Instagram Reels segera hadir."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Aktifkan auto-scroll $PLATFORM$, lalu aktifkan PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Aktifkan auto-scroll untuk platform ini, lalu aktifkan PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Aktifkan auto-scroll terlebih dahulu"
+   },
+   "pip_ready_text": {
+      "message": "PiP siap di halaman ini, auto-refresh diaktifkan!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Video Berikutnya"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Putar / Jeda"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Video Sebelumnya"
+   },
+   "pip_shortcuts_header": {
+      "message": "Pintasan Mode PiP"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Berfungsi bahkan saat jendela PiP sedang aktif"
+   },
+   "pip_subtitle": {
+      "message": "Aktifkan auto-scroll dalam mode Picture-in-Picture, Nikmati!"
+   },
+   "pip_support_default": {
+      "message": "Buka video lalu aktifkan PiP di sini"
+   },
+   "pip_support_facebook": {
+      "message": "Buka video Reels lalu aktifkan PiP di sini"
+   },
+   "pip_support_instagram": {
+      "message": "Buka video Reels lalu aktifkan PiP di sini"
+   },
+   "pip_support_youtube": {
+      "message": "Buka video Shorts lalu aktifkan PiP di sini"
+   },
+   "pip_title": {
+      "message": "Mode PiP"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Kelola pengaturan auto-scroll untuk berbagai platform"
+   },
+   "platforms_title": {
+      "message": "Platform"
+   },
+   "refresh_default": {
+      "message": "Auto-refresh halaman"
+   },
+   "refresh_instagram": {
+      "message": "Auto-refresh halaman Instagram Reels"
+   },
+   "refresh_tiktok": {
+      "message": "Auto-refresh halaman TikTok"
+   },
+   "refresh_youtube": {
+      "message": "Auto-refresh halaman YouTube Shorts"
+   },
+   "reset_body": {
+      "message": "Ini akan menghapus total dan hitungan harian untuk semua platform."
+   },
+   "reset_title": {
+      "message": "Reset Statistik?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Sesuaikan"
+   },
+   "shortcut_next_video": {
+      "message": "Video Berikutnya"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Lompat ke reel atau short berikutnya di feed"
+   },
+   "shortcut_play_pause": {
+      "message": "Putar / Jeda"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Toggle pemutaran reel atau short saat ini"
+   },
+   "shortcut_press_key": {
+      "message": "Tekan tombol…"
+   },
+   "shortcut_prev_video": {
+      "message": "Video Sebelumnya"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Navigasi ke reel atau short sebelumnya di feed"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Kontrol video dengan keyboard Anda di semua platform"
+   },
+   "shortcuts_enable_title": {
+      "message": "Aktifkan Tombol Pintasan"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Pintasan berfungsi di semua platform yang didukung — YouTube Shorts, TikTok, Instagram Reels & Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Pintasan halaman</strong> (di atas) berfungsi saat tab sedang aktif."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>Pintasan PiP</strong> berfungsi bahkan saat jendela PiP aktif atau Anda berada di tab lain."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Klik kotak tombol mana pun di atas untuk <strong>merekam pintasan baru</strong>, lalu tekan kombinasi tombol yang diinginkan."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Pintasan dinonaktifkan saat Anda mengetik di bilah pencarian, komentar, atau kolom input."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Bagaimana cara kerja Tombol Pintasan?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Ini berfungsi saat tab platform sedang aktif, artinya Anda perlu mengaktifkan auto-scroll untuk platform terlebih dahulu."
+   },
+   "shortcuts_page_header": {
+      "message": "Pintasan Halaman"
+   },
+   "shortcuts_reset_all": {
+      "message": "Reset Semua ke Default"
+   },
+   "shortcuts_subtitle": {
+      "message": "Kontrol pemutaran video dengan pintasan keyboard"
+   },
+   "shortcuts_title": {
+      "message": "Tombol Pintasan"
+   },
+   "speed_control_subtitle": {
+      "message": "Sesuaikan kecepatan default untuk video yang di-auto-scroll"
+   },
+   "speed_control_title": {
+      "message": "Kontrol Kecepatan Video"
+   },
+   "speed_label": {
+      "message": "Kecepatan"
+   },
+   "speed_normal": {
+      "message": "1× (Normal)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Tambahkan entri untuk diputar!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Hapus"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Reel Instagram"
+   },
+   "spinwheel_default_3": {
+      "message": "Gulungan Facebook"
+   },
+   "spinwheel_default_4": {
+      "message": "Celana Pendek YouTube"
+   },
+   "spinwheel_default_5": {
+      "message": "Baca Panduan Singkat"
+   },
+   "spinwheel_default_6": {
+      "message": "Istirahat"
+   },
+   "spinwheel_duration": {
+      "message": "Durasi"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Epik"
+   },
+   "spinwheel_duration_long": {
+      "message": "Panjang"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Biasa"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Cepat"
+   },
+   "spinwheel_entries_title": {
+      "message": "Entri"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Tambahkan entri baru…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Menambah atau menghapus entri dari daftar — roda diperbarui secara real-time."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Tekan <strong>SPIN</strong> dan tunggu hingga roda berhenti pada entri acak."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Pemenangnya ditampilkan dengan animasi perayaan!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Sesuaikan durasi putaran dan alihkan efek suara menggunakan kontrol di bawah kemudi."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Entri, pengaturan, dan riwayat pemenang Anda disimpan secara otomatis."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Bagaimana cara kerja Putar Roda?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Belum ada putaran"
+   },
+   "spinwheel_history_title": {
+      "message": "Riwayat Pemenang"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Hapus entri"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Atur Ulang ke Default"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Efek Suara"
+   },
+   "spinwheel_spin_btn": {
+      "message": "PUTAR"
+   },
+   "spinwheel_subtitle": {
+      "message": "Tidak bisa memutuskan apa yang ingin ditonton? Biarkan roda yang memutuskan untuk Anda!"
+   },
+   "spinwheel_title": {
+      "message": "Putar Roda"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Luar biasa!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Pemenang!"
+   },
+   "stats_export_btn": {
+      "message": "Ekspor CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Impor Data"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Reset Statistik"
+   },
+   "stats_subtitle": {
+      "message": "Penghitung scroll dan pengelolaan data"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Statistik"
+   },
+   "stats_total_scrolls": {
+      "message": "Total Scroll"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Auto-scroll nonaktif"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Auto-scroll aktif"
+   },
+   "status_not_supported": {
+      "message": "Tidak didukung di halaman ini"
+   },
+   "status_pip_disabled": {
+      "message": "PiP nonaktif"
+   },
+   "status_pip_enabled": {
+      "message": "PiP aktif"
+   },
+   "status_supported_autoscroll": {
+      "message": "Didukung di sini • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Didukung di sini • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}

@@ -1,0 +1,449 @@
+{
+   "brand_name": {
+      "message": "Auto Scroll"
+   },
+   "break_enable_subtitle": {
+      "message": "Блокирайте екрана на Reels за почивка след зададен интервал."
+   },
+   "break_enable_title": {
+      "message": "Активирайте Напомняния за Почивка"
+   },
+   "break_interval_label": {
+      "message": "Интервал за Напомняне (минути)"
+   },
+   "break_subtitle": {
+      "message": "Конфигурирайте напомняния за почивка и контрол на скоростта на видеото"
+   },
+   "break_title": {
+      "message": "Настройки за Почивка"
+   },
+   "btn_cancel": {
+      "message": "Отказ"
+   },
+   "btn_confirm": {
+      "message": "Потвърди"
+   },
+   "ext_description": {
+      "message": "Авто превъртане на YouTube Shorts, TikTok, Instagram и Facebook Reels. Гледайте в Картина в картината (PiP), скорост и таймер"
+   },
+   "guide_ads_note": {
+      "message": "<strong>Забележка:</strong> Няма функция без реклами за Reels и Shorts на никоя платформа, защото премахването на вградени реклами би нарушило политиките на YouTube, TikTok и Instagram, което може да доведе до премахване на нашия инструмент. <br /> <strong>Съвет:</strong> За най-добро изживяване, използвайте AdBlocker заедно с нашето разширение. Така можете да се наслаждавате на безпроблемно авто превъртане без прекъсвания!"
+   },
+   "guide_how_works": {
+      "message": "<strong>Как работи това разширение?</strong>"
+   },
+   "guide_privacy": {
+      "message": "<strong>Поверителност:</strong> Всички ваши данни остават локални и се синхронизират само с вашия Chrome акаунт. Без външни сървъри, без събиране на данни."
+   },
+   "guide_step_1": {
+      "message": "1. Отворете поддържана страница/URL и включете Авто превъртане за платформи."
+   },
+   "guide_step_2": {
+      "message": "2. Опреснете страницата веднъж след активирането, за да инициализирате."
+   },
+   "guide_step_3": {
+      "message": "3. Подобрете Гледането на Видеа (По избор): Включете Картина в картината (PiP) в таба Плаващо Видео и се наслаждавайте на авто превъртане вътре в PiP прозореца, Плъзгайте или Преоразмерявайте PiP прозореца по ваш вкус."
+   },
+   "guide_subtitle": {
+      "message": "Започнете за по-малко от минута"
+   },
+   "guide_title": {
+      "message": "Кратко Ръководство"
+   },
+   "guide_trouble_1": {
+      "message": "1. Ако Авто Превъртането не работи, уверете се, че сте на точния URL/страница на Shorts/Reels и опреснете."
+   },
+   "guide_trouble_2": {
+      "message": "2. Ако забележите мигащи иконки след връщане от PiP прозореца в YT Shorts, моля опреснете страницата, за да го поправите. Това е контрол от страна на YouTube и е извън контрола на нашия скрипт."
+   },
+   "guide_trouble_3": {
+      "message": "3. За да активирате PiP режим в TikTok: включете функцията, излезте от изскачащия интерфейс, изчакайте авто опресняването на страницата и след това отворете интерфейса отново, за да завършите настройката."
+   },
+   "guide_troubleshooting_title": {
+      "message": "<strong>Отстраняване на Проблеми</strong>"
+   },
+   "nav_break_timer": {
+      "message": "Таймер за Почивка"
+   },
+   "nav_floating_vid": {
+      "message": "Плаващо Видео"
+   },
+   "nav_platforms": {
+      "message": "Платформи"
+   },
+   "nav_quick_guide": {
+      "message": "Кратко Ръководство"
+   },
+   "nav_shortcut_key": {
+      "message": "Клавишни Комбинации"
+   },
+   "nav_statistics": {
+      "message": "Моята Статистика"
+   },
+   "pip_customize_chrome": {
+      "message": "Персонализирайте в Настройките на Chrome"
+   },
+   "pip_guide_1": {
+      "message": "1. Уверете се, че вашата <strong>интернет скорост</strong> е достатъчно добра, за да използвате функцията Картина в картината без забавяне."
+   },
+   "pip_guide_2": {
+      "message": "2. <strong>За да активирате PiP режим в YouTube Shorts или Facebook Reels:</strong> <br /> Първо се уверете, че авто превъртането е включено за платформата. След това включете функцията и изчакайте страницата да се опресни автоматично. След опресняването ще видите PiP иконка в горния десен ъгъл; просто я натиснете, за да отворите прозореца. След това можете да плъзгате или преоразмерявате PiP прозореца по желание. Сега се наслаждавайте на авто превъртане в PiP режим!"
+   },
+   "pip_guide_3": {
+      "message": "3. <strong>За да активирате PiP режим в TikTok:</strong> <br /> Включете функцията, излезте от изскачащия интерфейс, опреснете страницата и след това отворете интерфейса отново, за да завършите настройката."
+   },
+   "pip_guide_4": {
+      "message": "4. <strong>Очаквайте скоро, функция Картина в картината за Instagram.</strong> В момента не е налична за Instagram Reels."
+   },
+   "pip_guide_5": {
+      "message": "5. <strong>Ако забележите мигащи иконки след връщане от PiP прозореца, особено в YT Shorts, моля опреснете страницата на YouTube Shorts.</strong>"
+   },
+   "pip_guide_6": {
+      "message": "6. <strong>Няма функция без реклами за Reels и Shorts на никоя платформа:</strong> Премахването на вградени реклами би нарушило политиките на YouTube, TikTok и Instagram, което може да доведе до премахване на нашия инструмент. Съвет: За най-добро изживяване, използвайте AdBlocker заедно с нашето разширение. Така можете да се наслаждавате на безпроблемно авто превъртане без прекъсвания!"
+   },
+   "pip_guide_title": {
+      "message": "<strong>Как работи PiP?</strong>"
+   },
+   "pip_info_note": {
+      "message": "Това са клавишни комбинации на ниво браузър чрез Chrome — те работят от <strong>всеки таб</strong>, дори когато PiP прозорецът е на фокус. Можете да ги персонализирате в настройките за клавишни комбинации на разширенията в Chrome."
+   },
+   "pip_instagram_coming_soon": {
+      "message": "Instagram Reels — Очаквайте Скоро"
+   },
+   "pip_label_default": {
+      "message": "тази платформа"
+   },
+   "pip_label_facebook": {
+      "message": "Facebook Reels"
+   },
+   "pip_label_instagram": {
+      "message": "Instagram Reels"
+   },
+   "pip_label_tiktok": {
+      "message": "TikTok"
+   },
+   "pip_label_youtube": {
+      "message": "YouTube Shorts"
+   },
+   "pip_maintenance_desc": {
+      "message": "PiP за Instagram Reels е временно недостъпно. Работим по него."
+   },
+   "pip_maintenance_title": {
+      "message": "Instagram Reels PiP идва скоро."
+   },
+   "pip_notice_desc_platform": {
+      "message": "Включете авто превъртане за $PLATFORM$, след това активирайте PiP.",
+      "placeholders": {
+         "platform": {
+            "content": "$1"
+         }
+      }
+   },
+   "pip_notice_enable_desc": {
+      "message": "Включете Авто превъртане за тази платформа, след това активирайте PiP."
+   },
+   "pip_notice_enable_first": {
+      "message": "Първо включете Авто превъртане"
+   },
+   "pip_ready_text": {
+      "message": "PiP е готово на тази страница, Авто опресняване активирано!"
+   },
+   "pip_shortcut_next_video": {
+      "message": "Следващо Видео"
+   },
+   "pip_shortcut_play_pause": {
+      "message": "Пускане / Пауза"
+   },
+   "pip_shortcut_prev_video": {
+      "message": "Предишно Видео"
+   },
+   "pip_shortcuts_header": {
+      "message": "Клавишни Комбинации за PiP Режим"
+   },
+   "pip_shortcuts_subtitle": {
+      "message": "Те работят дори когато PiP прозорецът е на фокус"
+   },
+   "pip_subtitle": {
+      "message": "Активирайте авто превъртане в режим Картина в картината, Наслаждавайте се!"
+   },
+   "pip_support_default": {
+      "message": "Отворете видео, след това включете PiP тук"
+   },
+   "pip_support_facebook": {
+      "message": "Отворете Reels видео, след това включете PiP тук"
+   },
+   "pip_support_instagram": {
+      "message": "Отворете Reels видео, след това включете PiP тук"
+   },
+   "pip_support_youtube": {
+      "message": "Отворете Shorts видео, след това включете PiP тук"
+   },
+   "pip_title": {
+      "message": "PiP Режим"
+   },
+   "platform_facebook_reel": {
+      "message": "Facebook Reel"
+   },
+   "platform_instagram_reels": {
+      "message": "Instagram Reels"
+   },
+   "platform_tiktok": {
+      "message": "TikTok"
+   },
+   "platform_youtube_shorts": {
+      "message": "YouTube Shorts"
+   },
+   "platforms_subtitle": {
+      "message": "Управлявайте настройките за авто превъртане за различни платформи"
+   },
+   "platforms_title": {
+      "message": "Платформи"
+   },
+   "refresh_default": {
+      "message": "Авто опресняване на страницата"
+   },
+   "refresh_instagram": {
+      "message": "Авто опресняване на страницата Instagram Reels"
+   },
+   "refresh_tiktok": {
+      "message": "Авто опресняване на страницата TikTok"
+   },
+   "refresh_youtube": {
+      "message": "Авто опресняване на страницата YouTube Shorts"
+   },
+   "reset_body": {
+      "message": "Това ще изтрие общите и дневните бройки за всички платформи."
+   },
+   "reset_title": {
+      "message": "Нулиране на Статистиката?"
+   },
+   "shortcut_customize_btn": {
+      "message": "Персонализиране"
+   },
+   "shortcut_next_video": {
+      "message": "Следващо Видео"
+   },
+   "shortcut_next_video_desc": {
+      "message": "Прескочете до следващия рийл или шорт във фийда"
+   },
+   "shortcut_play_pause": {
+      "message": "Пускане / Пауза"
+   },
+   "shortcut_play_pause_desc": {
+      "message": "Превключете възпроизвеждането на текущия рийл или шорт"
+   },
+   "shortcut_press_key": {
+      "message": "Натиснете клавиш…"
+   },
+   "shortcut_prev_video": {
+      "message": "Предишно Видео"
+   },
+   "shortcut_prev_video_desc": {
+      "message": "Навигирайте до предишния рийл или шорт във фийда"
+   },
+   "shortcuts_enable_subtitle": {
+      "message": "Управлявайте видеа с клавиатурата си на всички платформи"
+   },
+   "shortcuts_enable_title": {
+      "message": "Активирайте Клавишни Комбинации"
+   },
+   "shortcuts_guide_1": {
+      "message": "1. Клавишните комбинации работят на всички поддържани платформи — YouTube Shorts, TikTok, Instagram Reels и Facebook Reels."
+   },
+   "shortcuts_guide_2": {
+      "message": "2. <strong>Клавишни комбинации за страницата</strong> (по-горе) работят, когато табът е на фокус."
+   },
+   "shortcuts_guide_3": {
+      "message": "3. <strong>PiP клавишни комбинации</strong> работят дори когато PiP прозорецът е на фокус или сте в друг таб."
+   },
+   "shortcuts_guide_4": {
+      "message": "4. Натиснете върху кутийка с клавиш по-горе, за да <strong>запишете нова комбинация</strong>, след което натиснете желаната клавишна комбинация."
+   },
+   "shortcuts_guide_5": {
+      "message": "5. Клавишните комбинации са деактивирани, когато пишете в полета за търсене, коментари или въвеждане."
+   },
+   "shortcuts_guide_title": {
+      "message": "<strong>Как работят Клавишните Комбинации?</strong>"
+   },
+   "shortcuts_page_desc": {
+      "message": "Те работят, когато табът на платформата е на фокус, което означава, че първо трябва да включите авто превъртане за платформата."
+   },
+   "shortcuts_page_header": {
+      "message": "Клавишни Комбинации за Страницата"
+   },
+   "shortcuts_reset_all": {
+      "message": "Нулиране на Всички по Подразбиране"
+   },
+   "shortcuts_subtitle": {
+      "message": "Управлявайте възпроизвеждането на видео с клавишни комбинации"
+   },
+   "shortcuts_title": {
+      "message": "Клавишни Комбинации"
+   },
+   "speed_control_subtitle": {
+      "message": "Регулирайте скоростта по подразбиране за авто превъртаните видеа"
+   },
+   "speed_control_title": {
+      "message": "Контрол на Скоростта на Видеото"
+   },
+   "speed_label": {
+      "message": "Скорост"
+   },
+   "speed_normal": {
+      "message": "1× (Нормална)"
+   },
+   "spinwheel_canvas_empty": {
+      "message": "Добавете записи за завъртане!"
+   },
+   "spinwheel_clear_history": {
+      "message": "Изчисти"
+   },
+   "spinwheel_default_1": {
+      "message": "TikTok"
+   },
+   "spinwheel_default_2": {
+      "message": "Instagram Reel"
+   },
+   "spinwheel_default_3": {
+      "message": "Facebook барабани"
+   },
+   "spinwheel_default_4": {
+      "message": "YouTube Shorts"
+   },
+   "spinwheel_default_5": {
+      "message": "Прочетете Кратко ръководство"
+   },
+   "spinwheel_default_6": {
+      "message": "Прекъсване"
+   },
+   "spinwheel_duration": {
+      "message": "Продължителност"
+   },
+   "spinwheel_duration_epic": {
+      "message": "Епично"
+   },
+   "spinwheel_duration_long": {
+      "message": "Дълъг"
+   },
+   "spinwheel_duration_normal": {
+      "message": "Нормално"
+   },
+   "spinwheel_duration_quick": {
+      "message": "Бързо"
+   },
+   "spinwheel_entries_title": {
+      "message": "Записи"
+   },
+   "spinwheel_entry_placeholder": {
+      "message": "Добавете нов запис…"
+   },
+   "spinwheel_guide_1": {
+      "message": "1. Добавете или премахнете записи от списъка — колелото се актуализира в реално време."
+   },
+   "spinwheel_guide_2": {
+      "message": "2. Натиснете <strong>SIN</strong> и изчакайте колелото да спре при произволно въвеждане."
+   },
+   "spinwheel_guide_3": {
+      "message": "3. Победителят се показва с празнична анимация!"
+   },
+   "spinwheel_guide_4": {
+      "message": "4. Регулирайте продължителността на завъртане и превключвайте звуковите ефекти с помощта на контролите под колелото."
+   },
+   "spinwheel_guide_5": {
+      "message": "5. Вашите записи, настройки и хронология на победителите се запазват автоматично."
+   },
+   "spinwheel_guide_title": {
+      "message": "<strong>Как работи Spin the Wheel?</strong>"
+   },
+   "spinwheel_history_empty": {
+      "message": "Все още няма завъртания"
+   },
+   "spinwheel_history_title": {
+      "message": "История на победителите"
+   },
+   "spinwheel_remove_entry_title": {
+      "message": "Премахване на запис"
+   },
+   "spinwheel_reset_defaults": {
+      "message": "Възстановяване на настройките по подразбиране"
+   },
+   "spinwheel_sound_effects": {
+      "message": "Звукови ефекти"
+   },
+   "spinwheel_spin_btn": {
+      "message": "ЗАВЪРТЕНЕ"
+   },
+   "spinwheel_subtitle": {
+      "message": "Не можете да решите какво да гледате? Оставете колелото да реши вместо вас!"
+   },
+   "spinwheel_title": {
+      "message": "Завъртете колелото"
+   },
+   "spinwheel_winner_dismiss": {
+      "message": "Страхотно!"
+   },
+   "spinwheel_winner_label": {
+      "message": "Победител!"
+   },
+   "stats_export_btn": {
+      "message": "Експорт CSV"
+   },
+   "stats_facebook_label": {
+      "message": "Facebook"
+   },
+   "stats_import_btn": {
+      "message": "Импорт на Данни"
+   },
+   "stats_instagram_label": {
+      "message": "Instagram"
+   },
+   "stats_reset_btn": {
+      "message": "Нулиране на Статистиката"
+   },
+   "stats_subtitle": {
+      "message": "Брой превъртания и управление на данни"
+   },
+   "stats_tiktok_label": {
+      "message": "TikTok"
+   },
+   "stats_title": {
+      "message": "Статистика"
+   },
+   "stats_total_scrolls": {
+      "message": "Общо Превъртания"
+   },
+   "stats_youtube_label": {
+      "message": "YouTube"
+   },
+   "status_autoscroll_disabled": {
+      "message": "Авто превъртане изключено"
+   },
+   "status_autoscroll_enabled": {
+      "message": "Авто превъртане включено"
+   },
+   "status_not_supported": {
+      "message": "Не се поддържа на тази страница"
+   },
+   "status_pip_disabled": {
+      "message": "PiP изключено"
+   },
+   "status_pip_enabled": {
+      "message": "PiP включено"
+   },
+   "status_supported_autoscroll": {
+      "message": "Поддържа се тук • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   },
+   "status_supported_pip": {
+      "message": "Поддържа се тук • $STATUS$",
+      "placeholders": {
+         "status": {
+            "content": "$1"
+         }
+      }
+   }
+}
