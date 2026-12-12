@@ -40,7 +40,7 @@
    "content_security_policy": {
       "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'self'; connect-src 'self';"
    },
-   "default_locale": "en",
+   "default_locale": "ru",
    "description": "__MSG_ext_description__",
    "icons": {
       "128": "icons/icon128.png",
@@ -52,5 +52,5 @@
    "name": "Auto Scroll & PiP (Lite)",
    "permissions": [ "tabs", "storage" ],
    "short_name": "Auto Scroll",
-   "version": "3.0.1"
+   "version": "3.0.2"
 }
